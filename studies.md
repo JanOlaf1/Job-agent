@@ -3891,7 +3891,7 @@ Miksi / huomioitavaa:
 
 Rasekon ammattiopisto
 Raisio
-Yhteenveto: Haluatko työskennellä monipuolisissa liiketoiminnan tehtävissä? Haluatko syventää osaamistasi liiketoiminnan eri osa-alueilla (myynti, markkinointiviestintä, projektitoiminnot jne.)? Rasekon ammattiopistossa saat monipuoliset valmiudet työskennellä liiketoiminnan osa-alueiden parissa. Liiketoiminnan perustutkinnon laajuus on 180 osaamispistettä (osp). Tutkintoon sisältyvät pakolliset tutkinnon osat: * Liiketoimintaympäristössä toimiminen * Asiaka
+Yhteenveto: Haluatko työskennellä monipuolisissa liiketoiminnan tehtävissä? Haluatko syventää osaamistasi liiketoiminnan eri osa-alueilla (myynti, markkinointiviestintä, projektitoiminnot jne.)? Rasekon ammattiopistossa saat monipuoliset valmiudet työskennellä liiketoiminnan osa-alueiden parissa. Tutkintokoulutus on suunnattu ensisijaisesti ilman ammatillista perustutkintoa oleville henkilöille tai alanvaihtajille, jotka haluavat työskennellä erilaisissa lii
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
 Ajankohta: Kevät 2027
@@ -3921,7 +3921,7 @@ Laajuus: 180 osaamispistettä
 Ajankohta: Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; • 1. elokuuta 2026 alkaen Suomessa otettiin käyttöön lukuvuosimaksut toisen asteen opiskelijoille, jotka tulevat EU- ja ETA-alueen ulkopuolelta. • Lukuvuosimaksu koskee opiskelijoita, joiden oleskeluluvan tyyppi tai peruste ei vapauta heitä maksusta. • Katso lisätietoja: Lukuvuosimaksut .
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto, Ei pohjakoulutusvaatimusta
 Haku: OPEN
 Hakuaika päättyy: 2026-11-29T23:59
 Lähteet: Opintopolku
@@ -4005,30 +4005,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038077>)
-
-### 85/100 — STRONG — Liiketoiminnan perustutkinto, Mikkeli tai Pieksämäki
-
-Etelä-Savon ammattiopisto
-Pieksämäki, Mikkeli
-Yhteenveto: Merkonomi lähiopintoina Liiketoiminnan osaajia tarvitaan työelämässä kaikilla eri aloilla. Perustutkinnon suorittaminen mahdollistaa monipuolisesti yrityksen tai muun organisaation työtehtävissä toimimisen. Bisnes ja asiakaspalvelu kiinnostavat sinua sekä taustat yrityksen raha-asioiden takana. Ymmärrät myös asiakaspalvelun ja myynnin periaatteet ja tiedät kuinka rahan saa liikkumaan. Merkonomina sinulla on asiakaslähtöistä liiketoimintaosaamista
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Henkilökohtaisen suunnitelman mukaan
-Hinta: lukuvuosimaksu — tarkista summa ja ehdot ; Opiskelija maksaa itse opiskeluvälinekustannukset noin 100 €. Oppivelvolliselta näitä maksuja ei peritä. Opetus on maksuton Suomen sekä EU:n tai ETA-alueen jäsenmaan kansalaisille. Lukuvuosimaksut otetaan Suomessa käyttöön 1.8.2026 alkaen ammatillisessa koulutuksessa opiskelijoille, jotka tulevat EU
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
-Haku: OPEN
-Hakuaika päättyy: 2026-11-28T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039985>)
 
 ### 85/100 — STRONG — Liiketoiminnan perustutkinto, merkonomi | oppisopimus
 
@@ -7162,6 +7138,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001591>)
 
+### 75/100 — STRONG — Liiketoiminnan perustutkinto, Mikkeli tai Pieksämäki
+
+Etelä-Savon ammattiopisto
+Pieksämäki, Mikkeli
+Yhteenveto: Merkonomi lähiopintoina Liiketoiminnan osaajia tarvitaan työelämässä kaikilla eri aloilla. Perustutkinnon suorittaminen mahdollistaa monipuolisesti yrityksen tai muun organisaation työtehtävissä toimimisen. Bisnes ja asiakaspalvelu kiinnostavat sinua sekä taustat yrityksen raha-asioiden takana. Ymmärrät myös asiakaspalvelun ja myynnin periaatteet ja tiedät kuinka rahan saa liikkumaan. Merkonomina sinulla on asiakaslähtöistä liiketoimintaosaamista
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Henkilökohtaisen suunnitelman mukaan
+Hinta: lukuvuosimaksu — tarkista summa ja ehdot ; Opiskelija maksaa itse opiskeluvälinekustannukset noin 100 €. Oppivelvolliselta näitä maksuja ei peritä. Opetus on maksuton Suomen sekä EU:n tai ETA-alueen jäsenmaan kansalaisille. Lukuvuosimaksut otetaan Suomessa käyttöön 1.8.2026 alkaen ammatillisessa koulutuksessa opiskelijoille, jotka tulevat EU
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: UPCOMING
+Hakuaika päättyy: 2027-05-16T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039985>)
+
 ### 75/100 — STRONG — Tradenomi (AMK), Liiketalouden tutkinto-ohjelma, Markkinointi- ja myyntiosaaminen, monimuotototeutus
 
 Tampereen ammattikorkeakoulu
@@ -9127,29 +9126,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029868>)
 
-### 70/100 — STRONG — Laurea International Separate Application (UAS), Bachelor of Business Information Technology, Degree programme Business Information Technology, Developing Digital Services
-
-Laurea-ammattikorkeakoulu
-Espoo
-Yhteenveto: Separate international application. Business Information Technology (BIT) programme gives you the chance to develop skills in IT and business management. Along with the digital service business, you will learn the basics of requirement analysis, application design, -implementation and -testing. As work is becoming more digital, companies need skilled application developers who are familiar with all the phases of software development life cycle. T
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees for non-EU/EEA area students selected for admission for degree programmes through the joint national application is EUR 9500 per academic year for bachelor’s degree programmes.  The fee only covers tuition and does not include anything else. Tuition fees and schol­ar­ships
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-11-22T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040087>)
-
 ### 70/100 — STRONG — Industrial Engineering and Management, Bachelor of Science in Technology (3 + 2 years)
 
 Lappeenrannan-Lahden teknillinen yliopisto LUT
@@ -9241,29 +9217,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033701>)
-
-### 70/100 — STRONG — Liiketoiminnan perustutkinto (Jatkuva haku 2026)
-
-Järviseudun ammatti-instituutti
-Alavus, Alajärvi, Kauhava
-Yhteenveto: Haku auki Alajärvelle, Alavudelle ja Kauhavalle! Tutkinnon suorittajalla on asiakaslähtöistä liiketoimintaosaamista, viestintä- ja vuorovaikutusosaamista, kielitaitoa sekä talouden hallinnan osaamista. Hän toimii erilaisissa digitaalisissa ympäristöissä ja verkostoituu ammatillisesti. Hänellä on perusvalmiudet yrittäjyyteen ja valmiudet kehittyä lähiesimiestehtäviin. Tutkinnon suorittaneella on valmiudet uusien tuotteiden ja palveluiden sekä asia
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
-Haku: OPEN
-Hakuaika päättyy: 2026-11-30T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036757>)
 
 ### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päivätoteutus
 
@@ -12710,7 +12663,7 @@ Laajuus: 180 osaamispistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Koulutus on maksutonta. Muille kuin oppivelvollisille kustannuksia voi tulla oppimateriaaleista, oppikirjoista ja tietokoneesta. 1.8.2026 alkaen koulutukset ovat osalle EU- ja ETA-maiden ulkopuolelta tuleville opiskelijoille maksullisia. Lue lisää lukuvuosimaksusta Tavastian sivuilta .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Hakukelpoisuus: TARKISTA: Perusopetuksen yksilöllistetty/rajattu oppimäärä, Peruskoulu
 Haku: UPCOMING
 Hakuaika päättyy: 2027-05-09T23:59
 Lähteet: Opintopolku
@@ -16025,6 +15978,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000030400>)
 
+### 40/100 — REVIEW — Laurea International Separate Application (UAS), Bachelor of Business Information Technology, Degree programme Business Information Technology, Developing Digital Services
+
+Laurea-ammattikorkeakoulu
+Espoo
+Yhteenveto: Separate international application. Business Information Technology (BIT) programme gives you the chance to develop skills in IT and business management. Along with the digital service business, you will learn the basics of requirement analysis, application design, -implementation and -testing. As work is becoming more digital, companies need skilled application developers who are familiar with all the phases of software development life cycle. T
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees for non-EU/EEA area students selected for admission for degree programmes through the joint national application is EUR 9500 per academic year for bachelor’s degree programmes.  The fee only covers tuition and does not include anything else. Tuition fees and schol­ar­ships
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-11-22T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040087>)
+
 ### 40/100 — REVIEW — Laurea International Separate Application, Bachelor of Business Information Technology, Degree programme Business Information Technology, Developing Digital Services, Spring 2026
 
 Laurea-ammattikorkeakoulu
@@ -16157,6 +16133,28 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037445>)
+
+### 40/100 — REVIEW — Liiketoiminnan perustutkinto (Jatkuva haku 2026)
+
+Järviseudun ammatti-instituutti
+Alavus, Alajärvi, Kauhava
+Yhteenveto: Haku auki Alajärvelle, Alavudelle ja Kauhavalle! Tutkinnon suorittajalla on asiakaslähtöistä liiketoimintaosaamista, viestintä- ja vuorovaikutusosaamista, kielitaitoa sekä talouden hallinnan osaamista. Hän toimii erilaisissa digitaalisissa ympäristöissä ja verkostoituu ammatillisesti. Hänellä on perusvalmiudet yrittäjyyteen ja valmiudet kehittyä lähiesimiestehtäviin. Tutkinnon suorittaneella on valmiudet uusien tuotteiden ja palveluiden sekä asia
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036757>)
 
 ### 40/100 — REVIEW — Liiketoiminnan perustutkinto, merkonomi | Kitee | jatkuva haku
 
