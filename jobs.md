@@ -1,130 +1,150 @@
 # JOB AGENT
 
-Haku: 2026-11-29T00:28+02:00
+Haku: 2026-11-29T17:00+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+Sinulle on 4 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 86
-Vahvat: 0 | Harkitse: 0
+Uusia sopivia työpaikkoja: 4
+Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 87
+Vahvat: 4 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
+### 75/100 — STRONG — Myyjä - Avoin hakemus (+20 avointa erilaista myynnin tehtävää)
 
-### 85/100 — STRONG — Liiketoiminnan perustutkinto | Kuopio | jatkuva haku
+TNT Rekrytointi Oy
+Helsinki, FI, Kuopio, Tampere, Turku, Espoo, Oulu
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua myynti tai etsitkö uusia mahdollisuuksia myynnin parista? TNT Rekrytointi on myynnin rekrytoinnin toimisto ja meillä on avoinna yli 20 erilaista myynnin tehtävää ympäri Suomen. Jätä meille avoin hakemus ja katsotaan yhdessä paras paikka juuri sinulle. Emme tarjoa vuokratyötä, vaan teet sopimuksen aina suoraan asiakkaamme kanssa. Olitpa kokenut myyjä tai vasta alasta kiinnostunut, olemme täällä sinua varten. Olemme löytäneet jo 
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
 
-Savon ammattiopisto
-Kuopio
-Yhteenveto: Ala sopii sinulle, jos haluat työskennellä ihmisten kanssa. sinua kiinnostaa myyntityö, asiakkaiden palvelu ja markkinointi. haluat työskennellä muuttuvissa tilanteissa. pidät erilaisten tilanteiden ja asioiden ratkaisemisesta. Mitä työ voi olla? Myyntityötä, eli voit suunnitella myyntiä ja myydä asiakkaille erilaisia tuotteita ja palveluja. Asiakaspalvelutyötä eli asiakkaiden kanssa työskentelyä eri aloilla. Markkinointia ja sen suunnittelua. Vu
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
-Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; • 1. elokuuta 2026 alkaen Suomessa otettiin käyttöön lukuvuosimaksut toisen asteen opiskelijoille, jotka tulevat EU- ja ETA-alueen ulkopuolelta. • Lukuvuosimaksu koskee opiskelijoita, joiden oleskeluluvan tyyppi tai peruste ei vapauta heitä maksusta. • Katso lisätietoja: Lukuvuosimaksut .
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto, Ei pohjakoulutusvaatimusta
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-avoin-hakemus-20-avointa-erilaista-myynnin-tehtavaa-2808138>)
+
+### 75/100 — STRONG — Buukkaus - B2C - Dream on Group
+
+TNT Rekrytointi Oy
+Turku, FI, Kuopio, Tampere, Helsinki, Oulu, Joensuu
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua tehdä myyntiä, jossa palkkiosi on suoraan omissa käsissäsi? Dream on Group hakee nyt myyntiedustajia B2C-buukkausprojekteihin Helsingin, Tampereen, Oulun, Kuopion, Turun ja Joensuun alueilta. Pääset oppimaan myyntiä, edustamaan tunnettuja brändejä ja sopimaan tapaamisia puhelimitse tai ständillä. Mitä pääset tekemään Kontaktointi: soitat tai kontaktoit ständillä potentiaalisille asiakkaille ja kartoitat heidän tarpeensa Tapaami
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/buukkaus-b2c-dream-group-2808140>)
+
+### 75/100 — STRONG — Valokuitumyyjä
+
+TNT Rekrytointi Oy
+Helsinki, FI, Tampere, Espoo, Turku
+Julkaistu: 2026-11-29
+Yhteenveto: Etsimme asiakkaallemme Total Safelle motivoituneita ja asiakaslähtöisiä valokuitumyyjiä Uudenmaan, Tampereen, Turun ja Porin alueilta. Voit tehdä myyntiä omassa kotikaupungissasi tai reissussa ympäri Suomea. Myynti tapahtuu ovelta ovelle, ja jokainen uusi ovi on uusi mahdollisuus tehdä kauppaa. Mitä pääset tekemään Kontaktointi: hoidat valokuituyhteyksien myyntiä ovelta ovelle, kontaktoit asiakkaita ja viet kauppoja itsenäisesti loppuun saakka. B
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/valokuitumyyja-2808141>)
+
+### 75/100 — STRONG — Myyntiedustaja - Sähkösopimukset (Tele ja ständi) - Dream on Group
+
+TNT Rekrytointi Oy
+Helsinki, FI, Turku, Tampere, Oulu, Kuopio
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua myynti, jossa palkkiosi on suoraan omissa käsissäsi? Dream on Group hakee nyt myyntiedustajia sähkönmyynnin pariin Helsingin, Tampereen, Oulun, Kuopion, Turun ja Joensuun alueilta. Pääset edustamaan tunnettua brändiä ja auttamaan asiakkaita energiaratkaisujen parissa puhelimitse tai ständillä. Mitä pääset tekemään Kontaktointi: myyt tunnetun brändin sähkösopimuksia kuluttaja-asiakkaille puhelimitse tai ständillä ja rakennat sek
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-sahkosopimukset-tele-ja-standi-dream-group-2808139>)
+
+## KOULUTUKSET — 4 UUTTA / MUUTTUNUTTA
+
+### 100/100 — STRONG — Master of Business Administration, Management in Sustainable Business
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Sustainable actions in business begin with inspired, engaged leaders. At Häme University of Applied Sciences, we empower you to navigate the complex demands of today’s global economic, social, and environmental challenges. Throughout the studies, you develop both theoretical insights and hands-on industry knowledge, equipping you with essential skills to drive sustainability within your organization or step into role centered on sustainable pract
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2026 ; Syksy 2027 ; Kevät 2027
+Hinta: lukuvuosimaksu: 11700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to you if you are not citizen of country of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship of EU/
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
 Haku: OPEN
-Hakuaika päättyy: 2026-11-29T23:59
+Hakuaika päättyy: 2026-11-30T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037673>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008645>)
 
-### 85/100 — STRONG — Liiketoiminnan perustutkinto | Varkaus | jatkuva haku
+### 75/100 — STRONG — Hius- ja kauneudenhoitoalan perustutkinto, jatkuva haku
 
-Savon ammattiopisto
-Varkaus
-Yhteenveto: Voit opiskella Varkauden kampuksellamme liiketalouden perustutkinnon joko päiväopetuksena tai työelämäpainotteisessa toteutuksessa. Ala sopii sinulle, jos haluat työskennellä ihmisten kanssa. sinua kiinnostaa myyntityö, asiakkaiden palvelu ja markkinointi. haluat työskennellä muuttuvissa tilanteissa. pidät erilaisten tilanteiden ja asioiden ratkaisemisesta. Mitä työ voi olla? Myyntityötä, eli voit suunnitella myyntiä ja myydä asiakkaille erilaisi
+Rasekon ammattiopisto
+Raisio
+Yhteenveto: Hius- ja kauneudenhoitoalan työtä voit tehdä kampaajana, parturina tai kosmetiikkaneuvojana toisen palveluksessa tai itsenäisenä yrittäjänä. Työ on vaihtelevaa ja itsenäistä suunnittelutyötä vuorovaikutuksessa asiakkaan kanssa. Olennaiset taidot: sosiaaliset taidot, kädentaidot, sisäinen yrittäjyys, luovuus ja estetiikan tulkintaosaaminen. Raekossa voit opiskella Hius- ja kauneudenhoitoalan perustutkinnossa kahta osaamisalaa - hiusalan osaamisala
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
-Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-11-29T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037692>)
-
-### 85/100 — STRONG — Liiketoiminnan perustutkinto | Iisalmi | jatkuva haku
-
-Savon ammattiopisto
-Iisalmi
-Yhteenveto: Iisalmessa voit opiskella liiketoiminnan perustutkinnon tai osatutkinnon. Liiketoiminnan perustutkinnon suoritettuasi sinulla kattavat tiedot ja taidot toimia alan monipuolisissa tehtävissä. Liiketoiminnan perustutkinnossa sinulla on valittavana kolme eri toteutusvaihtoehtoa: päivä- , työelämäpainotteinen toteutus ja oppisopimus. Osatutkinnot tarjoavat mahdollisuuden täydentää tai päivittää osaamistasi. Osatutkinto koulutusten toteutusvaihtoehdot
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027
-Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; • 1. elokuuta 2026 alkaen Suomessa otettiin käyttöön lukuvuosimaksut toisen asteen opiskelijoille, jotka tulevat EU- ja ETA-alueen ulkopuolelta. • Lukuvuosimaksu koskee opiskelijoita, joiden oleskeluluvan tyyppi tai peruste ei vapauta heitä maksusta. • Katso lisätietoja: Lukuvuosimaksut .
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ammattikorkeakoulututkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-13T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038077>)
-
-### 75/100 — STRONG — Liiketoiminnan perustutkinto, Mikkeli tai Pieksämäki
-
-Etelä-Savon ammattiopisto
-Pieksämäki, Mikkeli
-Yhteenveto: Merkonomi lähiopintoina Liiketoiminnan osaajia tarvitaan työelämässä kaikilla eri aloilla. Perustutkinnon suorittaminen mahdollistaa monipuolisesti yrityksen tai muun organisaation työtehtävissä toimimisen. Bisnes ja asiakaspalvelu kiinnostavat sinua sekä taustat yrityksen raha-asioiden takana. Ymmärrät myös asiakaspalvelun ja myynnin periaatteet ja tiedät kuinka rahan saa liikkumaan. Merkonomina sinulla on asiakaslähtöistä liiketoimintaosaamista
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Henkilökohtaisen suunnitelman mukaan
-Hinta: lukuvuosimaksu — tarkista summa ja ehdot ; Opiskelija maksaa itse opiskeluvälinekustannukset noin 100 €. Oppivelvolliselta näitä maksuja ei peritä. Opetus on maksuton Suomen sekä EU:n tai ETA-alueen jäsenmaan kansalaisille. Lukuvuosimaksut otetaan Suomessa käyttöön 1.8.2026 alkaen ammatillisessa koulutuksessa opiskelijoille, jotka tulevat EU
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
-Haku: UPCOMING
-Hakuaika päättyy: 2027-05-16T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039985>)
-
-### 70/100 — STRONG — Business Administration, Bachelor and Master of Science (Economics and Business Administration) (3 + 2 years)
-
-Vaasan yliopisto
-Vaasa
-Yhteenveto: Our Bachelor’s Programme in Business Administration (BBA) is a full-time, three-year programme (180 ECTS), delivered on site at the University of Vaasa - the largest provider of business education in Finland. The programme offers you a work-life relevant and research-based business education. It prepares you to continue your studies directly at Master’s level (3+2 years). After graduation, you can also choose to work in a variety of professional 
-Koulutustyyppi: BACHELOR + MASTER
-Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot)
+Hinta: Maksuton ; Oppivelvollisuus ja maksuttomuus -lainsäädännön piiriin kuuluville oppivelvollisille kustannetaan työvaatteet, materiaalit ja tarvikkeet, jotka tutkinnon suorittamiseksi ovat opintojen aikana tarpeen. Muut kuin oppivelvolliset perustutkinnon opiskelijat saavat alasta riippuen myös osan oppikirjoista
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: UPCOMING
+Hakuaika päättyy: 2027-04-09T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038306>)
+
+### 70/100 — STRONG — Tradenomi (AMK), liiketalous, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Liiketalouden monipuolinen toimintakenttä haltuun! Tradenomi on käytännönläheinen ja monipuolinen liiketalouden asiantuntija ja osaaja. Tradenomina työllistyt monipuolisiin asiatuntija- ja kehittämistehtäviin erilaisiin organisaatioihin, kuten palvelu- ja teollisuuden alan yrityksiin tai julkiselle sektorille. Koulutus antaa hyvät valmiudet myös yrittäjänä tai esihenkilönä toimimiseen. Tradenomeja tarvitaan nyt ja jatkossa!
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
-Hakuaika päättyy: 2027-03-31T23:59
+Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -133,7 +153,30 @@ Miksi / huomioitavaa:
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029868>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003411>)
+
+### 70/100 — STRONG — Further Vocational Qualification in Entrepreneurship
+
+Omnia
+Espoo
+Yhteenveto: Are you planning to start a business? Are you considering entrepreneurship alongside other work? Refine your business idea and build a strong foundation for your business by completing the Further Vocational Qualification in Entrepreneurship. Description of the training If you are planning to start your own business, the Further Vocational Qualification in Entrepreneurship gives you the confidence and practical skills to turn your idea into reali
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: maksullinen: 450.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 6400.0 (lähteen summa; tarkista ehdot) ; For EU/EEA citizens apprenticeship training is free of charge. The price of independent education: 450 €. Tuition fee for non-EU/EEA citizens: 6 400 €. Read more on Tuition fees Terms of cancellation If the student has accepted the study place and resigns within one month of the start of the studies
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2026-11-30T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043097>)
 
 
 Lähteiden ongelmat:
@@ -7499,6 +7542,82 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myynti-insinoori-midea-commercial-solutions-2807455>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Valokuitumyyjä
+
+TNT Rekrytointi Oy
+Helsinki, FI, Tampere, Espoo, Turku
+Julkaistu: 2026-11-29
+Yhteenveto: Etsimme asiakkaallemme Total Safelle motivoituneita ja asiakaslähtöisiä valokuitumyyjiä Uudenmaan, Tampereen, Turun ja Porin alueilta. Voit tehdä myyntiä omassa kotikaupungissasi tai reissussa ympäri Suomea. Myynti tapahtuu ovelta ovelle, ja jokainen uusi ovi on uusi mahdollisuus tehdä kauppaa. Mitä pääset tekemään Kontaktointi: hoidat valokuituyhteyksien myyntiä ovelta ovelle, kontaktoit asiakkaita ja viet kauppoja itsenäisesti loppuun saakka. B
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/valokuitumyyja-2808141>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Buukkaus - B2C - Dream on Group
+
+TNT Rekrytointi Oy
+Turku, FI, Kuopio, Tampere, Helsinki, Oulu, Joensuu
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua tehdä myyntiä, jossa palkkiosi on suoraan omissa käsissäsi? Dream on Group hakee nyt myyntiedustajia B2C-buukkausprojekteihin Helsingin, Tampereen, Oulun, Kuopion, Turun ja Joensuun alueilta. Pääset oppimaan myyntiä, edustamaan tunnettuja brändejä ja sopimaan tapaamisia puhelimitse tai ständillä. Mitä pääset tekemään Kontaktointi: soitat tai kontaktoit ständillä potentiaalisille asiakkaille ja kartoitat heidän tarpeensa Tapaami
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/buukkaus-b2c-dream-group-2808140>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Myyntiedustaja - Sähkösopimukset (Tele ja ständi) - Dream on Group
+
+TNT Rekrytointi Oy
+Helsinki, FI, Turku, Tampere, Oulu, Kuopio
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua myynti, jossa palkkiosi on suoraan omissa käsissäsi? Dream on Group hakee nyt myyntiedustajia sähkönmyynnin pariin Helsingin, Tampereen, Oulun, Kuopion, Turun ja Joensuun alueilta. Pääset edustamaan tunnettua brändiä ja auttamaan asiakkaita energiaratkaisujen parissa puhelimitse tai ständillä. Mitä pääset tekemään Kontaktointi: myyt tunnetun brändin sähkösopimuksia kuluttaja-asiakkaille puhelimitse tai ständillä ja rakennat sek
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-sahkosopimukset-tele-ja-standi-dream-group-2808139>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Myyjä - Avoin hakemus (+20 avointa erilaista myynnin tehtävää)
+
+TNT Rekrytointi Oy
+Helsinki, FI, Kuopio, Tampere, Turku, Espoo, Oulu
+Julkaistu: 2026-11-29
+Yhteenveto: Kiinnostaako sinua myynti tai etsitkö uusia mahdollisuuksia myynnin parista? TNT Rekrytointi on myynnin rekrytoinnin toimisto ja meillä on avoinna yli 20 erilaista myynnin tehtävää ympäri Suomen. Jätä meille avoin hakemus ja katsotaan yhdessä paras paikka juuri sinulle. Emme tarjoa vuokratyötä, vaan teet sopimuksen aina suoraan asiakkaamme kanssa. Olitpa kokenut myyjä tai vasta alasta kiinnostunut, olemme täällä sinua varten. Olemme löytäneet jo 
+Hakuaika päättyy: 2026-12-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-avoin-hakemus-20-avointa-erilaista-myynnin-tehtavaa-2808138>)
 Tila: UUSI
 Muistiinpanot: 
 
