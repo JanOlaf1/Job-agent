@@ -4606,10 +4606,10 @@ Turku
 Yhteenveto: Autonomous robots, smart factories, and modern information systems only function when they are properly designed, secured, and monitored. Cybersecurity has emerged as one of the defining challenges of our time and the field has a growing need for the next generation of problem-solvers. In the Cyber-Physical Systems (CPS) degree programme , you will explore intelligent systems and learn to protect the critical infrastructure of our society. AI sec
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2027-04-15T23:59
 Lähteet: Opintopolku
@@ -4633,7 +4633,7 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -7357,7 +7357,7 @@ Hinta: Maksuton
 Toteutus: HYBRID
 Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T23:59
+Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -9596,7 +9596,7 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees in the academic year 2027-2028 For Non-EU/EEA citizens the Tuition fee at SEAMK in Bachelor degree programmes conducted in English is 9500 € per academic year. More information about tuition fees and scholarships at SEAMK webpage .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Lukio ja/tai ylioppilastutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-04-22T15:00
 Lähteet: Opintopolku
@@ -9619,9 +9619,9 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
 Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship o
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
 Haku: OPEN
-Hakuaika päättyy: 2026-11-30T15:00
+Hakuaika päättyy: 2027-05-14T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -9656,7 +9656,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038104>)
 
-### 70/100 — STRONG — Tieto- ja viestintätekniikan perustutkinto - OPPISOPIMUS 2026
+### 70/100 — STRONG — Tieto- ja viestintätekniikan perustutkinto - OPPISOPIMUS 2027
 
 Ammattiopisto Tavastia
 Hämeenlinna
@@ -13279,7 +13279,7 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 13000.0 (lähteen summa; tarkista ehdot) ; Tuition fee per year for non-EU/EEA citizens. No tuition fee for EU/EEA citizens.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Ammattitutkinto, Erikoisammattitutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen toisen asteen tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, European baccalaureate -tutkinto, International Baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: European baccalaureate -tutkinto, International Baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Avoimen yliopiston opinnot, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Ammattitutkinto, Erikoisammattitutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen toisen asteen tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto
 Haku: UPCOMING
 Hakuaika päättyy: 2027-01-19T23:59
 Lähteet: Opintopolku
@@ -13342,10 +13342,10 @@ Joensuu
 Yhteenveto: Kareliasta valmistuneena ICT-insinöörinä olet tieto- ja viestintätekniikan osaaja, joka osaa toimia sovelluskehittäjänä tai älykkään automaation erikoisosaajana. Sinulla on monipuoliset projektinhallinnan ja tiimityöskentelyn taidot. Olet myös perehtynyt yrittäjyyteen, koska tieto- ja viestintätekniikka luo jatkuvasti mahdollisuuksia uusille sovelluksille, integraatioille ja automaatioon. Hankit ICT-perusosaamisen lisäksi osaamista älykkäässä aut
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
+Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot)
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Yleinen ammattikorkeakoulukelpoisuus, Ammattikorkeakoulututkinto
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus
 Haku: UPCOMING
 Hakuaika päättyy: 2027-01-21T15:00
 Lähteet: Opintopolku
@@ -15222,6 +15222,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043510>)
 
+### 55/100 — REVIEW — Yrittäjyyden ammattitutkinto, Yritystoiminnan suunnittelun ja käynnistämisen osaamisala (8450)
+
+Careeria
+Helsinki
+Yhteenveto: Ideasta toimivaksi liiketoiminnaksi? Ota askel kohti kohti yrittäjyyttä. Haaveiletko yrittäjyydestä, mutta kaipaat varmuutta liiketoiminnan suunnitteluun, markkinointiin ja talouden hallintaan? Onko sinulla liikeidea, jonka haluaisit viedä käytäntöön? Tästä koulutuksesta saat alle vuodessa vahvan pohjan onnistumiselle. Yritystoiminnan käynnistämisen ja suunnittelun osaamisala antaa sinulle käytännön työkalut yrityksen perustamiseen ja kannattavan
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 150.0 (lähteen summa; tarkista ehdot) ; https://careeria.fi/hakijalle/ulkomaalaisten-opiskelijoiden-lukuvuosimaksut/
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044302>)
+
 ### 50/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, polkuopinnot
 
 Turun ammattikorkeakoulu
@@ -15433,12 +15456,11 @@ Turku
 Yhteenveto: Open Studies’ path studies provide a channel to a degree In path studies, you complete the first-year studies of a Bachelor’s degree in a group of degree students in an academic year. The extent of UAS path studies is about 60 ECTS credits. Open Studies are subject to a charge and the price of path studies is EUR 500. Path studies are full-time studies, and the presence requirement varies between the modes of teaching. Completing studies through 
 Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
 Laajuus: 60.0 opintopistettä
-Ajankohta: Syksy 2026
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
 Hinta: maksullinen: 500.0 (lähteen summa; tarkista ehdot) ; The total cost of path studies is 500 €. As a new path student, you will receive instructions for completing your study fee payment by e-mail after you accept your path study place on Studyinfo.fi. Find more information on the Open UAS study fee and our cancellation policy on the Turku UAS website.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: CLOSED
-Hakuaika päättyy: 2026-08-04T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
