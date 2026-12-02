@@ -10846,6 +10846,54 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044220>)
 
+### 65/100 — STRONG — Avoin yo: Kauppatieteiden aineopinnot, lv 2026-2027, verkko-opinnot
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Kauppatieteiden aineopintojen suorittaminen edellyttää Kauppatieteiden perusopintojen suorittamista (30 op). Perus- ja aineopinnoista tulee suorittaa yhteensä väh. 60 op OPINTOJAKSOT: Vähintään 30 op seuraavista Henkilöstöjohtaminen 6 op Johdon laskentatoimen perusteet 6 op Tilinpäätösanalyysi ja arvonmääritys 6 op Tuloslaskenta ja verotus 6 op Vastuullinen liiketoiminta 6 op Strategic Management 6 op International Business 6 op Opiskelu Opinnot 
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 600.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu tarkemmin opintomaksuihin sekä maksu- ja
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039279>)
+
+### 65/100 — STRONG — Avoin yo: Kauppatieteiden aineopinnot, lv 2026-2027, verkko-opinnot
+
+Päijät-Hämeen kesäyliopisto
+Lahti
+Yhteenveto: Kiinnostaako sinua liiketoiminta, talous tai johtaminen? Kauppatieteiden aineopinnoissa 30 op syvennetään ja laajennetaan kauppatieteiden perusopinnoissa käsiteltyjä teemoja. Opinnot toteutetaan verkko-opintoina Itä-Suomen yliopiston opetussuunnitelman mukaisesti. Edeltävinä opintoina tulee olla suoritettuna kauppatieteiden perusopinnot 30 op. Aineopinnot koostuvat seitsemästä 6 opintopisteen laajuisesta opintojaksosta. Valitse vähintään viisi op
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 450.0 (lähteen summa; tarkista ehdot) ; Hinta on Päijät-Hämeen kesäyliopiston perimä lukuvuosimaksu 90 € + Itä-Suomen avoimen yliopiston perimä maksu 12 € /opintopiste.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039958>)
+
 ### 60/100 — REVIEW — Avoin yo: Johdatus tietojenkäsittelytieteisiin, syksy 2026
 
 Oulun yliopisto
