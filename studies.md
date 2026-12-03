@@ -9680,6 +9680,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036127>)
 
+### 70/100 — STRONG — Bachelor of Engineering, Smart Automation, daytime studies
+
+Metropolia Ammattikorkeakoulu
+Vantaa
+Yhteenveto: A degree program in Smart Automation with specializations in cloud engineering and artificial intelligence, smart factories and robotics is designed to equip students with the skills and knowledge needed to develop, operate and manage smart systems in various fields of industry. The program offers an interdisciplinary approach, combining aspects of engineering, computer science and automation technology. The program covers topics like industrial 
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2026 ; Syksy 2027
+Hinta: lukuvuosimaksu: 11500.0 (lähteen summa; tarkista ehdot) ; Applicants from EU/EEA: Free of charge. Applicants from outside of EU/EEA: tuition fee 11.500 € Read more about tuition fees and scholarships on our website.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-03-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017771>)
+
 ### 70/100 — STRONG — Liiketoiminnan ammattitutkinto, Myynnin ja markkinointiviestinnän osaamisala, Puutarhakauppa
 
 Työtehoseura ry
@@ -9702,29 +9725,6 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000027640>)
-
-### 70/100 — STRONG — Tarjoiluakatemia
-
-Luksia
-Lohja
-Yhteenveto: Tarjoiluakatemiakoulutus antaa perustiedot- ja taidot asiakaspalveluun ja tarjoiluun sekä juomatietouteen ravintolassa. Koulutuksen tavoitteet ovat: • Asiakaspalvelutaidot kahviloissa ja ravintoloissa / ravitsemisliikkeissä • Tarjoilutekniikan hallinta • Erilaisten ruokien ja juomien yhdistäminen • Juomien myynti ja tarjoilu • Anniskelupassin suorittaminen Koulutuksen läpäiseminen edellyttää Ravintolan asiakaspalvelu ja myynti tutkinnonosan 25 os
-Koulutustyyppi: amm-tutkinnon-osa
-Laajuus: UNKNOWN
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
-Haku: OPEN
-Hakuaika päättyy: 2026-11-30T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041886>)
 
 ### 70/100 — STRONG — Lukio, 150 opintopistettä
 Lukion yrittäjyyslinja , 150 opintopistettä
@@ -13671,28 +13671,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015743>)
 
-### 60/100 — REVIEW — Bachelor of Engineering, Smart Automation, daytime studies
-
-Metropolia Ammattikorkeakoulu
-Vantaa
-Yhteenveto: A degree program in Smart Automation with specializations in cloud engineering and artificial intelligence, smart factories and robotics is designed to equip students with the skills and knowledge needed to develop, operate and manage smart systems in various fields of industry. The program offers an interdisciplinary approach, combining aspects of engineering, computer science and automation technology. The program covers topics like industrial 
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Syksy 2026
-Hinta: lukuvuosimaksu: 11500.0 (lähteen summa; tarkista ehdot) ; Applicants from EU/EEA: Free of charge. Applicants from outside of EU/EEA: tuition fee 11.500 € Read more about tuition fees and scholarships on our website.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017771>)
-
 ### 60/100 — REVIEW — Restonomi (AMK), Tourism Management, englanninkielinen päivätoteutus, elokuussa 2027 alkava koulutus
 
 Jyväskylän ammattikorkeakoulu
@@ -14006,6 +13984,27 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044258>)
+
+### 60/100 — REVIEW — Hiusalan ammattitaidon päivitys kohti yrittäjyyttä
+
+Vantaan ammattiopisto Varia
+Vantaa
+Yhteenveto: Omaatko jo osaamista hiustenleikkaamisesta, värjäämisestä tai permanenteista parturi-kampaajana mutta tarvitset kertausta omaan osaamiseen? Haluatko päivitystä hiusalan tämänhetkisistä trendeistä sekä varmistusta omaan työskentelyysi asiakkaiden parissa? Haaveiletko työskentelystä parturi-kampaamossa sopimus- tai vuokratuoliyrittäjänä? Tämä koulutus on juuri sinulle! Koulutuksessa saat käytännönläheistä valmennusta hiusalan käytännön taitoihin se
+Koulutustyyppi: amm-muu
+Laajuus: 30.0 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton ; Lukuvuosimaksuvelvollisia ovat 1.8.2026 tai sen jälkeen opintonsa aloittavat kolmansien maiden kansalaiset, jotka eivät ole EU:n jäsenvaltion, Islannin, Liechtensteinin, Norjan tai Sveitsin kansalaisia. Lukuvuosimaksuja ei peritä esimerkiksi oppivelvollisilta ja pysyvän oleskeluluvan saaneilta. Lisä
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: UPCOMING
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044324>)
 
 ### 55/100 — REVIEW — Tietojenkäsittelytieteen maisteriohjelma, filosofian maisteri (2 v), kevät 2027
 
@@ -16610,6 +16609,29 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029184>)
+
+### 40/100 — REVIEW — Tarjoiluakatemia
+
+Luksia
+Lohja
+Yhteenveto: Tarjoiluakatemiakoulutus antaa perustiedot- ja taidot asiakaspalveluun ja tarjoiluun sekä juomatietouteen ravintolassa. Koulutuksen tavoitteet ovat: • Asiakaspalvelutaidot kahviloissa ja ravintoloissa / ravitsemisliikkeissä • Tarjoilutekniikan hallinta • Erilaisten ruokien ja juomien yhdistäminen • Juomien myynti ja tarjoilu • Anniskelupassin suorittaminen Koulutuksen läpäiseminen edellyttää Ravintolan asiakaspalvelu ja myynti tutkinnonosan 25 os
+Koulutustyyppi: amm-tutkinnon-osa
+Laajuus: UNKNOWN
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: CLOSED
+Hakuaika päättyy: 2026-11-30T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041886>)
 
 ### 40/100 — REVIEW — Yrittäjyyden ammattitutkinto, Tampere
 
