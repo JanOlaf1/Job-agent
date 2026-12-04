@@ -302,7 +302,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000010158>)
 
-### 100/100 — STRONG — Master of Business Administration, DP in International Business Management, VAMK
+### 100/100 — STRONG — Master of Business Administration, DP in International Business Management
 
 Vaasan ammattikorkeakoulu
 Vaasa
@@ -8876,7 +8876,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009706>)
 
-### 70/100 — STRONG — Bachelor of Engineering, DP in Information Technology, full-time studies, VAMK
+### 70/100 — STRONG — Bachelor of Engineering, DP in Information Technology, full-time studies
 
 Vaasan ammattikorkeakoulu
 Vaasa
@@ -9452,7 +9452,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036664>)
 
-### 70/100 — STRONG — Bachelor's Degree Programme, International Business, full-time (BBA), VAMK
+### 70/100 — STRONG — Bachelor's Degree Programme, International Business, full-time (BBA)
 
 Vaasan ammattikorkeakoulu
 Vaasa
@@ -15625,7 +15625,7 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
