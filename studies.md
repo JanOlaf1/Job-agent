@@ -359,12 +359,12 @@ Hämeenlinna
 Yhteenveto: Kehitä ja kasvata yritystoimintaa – kaupallista ideasi ja osaamisesi HAMKin Yrittäjyyden ja yritystoiminnan kehittämisen YAMK-koulutus on suunnattu sinulle, joka haluat kehittää omaa tai organisaatiosi liiketoimintaa ja kasvaa strategiseksi, vastuulliseksi johtajaksi. Opinnoissa yhdistyvät yrittäjämäinen ajattelu, palvelumuotoilu, kaupallistaminen ja liiketoiminnan johtaminen. Opit tunnistamaan uusia liiketoimintamahdollisuuksia, rakentamaan kann
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: ONLINE
 Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto
 Haku: OPEN
-Hakuaika päättyy: 2026-11-30T15:00
+Hakuaika päättyy: 2027-05-31T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -2857,6 +2857,78 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043893>)
 
+### 90/100 — STRONG — Älykkään liiketoiminnan ja tekoälyn johtaminen, insinööri (YAMK), verkkototeutus
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Älykkään liiketoiminnan ja tekoälyn johtamisen ylempi tutkinto-ohjelma yhdistää liiketoiminnan kehittämisen, johtamisen ja tekoälyn käytännön soveltamisen. Tutkinnossa tarkastellaan, miten organisaatiot voivat hyödyntää dataa, automaatiota ja tekoälyä toimintansa uudistamisessa ja uuden arvon luomisessa. Tavoitteena on vahvistaa opiskelijan kykyä tunnistaa liiketoiminnan kannalta merkityksellisiä kehittämiskohteita, arvioida erilaisten teknologis
+Koulutustyyppi: MASTER / YAMK
+Laajuus: UNKNOWN
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044355>)
+
+### 90/100 — STRONG — Älykkään liiketoiminnan ja tekoälyn johtaminen, tradenomi (YAMK), verkkototeutus
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Älykkään liiketoiminnan ja tekoälyn johtamisen ylempi tutkinto-ohjelma yhdistää liiketoiminnan kehittämisen, johtamisen ja tekoälyn käytännön soveltamisen. Tutkinnossa tarkastellaan, miten organisaatiot voivat hyödyntää dataa, automaatiota ja tekoälyä toimintansa uudistamisessa ja uuden arvon luomisessa. Tavoitteena on vahvistaa opiskelijan kykyä tunnistaa liiketoiminnan kannalta merkityksellisiä kehittämiskohteita, arvioida erilaisten teknologis
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ylempi korkeakoulututkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044356>)
+
+### 90/100 — STRONG — Vaikuttava sote-johtaminen, YAMK
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Sosiaali- ja terveysalan kehittäminen ja johtaminen on maisteritasoinen koulutus, joka antaa valmiudet toimia käytännön asiantuntija-, kehittämis- ja johtotehtävissä. Opinnot on tarkoitus suorittaa noin 1,5 vuodessa. Koulutus toteutetaan monimuoto-opiskeluna etätapaamisin, itseopiskeluna sekä ryhmätöinä. Käyt tutkivaan oppimiseen pohjautuvaa ammatillista dialogia yhteisissä workshopeissa sekä etäopiskelun aikana Moodlen oppimisympäristössä. Yhdes
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044354>)
+
 ### 85/100 — STRONG — Tietojenkäsittely ja digitaaliset järjestelmät, diplomi-insinööri tai kauppatieteiden maisteri (2 v)
 
 Vaasan yliopisto
@@ -5034,7 +5106,7 @@ Hinta: maksullinen: 450.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 640
 Toteutus: HYBRID
 Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
 Haku: OPEN
-Hakuaika päättyy: 2026-11-30T23:59
+Hakuaika päättyy: 2027-01-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -6724,7 +6796,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014970>)
 
-### 75/100 — STRONG — Tradenomi AMK, tietojenkäsittely, verkkototeutus, VAMK
+### 75/100 — STRONG — Tradenomi AMK, tietojenkäsittely, verkkototeutus
 
 Vaasan ammattikorkeakoulu
 Vaasa
