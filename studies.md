@@ -64,7 +64,7 @@ Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Information on
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Ulkomainen korkeakoulututkinto (Bachelor), Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
-Hakuaika päättyy: 2026-11-30T23:59
+Hakuaika päättyy: 2027-04-30T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -1188,7 +1188,7 @@ Laajuus: 90.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Tuition fee / year. If you are unsure about whether you'd be subject to tuition fees, check the ' Do I have to pay tuition fees? ' section at Studyinfo.fi.
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Avoimen ammattikorkeakoulun opinnot, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto
 Haku: UPCOMING
 Hakuaika päättyy: 2027-01-21T15:00
 Lähteet: Opintopolku
@@ -3049,6 +3049,30 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008167>)
 
+### 85/100 — STRONG — Communications and Data Science (Erasmus Mundus), Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Communications and Data Science -maisteriohjelman opiskelijat oppivat monipuolisia ohjelmointitaitoja, erinomaiset matemaattiset taidot, tavoitteellista ongelmanratkaisua sekä tehokasta projektisuunnittelua ja -johtamista. Opiskelija syventää osaamistaan tietoverkkojen ja kyberturvallisuuden aloilla ja saa työkokemusta räätälöidyistä alan hankkeista ja yrittäjyyskoulutuksesta. Ohjelma antaa opiskelijoille taidot ratkaista alan ongelmia hyödyntämä
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 8000.0 (lähteen summa; tarkista ehdot) ; CoDaS-maisteriohjelmalla on yhteinen osallistumismaksu ja Euroopan komission Erasmus Mundus -ohjelman rahoittama kattava stipendijärjestelmä.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008171>)
+
 ### 85/100 — STRONG — Cybersecurity and Assurance (CYBERSURE, Erasmus Mundus), Master of Science (Technology) (2 yrs)
 
 Aalto-yliopisto
@@ -3107,7 +3131,7 @@ Laajuus: 90.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 13500.0 (lähteen summa; tarkista ehdot) ; Tuition fees for students from outside the EU/EEA countries and Switzerland is EUR 13 500 /academic year. Read more about the tuition fees at Xamk.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Alempi korkeakoulututkinto
+Hakukelpoisuus: TARKISTA: Ulkomainen korkeakoulututkinto (Bachelor), Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-02-15T23:59
 Lähteet: Opintopolku
@@ -5890,29 +5914,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038882>)
 
-### 75/100 — STRONG — Communications and Data Science (Erasmus Mundus), Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Communications and Data Science -maisteriohjelman opiskelijat oppivat monipuolisia ohjelmointitaitoja, erinomaiset matemaattiset taidot, tavoitteellista ongelmanratkaisua sekä tehokasta projektisuunnittelua ja -johtamista. Opiskelija syventää osaamistaan tietoverkkojen ja kyberturvallisuuden aloilla ja saa työkokemusta räätälöidyistä alan hankkeista ja yrittäjyyskoulutuksesta. Ohjelma antaa opiskelijoille taidot ratkaista alan ongelmia hyödyntämä
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 8000.0 (lähteen summa; tarkista ehdot) ; CoDaS-maisteriohjelmalla on yhteinen osallistumismaksu ja Euroopan komission Erasmus Mundus -ohjelman rahoittama kattava stipendijärjestelmä.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008171>)
-
 ### 75/100 — STRONG — Signal Processing and Data Science, Master of Science (Technology) (2 yrs)
 
 Aalto-yliopisto
@@ -6035,10 +6036,10 @@ Turku
 Yhteenveto: The Data Engineering and Artificial Intelligence (AI) program is aimed at engineers in information technology, electronics, or telecommunications who have gained professional experience and wish to deepen their expertise in data management and artificial intelligence. Upon completion, you will earn UAS Master’s degree from a University of Applied Sciences. In the Data Engineering and AI program, your advanced professional competence will expand, 
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 60.0 opintopistettä
-Ajankohta: Syksy 2026 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Avoimen ammattikorkeakoulun opinnot
 Haku: UPCOMING
 Hakuaika päättyy: 2027-04-15T23:59
 Lähteet: Opintopolku
@@ -6142,29 +6143,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042283>)
-
-### 75/100 — STRONG — Digital Industry and AI: Master of Engineering, Master of Business Administration
-
-Kaakkois-Suomen ammattikorkeakoulu
-Kotka, Kouvola
-Yhteenveto: This program is your key to becoming a leader in the digital era A modern industrial business relies on smart and autonomous systems based on data, machine learning, and deep learning. A master’s degree in digital industry and AI gives you the essential and highly valuable knowledge for understanding the current business trends and technologies in the industry sector. You will get tools to analyze data and make smart decisions to maximize profit 
-Koulutustyyppi: MASTER / YAMK
-Laajuus: UNKNOWN
-Ajankohta: Kevät 2027
-Hinta: lukuvuosimaksu: 13500.0 (lähteen summa; tarkista ehdot) ; Tuition fees for students from outside the EU/EEA countries and Switzerland is EUR 13 500 /academic year. Read more about the tuition fees at Xamk.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2026-12-03T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000030310>)
 
 ### 75/100 — STRONG — International Design Business Management, Master of Science (Economics and Business Administration) (2 yrs)
 
@@ -8218,7 +8196,7 @@ Laajuus: 90.0 opintopistettä
 Ajankohta: Kevät 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. More information.
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Avoimen ammattikorkeakoulun opinnot, Opisto- tai ammatillisen korkea-asteen tutkinto, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Opisto- tai ammatillisen korkea-asteen tutkinto, Avoimen yliopiston opinnot
 Haku: CLOSED
 Hakuaika päättyy: 2026-11-11T15:00
 Lähteet: Opintopolku
@@ -9959,6 +9937,29 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044222>)
+
+### 70/100 — STRONG — Johtamisen ja yritysjohtamisen erikoisammattitutkinto
+
+Omnia
+Espoo
+Yhteenveto: Osallistutko työssäsi henkilöstön johtamiseen? Onko vastuullasi yrityksen tai toiminnan johtaminen? Johtamisen ja esihenkilötyön koulutuksesta saat lisävalmiuksia johtamistyöhön, syvennät näkemystäsi tavoitteellisesta ja kannattavasta toiminnasta ja saat työkaluja kehittämiseen. Johtamisen ja yritysjohtamisen erikoisammattitutkinnon avulla kehität omaa johtamisosaamistasi sekä organisaatiosi toimintoja tavoitteellisesti. Koulutus auttaa sinua vah
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: maksullinen: 750.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 6400.0 (lähteen summa; tarkista ehdot) ; 1.8.2026 jälkeen alkavissa koulutuksissa oppisopimuskoulutuksen hinta EU/ETA-kansalaisille on 200€. Omaehtoisen koulutuksen hinta on 750 €. Lukuvuosimaksu muille kuin EU/ETA-kansalaisille on 6 400€. Lue lisää opintojen maksullisuudesta . Peruutusehdot Mikäli opiskelija on ottanut opiskelupaikan vast
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044258>)
 
 ### 65/100 — STRONG — Avoin yo: Tietojenkäsittelytieteen aineopintoja, lv. 2026-2027
 
@@ -14035,28 +14036,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039849>)
 
-### 60/100 — REVIEW — Johtamisen ja yritysjohtamisen erikoisammattitutkinto
-
-Omnia
-Espoo
-Yhteenveto: Osallistutko työssäsi henkilöstön johtamiseen? Onko vastuullasi yrityksen tai toiminnan johtaminen? Johtamisen ja esihenkilötyön koulutuksesta saat lisävalmiuksia johtamistyöhön, syvennät näkemystäsi tavoitteellisesta ja kannattavasta toiminnasta ja saat työkaluja kehittämiseen. Johtamisen ja yritysjohtamisen erikoisammattitutkinnon avulla kehität omaa johtamisosaamistasi sekä organisaatiosi toimintoja tavoitteellisesti. Koulutus auttaa sinua vah
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027
-Hinta: maksullinen: 750.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 6400.0 (lähteen summa; tarkista ehdot) ; 1.8.2026 jälkeen alkavissa koulutuksissa oppisopimuskoulutuksen hinta EU/ETA-kansalaisille on 200€. Omaehtoisen koulutuksen hinta on 750 €. Lukuvuosimaksu muille kuin EU/ETA-kansalaisille on 6 400€. Lue lisää opintojen maksullisuudesta . Peruutusehdot Mikäli opiskelija on ottanut opiskelupaikan vast
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044258>)
-
 ### 60/100 — REVIEW — Hiusalan ammattitaidon päivitys kohti yrittäjyyttä
 
 Vantaan ammattiopisto Varia
@@ -14271,12 +14250,11 @@ Turku
 Yhteenveto: n path studies, you complete the first-year studies of a Master’s degree in a group of degree students in an academic year. The extent of the path studies in Master School is about 30 ECTS. Open Studies are subject to a charge and the price of path studies is EUR 400 (EUR 200 / academic semester). Path studies are full-time studies, and the presence requirement applies path students similarly to degree students.  Master School studies can be comp
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 30.0 opintopistettä
-Ajankohta: Syksy 2026
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
 Hinta: maksullinen: 400.0 (lähteen summa; tarkista ehdot) ; Open UAS path studies are subject to a study fee, 400 €. New path students will receive e-mail instructions for paying the study fee at the start of studies. See more on the Open UAS study fee and our cancellation policy .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: CLOSED
-Hakuaika päättyy: 2026-08-04T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -14295,12 +14273,11 @@ Turku
 Yhteenveto: In path studies, you complete the first-year studies of a Master’s degree in a group of degree students in an academic year. The extent of the path studies in Master School is about 30 ECTS. Open Studies are subject to a charge and the price of path studies is EUR 400 (EUR 200 / academic semester). Path studies are full-time studies, and the presence requirement applies path students similarly to degree students.  Master School studies can be com
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 30.0 opintopistettä
-Ajankohta: Syksy 2026
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
 Hinta: maksullinen: 400.0 (lähteen summa; tarkista ehdot) ; Open UAS path studies are subject to a study fee, 400 €. New path students will receive e-mail instructions for paying the study fee at the start of studies. See more on the Open UAS study fee and our cancellation policy .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: CLOSED
-Hakuaika päättyy: 2026-08-04T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -14311,6 +14288,30 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037991>)
+
+### 55/100 — REVIEW — Digital Industry and AI: Master of Engineering, Master of Business Administration
+
+Kaakkois-Suomen ammattikorkeakoulu
+Kotka, Kouvola
+Yhteenveto: This program is your key to becoming a leader in the digital era A modern industrial business relies on smart and autonomous systems based on data, machine learning, and deep learning. A master’s degree in digital industry and AI gives you the essential and highly valuable knowledge for understanding the current business trends and technologies in the industry sector. You will get tools to analyze data and make smart decisions to maximize profit 
+Koulutustyyppi: MASTER / YAMK
+Laajuus: UNKNOWN
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 13500.0 (lähteen summa; tarkista ehdot) ; Tuition fees for students from outside the EU/EEA countries and Switzerland is EUR 13 500 /academic year. Read more about the tuition fees at Xamk.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-03T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000030310>)
 
 ### 55/100 — REVIEW — International Business Management, Master of Business Administration, Kouvola, full-time studies
 
