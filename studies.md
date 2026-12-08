@@ -2144,6 +2144,81 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041057>)
 
+### 90/100 — STRONG — Oikeus ja tekoäly: johdatus tematiikkaan (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Opintojakso järjestetään Turun yliopistossa ja opetuksen voi seurata myös verkossa. Jakson tentti suoritetaan Exam-tenttipalvelussa. Tenttejä voi tehdä myös muiden Exam-järjestelmää käyttävien korkeakoulujen tenttitiloissa. Alustavan tiedon mukaan jakso järjestetään tammi-maaliskuussa 2026. Tarkemmat tiedot ovat opintojen esittelysivuilla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/oikeustieteellisen-tiedekunnan-opinnot/oikeustie
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-06T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022334>)
+
+### 90/100 — STRONG — Yleinen tekoäly ja teoriat mielestä (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Opintojaksoon kuuluu luentotallenteita ja tapaamisia joko Turun yliopistossa ja verkossa. Tarkista aikataulut ja muut tiedot opintojen esittelysivulta: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/tekoalyakatemia/tekoaly
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022335>)
+
+### 90/100 — STRONG — Oikeus ja tekoäly: julkisen ja yksityisen vallan välissä (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Opintojakso suoritetaan itsenäisesti verkko-opintoina ja siihen sisältyy Exam-tentti. Tenttejä voi tehdä myös muiden Exam-järjestelmää käyttävien korkeakoulujen tenttitiloissa. Alustavan tiedon mukaan opintojakso järjestetään helmi-maaliskuussa 2026. Tarkemmat tiedot ovat opintojen esittelysivuilla. https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/oikeustieteellisen-tiedekunnan-opinnot/oikeustiede https://www.utu.fi/fi/avoin-yliopisto-
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-06T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022338>)
+
 ### 90/100 — STRONG — Avoin yo: Tekoäly, algoritmit ja dataistuminen viestinnän kentällä lv. 2026-2027
 
 Itä-Suomen yliopisto
@@ -2243,6 +2318,31 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017406>)
+
+### 90/100 — STRONG — Open Uni: Digital Transformation in Business, spring 2027, online studies
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Content The main theoretical concepts of digital transformation, the role of digital transformation in the international business. Digital processes, models, and development. Study methods: Online-course, Workshops (online) Studying is independent. Academic studies require self-direction, good study skills, and planning. The course has predetermined completion dates. Retaking an exam or increasing your grade also takes place on these course-speci
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; The study fee is 20 euros per ECTS credit for individual study units, and 15 euros per credit for study modules. The study fee is paid at registration. By paying the study fee, the student receives a temporary right to study that entitles them to attend a particular course. The right to study is cou
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-02-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039534>)
 
 ### 90/100 — STRONG — Avoin yo: Digital Platforms and Analytics, lv. 2026-2027
 
@@ -2443,6 +2543,31 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014963>)
+
+### 90/100 — STRONG — Avoin yo: Kulttuurienvälinen viestintä ja asiakassuhteiden johtaminen, lv.2026-2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Sisältö Kulttuuri, kulttuurienvälinen viestintä, kulttuurinen älykkyys ja kulttuurienvälisen viestinnän keskeiset teoriat. Asiakassuhteet ja niiden kehittyminen (B2C ja B2B näkökulmat). Asiakassuhteiden strateginen johtaminen (segmentointi, avainasiakkuudet, tuottavuus) Suoritustapa: Verkkovälitteiset aikataulutetut luennot ja tehtävät (24 t), itsenäinen työskentely (138 t). Opiskelu on itsenäistä. Akateeminen opiskelu edellyttää itseohjautuvuutt
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-24T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039150>)
 
 ### 90/100 — STRONG — Kauppatieteet: Toimitusketjujen johtaminen (avoin yliopisto-opetus)
 
@@ -5308,126 +5433,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041716>)
-
-### 80/100 — STRONG — Oikeus ja tekoäly: johdatus tematiikkaan (avoin yliopisto-opetus)
-
-Turun yliopisto
-Turku
-Yhteenveto: Opintojakso järjestetään Turun yliopistossa ja opetuksen voi seurata myös verkossa. Jakson tentti suoritetaan Exam-tenttipalvelussa. Tenttejä voi tehdä myös muiden Exam-järjestelmää käyttävien korkeakoulujen tenttitiloissa. Alustavan tiedon mukaan jakso järjestetään tammi-maaliskuussa 2026. Tarkemmat tiedot ovat opintojen esittelysivuilla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/oikeustieteellisen-tiedekunnan-opinnot/oikeustie
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 3.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-06T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022334>)
-
-### 80/100 — STRONG — Yleinen tekoäly ja teoriat mielestä (avoin yliopisto-opetus)
-
-Turun yliopisto
-Turku
-Yhteenveto: Opintojaksoon kuuluu luentotallenteita ja tapaamisia joko Turun yliopistossa ja verkossa. Tarkista aikataulut ja muut tiedot opintojen esittelysivulta: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/tekoalyakatemia/tekoaly
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 3.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2026-12-31T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022335>)
-
-### 80/100 — STRONG — Oikeus ja tekoäly: julkisen ja yksityisen vallan välissä (avoin yliopisto-opetus)
-
-Turun yliopisto
-Turku
-Yhteenveto: Opintojakso suoritetaan itsenäisesti verkko-opintoina ja siihen sisältyy Exam-tentti. Tenttejä voi tehdä myös muiden Exam-järjestelmää käyttävien korkeakoulujen tenttitiloissa. Alustavan tiedon mukaan opintojakso järjestetään helmi-maaliskuussa 2026. Tarkemmat tiedot ovat opintojen esittelysivuilla. https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/oikeustieteellisen-tiedekunnan-opinnot/oikeustiede https://www.utu.fi/fi/avoin-yliopisto-
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 3.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 54.0 (lähteen summa; tarkista ehdot)
-Toteutus: ONLINE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-06T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000022338>)
-
-### 80/100 — STRONG — Open Uni: Digital Transformation in Business, spring 2027, online studies
-
-Itä-Suomen yliopisto
-Kuopio
-Yhteenveto: Content The main theoretical concepts of digital transformation, the role of digital transformation in the international business. Digital processes, models, and development. Study methods: Online-course, Workshops (online) Studying is independent. Academic studies require self-direction, good study skills, and planning. The course has predetermined completion dates. Retaking an exam or increasing your grade also takes place on these course-speci
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 6.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; The study fee is 20 euros per ECTS credit for individual study units, and 15 euros per credit for study modules. The study fee is paid at registration. By paying the study fee, the student receives a temporary right to study that entitles them to attend a particular course. The right to study is cou
-Toteutus: ONLINE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-02-15T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039534>)
-
-### 80/100 — STRONG — Avoin yo: Kulttuurienvälinen viestintä ja asiakassuhteiden johtaminen, lv.2026-2027
-
-Itä-Suomen yliopisto
-Kuopio
-Yhteenveto: Sisältö Kulttuuri, kulttuurienvälinen viestintä, kulttuurinen älykkyys ja kulttuurienvälisen viestinnän keskeiset teoriat. Asiakassuhteet ja niiden kehittyminen (B2C ja B2B näkökulmat). Asiakassuhteiden strateginen johtaminen (segmentointi, avainasiakkuudet, tuottavuus) Suoritustapa: Verkkovälitteiset aikataulutetut luennot ja tehtävät (24 t), itsenäinen työskentely (138 t). Opiskelu on itsenäistä. Akateeminen opiskelu edellyttää itseohjautuvuutt
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 6.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
-Toteutus: ONLINE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-24T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039150>)
 
 ### 80/100 — STRONG — Kansainvälinen politiikka, Politiikan tutkimuksen maisteriohjelma, Yhteiskuntatieteiden maisteri (2 v), syksy 2027
 
@@ -13958,7 +13963,7 @@ Hinta: Maksuton
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T23:59
+Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -15296,6 +15301,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044302>)
+
+### 55/100 — REVIEW — Onnistu ihmisten johtajana, jatkuva haku
+
+Keuda
+Järvenpää
+Yhteenveto: Onnistu ihmisten johtamisessa ja saa työyhteisösi kukoistamaan! Ihmisten ja osaamisen johtaminen on kaikkien esihenkilöiden keskeinen taito. Tämä monimuotokoulutus, joka yhdistää itseohjautuvaa verkko-opiskelua ja ryhmäcoachausta, antaa sinulle hyvät valmiudet onnistua ihmisten ja osaamisen johtamisessa riippumatta toimialasta. Ihmisten ja osaamisen johtamisessa painotamme työhyvinvointinäkökulmaa. Koulutus on sinulle, joka haluat onnistua ihmist
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 200.0 (lähteen summa; tarkista ehdot) ; Oppisopimuksena ja koulutussopimuksena koulutus on maksuton. Ilman oppi- tai koulutussopimusta tutkinnon osan opiskelumaksu on 200 euroa tutkinnon osaa kohden. Opiskelumaksu laskutetaan pääsääntöisesti yhdessä erässä opintojen alettua. Opiskelumaksua ei palauteta. Lisätietoa opiskelumaksusta. Jos ol
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044398>)
 
 ### 50/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, polkuopinnot
 
