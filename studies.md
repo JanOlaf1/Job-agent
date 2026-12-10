@@ -10016,6 +10016,115 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001491>)
 
+### 70/100 — STRONG — Business Design (YAMK)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Asiakastarve
+- Arvolupaus 
+- Liiketoimintamalli 
+- Liiketoimintakokeilu
+
+Opintojakso on YAMK-tasoinen.
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045071>)
+
+### 70/100 — STRONG — Startup Business School (YAMK)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen
+- Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen
+- Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen
+
+Opintokokonaisuus on YAMK-tasoinen.
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 15.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 225.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045117>)
+
+### 70/100 — STRONG — Kyberturvallisuuden johtaminen (YAMK)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Organisaation kyberturvallisuusriskit
+- Riskienhallintametodit
+- Kyberturvallisuusriskien analysointi ja kehittämissuunnitelmat
+
+Opintojakso on YAMK-tasoinen.
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045086>)
+
+### 70/100 — STRONG — Liiketoiminnan erikoisammattitutkinto
+
+Sasky oppisopimus- ja työelämäpalvelut
+Sastamala
+Yhteenveto: Liiketoiminta muuttuu nopeasti ja alalla on hyvin moninaisia ja nopeasti muuntuvia työtehtäviä. Liiketoiminnan erikoisammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa vaativissa  liiketoiminnan asiantuntija- tai esimiestehtävissä. Opiskelija kehittää taitojaan erityisesti asiakaslähtöisen liiketoimintaosaamisen johtamisen ja kehittämisen näkökulmasta. Opiskelija vahvistaa taitojaan toimia erilai
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-06T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044118>)
+
 ### 65/100 — STRONG — Avoin yo: Tietojenkäsittelytieteen aineopintoja, lv. 2026-2027
 
 Itä-Suomen yliopisto
@@ -11046,6 +11155,60 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039958>)
+
+### 65/100 — STRONG — Tekoälystä työelämätaito
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tekoälyn käyttö tarjoaa mahdollisuuksia tuottavuuden parantamiseen, uusien ratkaisujen löytämiseen, nopeaan suorittamiseen ja automatisointiin. Tekoälyä voidaan oikein käytettynä hyödyntää ideoinnin tukena, tiedonhaussa, apuna opetuksessa ja arvioinnissa. Tekoälyn käyttöön liittyy mahdollisuuksien lisäksi vastuuta ja rajoitteita.
+
+Tekoälyn kriittinen ja vastuullinen käyttö on välttämätöntä. Sen tuottama tieto ei ole aina täysin luotettavaa tai ee
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044816>)
+
+### 65/100 — STRONG — Markkinointi & myynti haltuun
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Kokonaisuus muodostuu kolmesta toisiaan tukevasta opintojaksosta, joissa perehdyt markkinoinnin ja myynnin keskeisiin osa-alueisiin.
+
+Markkinoinnin perusteet: opit analysoimaan markkinoiden toimintaympäristöä (mm. PESTE), ymmärtämään kuluttajakäyttäytymistä ja määrittelemään asiakassegmenttejä. Perehdyt 4P-malliin (tuote, hinta, saatavuus, viestintä) ja opit soveltamaan kilpailukeinoja käytännössä.
+
+Markkinointisuunnitelman laatiminen: syvennät o
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 15.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 150.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045157>)
 
 ### 60/100 — REVIEW — Avoin yo: Johdatus tietojenkäsittelytieteisiin, syksy 2026
 
@@ -14138,6 +14301,1830 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044232>)
 
+### 60/100 — REVIEW — Blended teaching, Lpr, Software Maintenance
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Lectures 14 h, homework 20 h, Period 3.Lectures 14 h, homework 20 h, Period 4.Reading assignments, project assignments 94 h. Total 162 h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044615>)
+
+### 60/100 — REVIEW — Blended teaching, Lpr, Software Project Management
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Period 3:online lectures, reading and quizzes 12h; on-campus seminars 12h; individual home assignments 18h; group project work 32h; midterm online self-test 3h. Period 4: online lectures, reading, and quizzes 12h; on-campus seminars 12h;individual home assignments 18h; group project work and presentation 36h; final on-campus exam 7h.Total workload 162h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044528>)
+
+### 60/100 — REVIEW — Online teaching, Software Engineering work practise
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Course consists visiting lectures / seminars, in lecture exercises (part of course task work), topic discussions, case studies (in form of course task) and course reflection document. Lectures 16h, reading and weekly tasks, personal reflection work and course ending extended task 65h. Total workload 81 hours.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044532>)
+
+### 60/100 — REVIEW — Blended teaching, Lahti, Software Project Management (Lahti)
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Period 3: online lectures, reading and quizzes 12h; on-campus seminars 12h; individual home assignments 12h; midterm online self-test 3h. Period 4: online lectures, reading, and quizzes 12h; on-campus seminars 12h; individual home assignments 12h; final on-campus exam 6h. Total workload 81h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044527>)
+
+### 60/100 — REVIEW — Blended teaching, Lpr, Lahti, Cyber Security of Software Systems
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: 3 ECTS Cybersecurity course offered every spring. This course utilizes blended learning and can be completed remotely.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044529>)
+
+### 60/100 — REVIEW — Blended teaching, Lahti, Software development with the C-programming language for international programs
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Lectures 28 h, Classroom exercises 12 h, Solving weekly exercise tasks 42 h, Project work 40 h, Self-study 40 h. Total workload 162 h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044521>)
+
+### 60/100 — REVIEW — Tekoäly ja tietosuoja
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojaksolla tarkastelet tekoälyn käyttöä tietosuojan näkökulmasta. Keskeisiä teemoja ovat henkilötietojen ja erityisten henkilötietoryhmien käsittely, tietosuoja-asetuksen (GDPR) ja tekoälyasetuksen (AI Act) keskeiset vaatimukset sekä tekoälypalveluihin syötettävän tiedon arviointi. Perehdyt tekoälyn käyttöön liittyviin tietosuoja- ja tietoturvariskeihin sekä opit tunnistamaan tilanteita, joissa tekoälysovellusten käyttö voi vaikuttaa henkilöt
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044776>)
+
+### 60/100 — REVIEW — Tekoäly johtamisessa
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson keskeinen sisältö:
+• tekoälyn perusteet ja johtamisen osa-alueet
+• datavetoisen johtamisen mallit
+• tekoälyn rooli päätöksenteossa, henkilöstöjohtamisessa ja strategiatyössä
+• tekoälyn eettiset ja juridiset näkökulmat
+• tekoälyn ja ihmisen yhteistyö
+• tekoälyratkaisujen käyttöönotto organisaatiossa
+• tekoälyn SWOT-analyysi johtamisessa
+• tekoälyn vaikutus työhyvinvointiin ja organisaatiokulttuuriin
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044941>)
+
+### 60/100 — REVIEW — Verkko-opetus, Non-stop, AT00DG89-3002, Tekoäly tutuksi
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Itsenäisesti suoritettava verkkokurssi, jonka voit suorittaa oman aikataulun puitteissa lukuvuoden aikana.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045207>)
+
+### 60/100 — REVIEW — Digitaalisuus ja tekoäly sosiaalialalla
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tarkista tieto korkeakoulun sivuilta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045075>)
+
+### 60/100 — REVIEW — Tekoäly ja toimisto-ohjelmat
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojaksolla tutustut tekoälyominaisuuksien käyttöön yleisimmissä toimisto-ohjelmissa. Harjoittelet tekstien kirjoittamista, muokkaamista ja tiivistämistä sekä tekoälyn hyödyntämistä tiedon käsittelyssä. Lisäksi perehdyt esitysten, raporttien ja muiden työelämän dokumenttien laatimiseen tekoälyn avulla. Tarkastelet myös tekoälyn hyötyjä, rajoituksia ja vastuullista käyttöä osana päivittäistä työskentelyä.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044773>)
+
+### 60/100 — REVIEW — Tekoäly markkinoinnin tukena
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa.
+
+Opintojakson aiheita ovat:
+
+1.	Johdatus tekoälyyn
+2.	Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet
+3.	Tekoälytyökalut markkinoinnissa
+4.	Käytännön harjoitukset
+5.	Eettiset näkökulm
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044795>)
+
+### 60/100 — REVIEW — Tekoäly markkinoinnin tukena
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa.
+
+Opintojakson aiheita ovat:
+
+1.	Johdatus tekoälyyn
+2.	Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet
+3.	Tekoälytyökalut markkinoinnissa
+4.	Käytännön harjoitukset
+5.	Eettiset näkökulm
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045245>)
+
+### 60/100 — REVIEW — Tekoäly opettajan työkaverina
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tekoäly opettajan työkaverina on opetus-, ohjaus- ja kasvatustehtävissä toimiville suunnattu käytännönläheinen opintojakso, joka tukee sinua jokapäiväisessä työarjessasi.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044980>)
+
+### 60/100 — REVIEW — Tekoälyn perusteet työelämässä
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojaksolla perehdyt tekoälyn perusteisiin, sen toimintaperiaatteisiin ja käyttömahdollisuuksiin opiskelussa, työelämässä ja arjessa. Tutustut generatiiviseen tekoälyyn sekä opit hyödyntämään tekoälytyökaluja vastuullisesti ja tarkoituksenmukaisesti.
+
+Opintojakson aihealueet:
+- tekoälyn peruskäsitteet ja kehitys
+- tekoälyn toimintaperiaatteet ja eri muodot
+- generatiivinen tekoäly ja suuret kielimallit
+- tekoälyn hyödyntäminen arjessa
+- tehokk
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044778>)
+
+### 60/100 — REVIEW — Verkko-opetus Non-stop LLABTO26-27 LLABTOTA  AL00CX16, Prosessilouhinta, ohjelmistorobotti ja tekoäly
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Opintojakso on 100 % verkkototeutus, jonka voi suorittaa itselle sopivana aikana ja omaan tahtiin. Opintojaksolla perustiedot opitaan mikro-oppimisen menetelmin pienissä osissa (mahdollista myös mobiilisti), käytännön harjoituksiin tarvitset tietokoneen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044670>)
+
+### 60/100 — REVIEW — Kehittämistehtävä: Tekoäly opettajan työkaverina
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Opintojaksolla syvennät tekoälyosaamistasi kehittämisprojektin kautta. Projektin tuotos voi olla esimerkiksi
+
+- koulutusmateriaali 
+- tekoälyohjeistus 
+- tekoälyavustaja 
+
+Opintojakson sisältö koostuu seuraavista osa-alueista: 
+
+Tekoäly opetuksen kehittämisessä 
+- tekoälyn strateginen käyttö opetuksessa 
+- tekoälyn rooli tiimissä ja organisaatiossa 
+
+Kehittämisprojektin suunnittelu 
+- tavoitteiden määrittely 
+- kohderyhmän ja toteut
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045142>)
+
+### 60/100 — REVIEW — Tekoälyn lukutaito, data ja luotettavuus
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Kurssilla perehdytään tekoälyn lukutaitoon, kriittiseen tekoälyn käyttöön sekä tekoälyn merkitykseen nyky-yhteiskunnassa. Tutustut opinnolla tekoälyn toimintaperiaatteisiin, mahdollisuuksiin ja rajoitteisiin, sen käyttämään dataan sekä opit arvioimaan tekoälyn tuottamaa sisältöä lähdekriittisesti. Opinnolla käsitellään erityisesti hallusinaatioita, vinoumia, eettisiä kysymyksiä sekä tekoälyn yhteiskunnallisia vaikutuksia. Lisäksi harjoitellaan ge
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044777>)
+
+### 60/100 — REVIEW — Kohti AMK-opintoja: tekoäly oman oppimisen tukena
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Itsenäinen verkko-opintojakso koostuu neljästä osa-alueesta:
+
+- oman oppimisen tukeminen tekoälyn avulla: tiedon selkeyttäminen, keskustelun harjoittelu vieraalla kielellä, tiedon paloittelu, aikatauluttaminen
+
+- tekstin generointi tekoälyn avulla
+
+- tekoälyavusteinen tiedonhaku
+
+- tekoälytyökaluja hyödyntävä audiovisuaalinen esittäminen
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 0.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045105>)
+
+### 60/100 — REVIEW — Asiakkuudet ja myynti  (nonstop)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Asiakaslähtöinen myyntiprosessi vaiheittain 
+- Asiakkaan tunnistaminen, määrittäminen ja asiakaskokemuksen kehittäminen 
+- Asiakashallinta sekä myyntityö kannattavasti ja strategisesti
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045014>)
+
+### 60/100 — REVIEW — Business Writing/E, Business Writing
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: This is an online course taught through Moodle. There are no regular lessons for this course and all work is completed by students independently.Equivalent to 3 credits (about 80 hours of work). The workload consists of studying the course materials, completing practice exercises, and completing written assignments.Assignment deadlines are provided in Moodle and students are expected to return assignments by the given deadlines. Grading penalties
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044688>)
+
+### 60/100 — REVIEW — Business Writing/C, Business Writing
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Online via Moodle. Individual and teamwork. Independent study, guidance provided by the teacher on request (via email). Assignments to complete according to instructions and to hand in for the teacher to provide feedback and assessment. Self-evaluation. No scheduled meetings, no contact classes either online or on campus. Students must adhere to given deadlines for assignments.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044687>)
+
+### 60/100 — REVIEW — Business English
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Asiatekstin lukeminen, yrityksen toiminnan esittely, yritysmuodot, osto-/myyntiprosessi, suullinen ja kirjallinen viestintä liike-elämässä, muistiot ja raportointi.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044663>)
+
+### 60/100 — REVIEW — Business Design (nonstop)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Liiketoimintamuotoilun työkalut
+- Liiketoimintamuotoilun facilitointi
+- Prototyypit ja liiketoiminnan kokeilut
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045009>)
+
+### 60/100 — REVIEW — Blended teaching, Lpr, Business Ethics
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Online lectures and videos 12 h, course readings 14 h, online reflection assignments 9 h, optional workshop 2 h, independent essay preparation 40 h, essay as an electronic exam 3 h. Total hours 80 h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044601>)
+
+### 60/100 — REVIEW — Startup Business School (engl.)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Creating customer relationships and searching, finding or creating business opportunities
+- Creating solutions and creating service and product concepts
+- Creating a business model and creating the conditions for profitability
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 15.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 225.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045113>)
+
+### 60/100 — REVIEW — Startup Business School  (nonstop)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen
+- Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen
+- Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 15.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 225.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045027>)
+
+### 60/100 — REVIEW — Online teaching, Investment and Business Analysis with Excel
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Scheduled teacher-supported learning via Moodle. Self-preparation for the course with reading and video materials (10 h), working with video-tutorials of the course program (20 h), independent exercise work (100 h), peer to peer evaluation (20 h), moodle tests preparation (10h). Total workload for the student 160 h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044606>)
+
+### 60/100 — REVIEW — Could I Become a Bachelor of International Business?
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Are you interested in developing expertise required in global business? Do you like to learn in cross-cultural teams and close cooperation with companies?
+
+The Degree Programme in International Business enables students to develop expertise required in global business. The main focus of the studies is on international marketing as a part of successful business. Throughout the studies, students work in cross-cultural teams and develop their profes
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044819>)
+
+### 60/100 — REVIEW — Could I Become a Bachelor of International Business?
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Are you interested in developing expertise required in global business? Do you like to learn in cross-cultural teams and close cooperation with companies?
+
+The Degree Programme in International Business enables students to develop expertise required in global business. The main focus of the studies is on international marketing as a part of successful business. Throughout the studies, students work in cross-cultural teams and develop their profes
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045274>)
+
+### 60/100 — REVIEW — Energiapalvelujen johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Professional tasks:
+• Management of the energy services to meet customer needs
+• Leading a professional team
+• Improving energy and service efficiency and carrying out continuous development processes
+Product:
+• A portfolio based on case study assignments on energy service management, energy efficiency solutions and professional team leadership.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044916>)
+
+### 60/100 — REVIEW — Henkilöstöresurssien johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tällä opintojaksolla pureudutaan henkilöstöresurssien johtamiseen strategisena kokonaisuutena, jossa päätökset näkyvät sekä tuloksellisuudessa että ihmisten sitoutumisessa. Opintojakso tarkastelee henkilöstöjohtamista koko elinkaaren näkökulmasta: ennakoivasta henkilöstösuunnittelusta rekrytointiin, osaamisen kehittämiseen, motivointiin ja muutostilanteiden johtamiseen.
+
+Opintojakson sisältöjä ovat:
+
+-       Strateginen henkilöstöjohtaminen ja he
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044786>)
+
+### 60/100 — REVIEW — Johtaminen sosiaalialalla
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tarkista tieto korkeakoulun sivuilta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045000>)
+
+### 60/100 — REVIEW — Moninaisuuden johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson aihealueet:
+- Moniaisuuden käsitteen määrittäminen,
+- moninaisuuden johtamisen viitekehys,
+- moninaisuuden johtaminen osana organisaation strategista suunnittelua ja johtamista,
+- moninaisuuden johtaminen henkilöstöstrategian ja henkilöstöjohtamisen näkökulmasta,
+- moninaisuuden johtamisen rajapinnat organisaation ulkoisiin ja sisäisiin sidosryhmiin,
+- moninaisuuden johtaminen osana ennakoivaa johtamistyöskentelyä
+- moninaisuuden joh
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044956>)
+
+### 60/100 — REVIEW — Myyntiprosessin johtaminen
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Myyntiprosessin vaiheiden tunnistaminen ja myyntiprosessin suunnittelu. Myyntiprosessin ja – tiimin johtaminen ja tulosten seuranta. Vuorovaikutusosaaminen, asiakkuuksien hallinta ja myyntitunnelin tuntemus.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044631>)
+
+### 60/100 — REVIEW — Tapahtumien johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tapahtuman johtamiseen liittyy monia eri tehtäviä ja vastuita. Näitä ovat muun muassa tapahtuman suunnittelu, tarvittavien resurssien hankkiminen, markkinointi, ohjelmien järjestäminen, kustannusten hallinta, turvallisuuden varmistaminen ja palautteen kerääminen.
+
+Tapahtumassa on oltava riittävästi henkilökuntaa, joka vastaa tapahtuman sujuvuudesta ja turvallisuudesta. Tapahtuman johtaminen on moninainen prosessi, joka vaatii huolellista suunnitt
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044763>)
+
+### 60/100 — REVIEW — Tiedolla johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tiedolla johtaminen sisältää monia erilaisia ulottuvuuksia tiedon hyödyntämisestä organisaatiossa. Paljon puhutaan tilastollisen informaation hyödyntämisestä, mutta se on vain yksi tiedon muoto. Tällä kurssilla käsittelemme erilaisia tiedon muotoja ja niiden hyödyntämistä.
+
+Kurssilla tutustumme tiedolla johtamisen teoriaan sekä teemme jokainen oman BI alustan.
+
+Opinto on YAMK-tasoinen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044973>)
+
+### 60/100 — REVIEW — Vastuullinen johtaminen
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Opintojakso on YAMK-tasoinen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045092>)
+
+### 60/100 — REVIEW — Johtaminen ja hankinnat - projekti
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Projektin toteuttaminen
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045077>)
+
+### 60/100 — REVIEW — Johtaminen monialaisissa tiimeissä
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tarkista tieto korkeakoulun sivuilta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045136>)
+
+### 60/100 — REVIEW — Kansainvälisten suurhankkeiden johtaminen
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Kansainvälisten suurhankkeiden johtaminen -kurssi tarjoaa opiskelijoille syvällisen ymmärryksen suurten ja monimutkaisten energia-alan hankkeiden johtamisesta ja projektinhallinnasta kansainvälisessä toimintaympäristössä. Kurssin tavoitteena on kehittää opiskelijan kykyä suunnitella ja hallita monivaiheisia suurhankkeita, joissa huomioidaan tekniset, taloudelliset ja ympäristöön liittyvät vaatimukset sekä eri sidosryhmien ja markkinoiden vaikutus
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044660>)
+
+### 60/100 — REVIEW — Strateginen suunnittelu ja johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tällä opintojaksolla syvennyt strategiatyön ytimeen ja opit rakentamaan, johtamaan ja uudistamaan organisaation strategiaa asiakaslähtöisesti ja eettisesti kestävästi. Saat käytännölliset valmiudet strategiseen suunnitteluun, asiakkuuksien johtamiseen ja hallitustyöskentelyyn sekä strategian vaikuttavuuden seurantaan ja kehittämiseen muuttuvassa toimintaympäristössä.
+
+Opintojakson sisältöjä ovat:
+- Strategian suunnitteluprosessi
+- Strateginen suu
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045325>)
+
+### 60/100 — REVIEW — Taloutta johtamista varten
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Taloudellinen ymmärrys on keskeinen osa vaikuttavaa johtamista ja kestävää liiketoimintaa. Tällä opintojaksolla kehität taloudellisten tunnuslukujen lukutaitoa ja opit hyödyntämään talouslukujen analyysia organisaation toiminnan suunnittelussa, johtamisessa ja päätöksenteossa. Opintojakso yhdistää kustannus- ja kannattavuusajattelun, taloudellisen herkkyysanalyysin sekä oman talouden johtamisen osaksi kokonaisvaltaista itsensä ja liiketoiminnan j
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045324>)
+
+### 60/100 — REVIEW — Tiedolla johtaminen tapahtumatuotannossa
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson keskeiset aihealueet:
+- Tiedolla johtamisen perusteet
+- Hiljainen tieto tapahtumatuotannossa
+- Seurantamittareiden tekeminen
+- Mittareiden analyysi
+- Teknologisia ratkaisuja tiedolla johtamiseen
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044766>)
+
+### 60/100 — REVIEW — Tiedolla johtamisen perusteet
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tiedolla johtamisen perusteet -opintojaksolla poraudumme tiedolla johtamisen eri osa-alueisiin ja sinulle muodostuu kokonaiskuva sen mahdollisuuksista, hyödyistä sekä myös onnistumisen avaimista. Tietojohtamista lähestytään organisaatioiden käytännön toiminnan kautta ja eritellään organisaatioiden erilaisia tarpeita datan ja tiedon hyödyntämisessä. Lisäksi luodaan katsaus siihen, minkälaisia teknologioita eri tarpeet vaativat.
+
+Keskeiset sisältöa
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044871>)
+
+### 60/100 — REVIEW — Tiedolla johtamisen perusteet
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Tiedolla johtamisen perusteet -opintojaksolla poraudumme tiedolla johtamisen eri osa-alueisiin ja sinulle muodostuu kokonaiskuva sen mahdollisuuksista, hyödyistä sekä myös onnistumisen avaimista. Tietojohtamista lähestytään organisaatioiden käytännön toiminnan kautta ja eritellään organisaatioiden erilaisia tarpeita datan ja tiedon hyödyntämisessä. Lisäksi luodaan katsaus siihen, minkälaisia teknologioita eri tarpeet vaativat.
+
+Keskeiset sisältöa
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045346>)
+
+### 60/100 — REVIEW — Tiedon johtaminen organisaatiossa
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Oletko miettinyt, mitä oikeastaan tarkoittavat tiedon johtaminen, data management ja data governance? Miksi ne ovat niin tärkeitä tietojohtamisessa? Ja mitä osia niihin liittyy?
+
+Kurssilla käymme läpi tiedon hallintamalleja, dokumenttien hallintaa, tietojärjestelmän (sisältäen ihmisten toiminta/prosessit, data, sovellukset, fyysinen infra) mallintamista, tiedolla johtamisen ekosysteemi ajattelua, tiedon johtamisen kehitysasteita ja kehittämisen m
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044895>)
+
+### 60/100 — REVIEW — Tiedon johtaminen organisaatiossa
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Oletko miettinyt, mitä oikeastaan tarkoittavat tiedon johtaminen, data management ja data governance? Miksi ne ovat niin tärkeitä tietojohtamisessa? Ja mitä osia niihin liittyy?
+
+Kurssilla käymme läpi tiedon hallintamalleja, dokumenttien hallintaa, tietojärjestelmän (sisältäen ihmisten toiminta/prosessit, data, sovellukset, fyysinen infra) mallintamista, tiedolla johtamisen ekosysteemi ajattelua, tiedon johtamisen kehitysasteita ja kehittämisen m
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045374>)
+
+### 60/100 — REVIEW — Tiimityön johtaminen ja talous
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Organisaatio ja johtamisen rakenteet 
+- Ihmissuhdetaidot ja tiimityö 
+- Lait ja etiikka
+- Johtamisen työkalut
+- Tuloksellisuus
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 4.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045097>)
+
+### 60/100 — REVIEW — Työkyvyn ja työhyvinvoinnin johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson aiheita ovat
+- Työkyvyn ja työhyvinvoinnin moninaisuus
+- Esihenkilötyö työkyvyn ja työhyvinvoinnin johtamisessa
+- Työterveysyhteistyö, yhteistoiminta, työsuojelu ja luottamushenkilötyö
+- Työhyvinvointia ohjaava lainsäädäntö
+- Esihenkilötyö ja hyvinvoinnin edistäminen ja menetelmät
+- Eri roolien vastuut ja velvollisuudet työkyvyn ja työhyvinvoinnin tukemisessa ja edistämisessä.
+
+Opintojakso sopii sinulle, joka haluat kehittää osaamist
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044804>)
+
+### 60/100 — REVIEW — Työkyvyn ja työhyvinvoinnin johtaminen
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson aiheita ovat
+- Työkyvyn ja työhyvinvoinnin moninaisuus
+- Esihenkilötyö työkyvyn ja työhyvinvoinnin johtamisessa
+- Työterveysyhteistyö, yhteistoiminta, työsuojelu ja luottamushenkilötyö
+- Työhyvinvointia ohjaava lainsäädäntö
+- Esihenkilötyö ja hyvinvoinnin edistäminen ja menetelmät
+- Eri roolien vastuut ja velvollisuudet työkyvyn ja työhyvinvoinnin tukemisessa ja edistämisessä.
+
+Opintojakso sopii sinulle, joka haluat kehittää osaamist
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045251>)
+
+### 60/100 — REVIEW — Marketing and Events
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tarkista tieto korkeakoulun sivuilta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044457>)
+
+### 60/100 — REVIEW — Contact teaching, Lpr, Introduction to Digital Marketing (SIB students)
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: 14h of interactive lectures, 22h of article assignments, 30h of independent online learning including videos provided, 12h of preparing for exam, 2h of Moodle examination. Total 80 h.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044599>)
+
+### 60/100 — REVIEW — HELSINKI: Monimuoto-opetus, Digital Technologies in Marketing
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Bekanta dig noggrant med [anmälningsvillkoren](https://www.hanken.fi/sv/sok-till-hanken/utbildningar/oppna-universitetsstudier/utbud-anmalan-och-villkor) och informationen om studierna före du anmäler dig. Anmälan är bindande.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045531>)
+
+### 60/100 — REVIEW — Digitaalinen markkinointi (opintoseteli)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Digitaalisen markkinoinnin strategiset toimintatavat
+- Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut
+- Markkinoinnilliset menetelmät työelämässä
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045066>)
+
+### 60/100 — REVIEW — Digitaalinen markkinointi  (nonstop)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Digitaalisen markkinoinnin strategiset toimintatavat
+- Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut
+- Markkinoinnilliset menetelmät työelämässä
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045067>)
+
+### 60/100 — REVIEW — Kestävä ja kehittyvä markkinointi
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Vastuullinen kuluttajakäyttäytyminen
+- Maineen hallinta
+- Markkinoijan velvoitteet ja vastuullisuus
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044438>)
+
+### 60/100 — REVIEW — Urheilumarkkinointi ja brändi
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Urheilumarkkinoinnin ja brändinhallinnan keskeiset periaatteet 
+- Urheilualan tuotteiden ja palveluiden markkinointi
+- Brändin rakennus ja hallinta
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045102>)
+
+### 60/100 — REVIEW — HAMKDiili: Liiketoiminta ja markkinointi (opintoseteli)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Markkinoinnin perusteet
+- Liiketoiminnan kehittämisen perusteet
+- Viestintä ja vuorovaikutus tiimissä
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 4.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 0.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045006>)
+
+### 60/100 — REVIEW — HAMKDiili: Liiketoiminta ja markkinointi  (nonstop)
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: - Markkinoinnin perusteet
+- Liiketoiminnan kehittämisen perusteet
+- Viestintä ja vuorovaikutus tiimissä
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 4.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045007>)
+
+### 60/100 — REVIEW — Tapahtuman digitaalinen markkinointi ja analytiikka
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojaksolla perehdyt digitaalisen markkinoinnin keskeisimpiin menetelmiin ja työkaluihin sekä opit, miten niitä voi soveltaa tapahtuman markkinoinnissa. Opintojaksolla harjoittelet digitaalisen markkinoinnin työkalujen käyttöä sekä opit analysoimaan ja visualisoimaan digitaalisista kanavista saatua dataa tapahtuman markkinoinnissa.
+
+1. Digitaalisen markkinoinnin työkalut ja menetelmät:
+•	Sisältömarkkinointi
+•	Hakukonenäkyvyys Googlessa (ilmain
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 45.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045218>)
+
+### 60/100 — REVIEW — Valmiin liiketoiminnan mahdollisuudet
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Opintojakson aiheita ovat:
+- markkinatestattuun liiketoimintaan perustuva yrittäjyys: omistajanvaihdos, sukupolven vaihdos tai yrityskauppa, franchising-yrittäjyys ja lisenssin ostaminen,
+- kohteen määrittäminen ja arviointi sekä hinnan määrittely,
+- omistajuuden vaihdosprosessi, sopimukset ja oikeudelliset kysymykset,
+- strateginen arviointi ja suunnittelu.
+
+Opintojakso on YAMK-tasoinen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044958>)
+
+### 60/100 — REVIEW — Verkko-opetus non-stop TLPRSAT24S HLABTO26-27 MLABTO26-27 TLABTO26-27 AY00CU16-3011, Yrittäjyys
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Itsenäisesti opiskeltava, ajasta ja paikasta riippumaton nonstop-toteutus. Suorittamisen voi aloittaa milloin tahansa ilmoittautumisajan päättymiseen saakka. Kaikki opintojakson materiaalit ja tehtävät löytyvät opintojakson Moodle-alustalta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 30.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045194>)
+
+### 60/100 — REVIEW — Innovatiivinen yrittäjyys
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: • Innovatiivisen yrittäjyyden ja innovaation käsitteet
+• Luova ongelmanratkaisuprosessi ja ideointimenetelmät (Työpaja tapahtumat)
+• Asiakaslähtöinen ajattelu ja arvolupaukset
+• Kannattavien liiketoimintamahdollisuuksien tunnistaminen ja arviointi (Business Model Canvas-  malliin pohjautuen)
+• Monialaisen yhteistyön ja tiimityöskentelyn merkitys innovaatioprosessissa (työpajat)
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045147>)
+
+### 60/100 — REVIEW — Yhteiskunnallinen yrittäjyys
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Tarkista tieto korkeakoulun sivuilta.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 15.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044459>)
+
+### 60/100 — REVIEW — SOTE-alan yrittäjyys
+
+Karelia-ammattikorkeakoulu
+Joensuu
+Yhteenveto: Haluatko tehdä työtäsi enemmän omien arvojesi mukaisesti, esimerkiksi huomioiden paremmin omat innovaatiosi, kestävän kehityksen tai megatrendit? Voisitko hyödyntää osaamistasi yrittäjämäisesti ja luoda uusia uramahdollisuuksia? Tämä opintojakso tarjoaa sinulle käytännönläheisen polun sote-alan yrittäjyyteen – ilman, että tarvitset valmista liikeideaa.
+
+Opintojaksolla tutustut sote-alan yrittäjyyden mahdollisuuksiin, voit kehittää oman palvelulii
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 75.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044953>)
+
+### 60/100 — REVIEW — Contact teaching, Lahti, Omistajaohjaus, yrittäjyys ja yrityksen uudistuminen
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Luennot 18 tuntia, 3. periodi. Itsenäistä työskentelyä 42 tuntia. Yksilö- ja ryhmäharjoituksia 102 tuntia. Kokonaisuudessaan 162 tuntia.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 90.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044566>)
+
+### 60/100 — REVIEW — Kestävän johtamisen ulottuvuudet
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet
+
+Moduuli 2: Vastuullisuus organisaatioissa
+
+Moduuli 3: Strateginen johtaminen
+
+Moduuli 4: Tiimin lähijohtaminen
+
+Moduuli 5: Tunneäly johtamisessa
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044653>)
+
+### 60/100 — REVIEW — Kestävän johtamisen ulottuvuudet
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet
+
+Moduuli 2: Vastuullisuus organisaatioissa
+
+Moduuli 3: Strateginen johtaminen
+
+Moduuli 4: Tiimin lähijohtaminen
+
+Moduuli 5: Tunneäly johtamisessa
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 50.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045180>)
+
 ### 55/100 — REVIEW — Tietojenkäsittelytieteen maisteriohjelma, filosofian maisteri (2 v), kevät 2027
 
 Jyväskylän yliopisto
@@ -15469,6 +17456,75 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044398>)
 
+### 55/100 — REVIEW — Johda strategiasta tuloksiin, jatkuva haku
+
+Keuda
+Järvenpää
+Yhteenveto: Mihin organisaatiosi on menossa ja miten varmistat, että kaikki kulkevat samaan suuntaan? Menestyvä organisaatio ei vain reagoi muutoksiin, vaan ennakoi niitä ja uskaltaa tehdä valintoja. Strateginen johtaminen on kykyä nähdä kokonaisuuksia, tunnistaa uusia mahdollisuuksia ja rakentaa tulevaisuutta tavoitteellisesti yhdessä muiden kanssa. Koulutuksessa sukellat strategiatyön ytimeen. Opit tunnistamaan, mitä toimintaympäristössäsi tapahtuu, mitä t
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton ; Toteutamme koulutuksen tällä hetkellä oppi- tai koulutussopimuksella, jolloin koulutus on maksutonta. Jos olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lukuvuosimaksu koskee sinua, jos oleskelulupasi on myönnetty opiskelua
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044410>)
+
+### 55/100 — REVIEW — Johda tuloksellisesti, jatkuva haku
+
+Keuda
+Järvenpää
+Yhteenveto: Johda tuloksellisesti Hyvä talouden johtaminen on paljon enemmän kuin budjetissa pysymistä. Se on kykyä nähdä kokonaisuuksia, tunnistaa kehittämisen mahdollisuuksia ja tehdä valintoja, jotka vievät toimintaa kohti yhteisiä tavoitteita. Koulutuksen aikana perehdyt talouden tunnuslukuihin, raportteihin ja toimintaympäristön muutoksiin. Tulkitset mitä numerot kertovat toiminnan onnistumisesta ja missä piilevät seuraavat kehittämisen mahdollisuudet. 
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 200.0 (lähteen summa; tarkista ehdot) ; Oppisopimuksena ja koulutussopimuksena koulutus on maksuton. Ilman oppi- tai koulutussopimusta tutkinnon osan opiskelumaksu on 200 euroa tutkinnon osaa kohden. Opiskelumaksu laskutetaan pääsääntöisesti yhdessä erässä opintojen alettua. Opiskelumaksua ei palauteta. Lisätietoa opiskelumaksusta. Opinto
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044409>)
+
+### 55/100 — REVIEW — Rakenna yhdessä parempaa työelämää, jatkuva haku
+
+Keuda
+Järvenpää
+Yhteenveto: Työyhteisöä kehittämällä menestykseen! Johtaja, kaipaatko lisää ymmärrystä ja työkaluja, jotta saisit työyhteisösi toimimaan entistä paremmin ja että toimintakulttuurinne tukisi organisaation strategian toteutumista? Tässä itsenäisessä verkko-opiskelussa syvennyt hyvän työyhteisön elementteihin ja sen pohjalta analysoit oman työyhteisösi nykytilaa ja sen kehittämistarpeita. Käsiteltäviä teemoja ovat mm. muuttuva ja monimuotoinen työelämä, toimint
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 200.0 (lähteen summa; tarkista ehdot) ; Oppisopimuksena ja koulutussopimuksena koulutus on maksuton. Ilman oppi- tai koulutussopimusta tutkinnon osan opiskelumaksu on 200 euroa tutkinnon osaa kohden. Opiskelumaksu laskutetaan pääsääntöisesti yhdessä erässä opintojen alettua. Opiskelumaksua ei palauteta. Lisätietoa opiskelumaksusta. Opinto
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044473>)
+
 ### 50/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, polkuopinnot
 
 Turun ammattikorkeakoulu
@@ -16002,6 +18058,29 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000032648>)
+
+### 45/100 — REVIEW — VAASA: Lähiopetus, Managing Sustainable Business Development
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Bekanta dig noggrant med [anmälningsvillkoren](https://www.hanken.fi/sv/sok-till-hanken/utbildningar/oppna-universitetsstudier/utbud-anmalan-och-villkor) och informationen om studierna före du anmäler dig. Anmälan är bindande.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045565>)
 
 ### 40/100 — REVIEW — Tradenomi (AMK), Tietojenkäsittelyn tutkinto-ohjelma, päivätoteutus
 

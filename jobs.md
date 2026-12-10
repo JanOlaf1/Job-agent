@@ -1,314 +1,53 @@
 # JOB AGENT
 
-Haku: 2026-12-09T21:41+02:00
+Haku: 2026-12-10T22:59+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 5 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 5
-Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 100
-Vahvat: 5 | Harkitse: 0
+Uusia sopivia työpaikkoja: 0
+Tällä ajolla luettuja hakutuloksia: 10 | Lähetysrajan täyttäviä työpaikkoja: 0
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Liity osaksi kasvavaa B2B-tiimiämme pk-seudulle!
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-Rainmaker 
-Kirkkonummi, FI, Vantaa, Espoo, Helsinki, Uusimaa
-Julkaistu: 2026-12-09
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tehtävässä myyt valokuitua taloyhtiöille pääkaupunkiseudulla pääosin kentällä sekä puhelimitse ja sähköpostitse. Työhön kuuluu asukkaiden kohtaamista, taloyhtiöiden neuvotteluja ja yhtiökokouksissa esiintymistä. Tehtävässä edellytetään myyntimotivaatiota, oma-aloitteisuutta, hyviä vuorovaikutustaitoja sekä B-ajokorttia ja oman auton käyttömahdollisuutta. Palkka on 3 465–4 800 €/kk pohjapalkan ja provision perus
-Hakuaika päättyy: 2027-02-07
-Lähteet: Jobly
+### 70/100 — STRONG — Liiketoiminnan erikoisammattitutkinto
 
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/liity-osaksi-kasvavaa-b2b-tiimiamme-pk-seudulle-2815037>)
-
-### 90/100 — STRONG — Avoin haku kesätöihin operaattorialan myyntitehtäviin, Hyvinkää
-
-Rainmaker 
-Hyvinkää, FI
-Julkaistu: 2026-12-09
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haemme myyjiä operaattorialan kesätöihin Hyvinkäälle touko–syyskuuksi 2027. Työtä on myyntipisteillä, myymälöissä, chatissa ja puhelinmyynnissä, ja tehtäviin kuuluu asiakkaiden tarpeisiin sopivien palveluiden myynti. Palkka sisältää vähintään 12,70 €/h takuupalkan tehtävästä riippuen sekä myyntiprovisiot. Tehtävässä arvostetaan aktiivista ja tavoitteellista asennetta, sujuvaa suomen kielen taitoa ja täysi-ikäis
-Hakuaika päättyy: 2027-02-07
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-hyvinkaa-2815210>)
-
-### 90/100 — STRONG — Avoin haku kesätöihin operaattorialan myyntitehtäviin, Pääkaupunkiseutu
-
-Rainmaker 
-Espoo, FI, Vantaa, Helsinki, Uusimaa
-Julkaistu: 2026-12-09
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haussa on reippaita myyjiä operaattorialan kesätöihin pääkaupunkiseudulle kesälle 2027. Työtä tehdään myyntipisteillä, operaattorimyymälöissä tai puhelinmyynnissä, ja tarjolla on 30–37,5 tuntia viikossa. Palkka sisältää tehtävästä riippuvan takuupalkan, vähintään 12,70 €/h, sekä myyntiprovisiot. Aiempi myyntikokemus ei ole välttämätöntä, mutta tehtävä edellyttää täysi-ikäisyyttä, sujuvaa suomen kieltä ja oma-al
-Hakuaika päättyy: 2027-02-07
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-paakaupunkiseutu-2815034>)
-
-### 75/100 — STRONG — Työpaikkakuvaus (Growth Advisor / B2B Myyntikonsultti)
-
-DigiSilta Oy
-Helsinki, FI
-Julkaistu: 2026-12-09
-Yhteenveto: Työpaikkakuvaus (Growth Advisor / B2B Myyntikonsultti) Silta AI -ratkaisussa toimit yritysasiakkaidemme kasvun asiantuntijana, joka auttaa asiakkaita lisäämään näkyvyyttä, liidejä ja myyntiä heidän liiketoimintansa tarpeet ymmärtäen. Nautitko asiakastyöstä ja motivoidut tuloksista? Hyvä, sillä etsimme pääkaupunkiseudulle tavoitteellisia ja myyntihenkisiä GROWTH ADVISOREITA / B2B MYYNTIKONSULTTEJA rakentamaan Silta AI:n kasvua. Työssäsi olet rohke
-Hakuaika päättyy: 2026-12-23
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tyopaikkakuvaus-growth-advisor-b2b-myyntikonsultti-2815080>)
-
-### 75/100 — STRONG — Myyntipäällikkö - Kenttä- ja messumyynti - OTE: 7 000 € / KK
-
-TalentFlow
-Helsinki, FI, Espoo, Vantaa, Kirkkonummi, Turku, Tampere, Jyväskylä, Lappeenranta, Kotka, Kuopio, Lahti, Oulu, Pori, Porvoo, Rovaniemi, Salo, Vaasa, Joensuu, Hämeenlinna
-Julkaistu: 2026-12-09
-Yhteenveto: Etsitkö roolia, jossa yhdistyvät aktiivinen kenttämyynti, ihmisten valmentaminen ja erinomainen ansiopotentiaali? Haluatko johtaa myyntitiimiä esimerkillä ilman turhaa toimistobyrokratiaa? Haemme L&D Direct Oy:lle myyntipäällikköä luotsaamaan ja sparraamaan kokenutta myyntitiimiä. Tässä tehtävässä olet joukkueen todellinen pelaajavalmentaja – toimit tiiviisti asiakas- ja myyjärajapinnassa, varmistat arjen sujumisen ja pidät huolen siitä, että tii
-Hakuaika päättyy: 2026-12-23
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntipaallikko-kentta-ja-messumyynti-ote-7-000-eu-kk-2815148>)
-
-## KOULUTUKSET — 8 UUTTA / MUUTTUNUTTA
-
-### 90/100 — STRONG — Master of Business Administration, Sustainable Business Design, Turku, full-time studies
-
-Yrkeshögskolan Novia
-Turku
-Yhteenveto: The Master’s Degree Programme in Sustainable Business Design at Novia University of Applied Sciences in Turku, Finland, is a postgraduate degree in business administration. It is designed for individuals holding at least a Bachelor’s degree and two years of relevant work experience. This MBA programme emphasises sustainable business design, a critical component in shaping a greener future. Sustainability is a megatrend, and this programme equips 
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; The studies are free for EU/EEA citizens. Tuition fee for non-EU/EEA students is set to 12000 euro for the academic year 2027-2028. Read more about tuition fee here.
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Harkinnanvaraisuus tai erivapaus, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-21T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000027232>)
-
-### 90/100 — STRONG — Master of Business Administration, Sustainable Business Design, Turku, part-time studies
-
-Yrkeshögskolan Novia
-Turku
-Yhteenveto: The Master’s Degree Programme in Sustainable Business Design at Novia University of Applied Sciences in Turku, Finland, is a postgraduate degree in business administration. It is designed for individuals holding at least a Bachelor’s degree and two years of relevant work experience. This MBA programme emphasises sustainable business design, a critical component in shaping a greener future. Sustainability is a megatrend, and this programme equips 
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; The studies are free for EU/EEA citizens. Tuition fee for non-EU/EEA students is set to 12000 euro for the academic year 2027-2028. Read more about tuition fee here.
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Harkinnanvaraisuus tai erivapaus, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-21T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000027234>)
-
-### 90/100 — STRONG — Master of Humanities, Community Educator, Wellbeing Tourism
-
-Humanistinen ammattikorkeakoulu
-Helsinki
-Yhteenveto: Build a sustainable wellbeing tourism business and lead the way in a growing sector Master of Humanities, Community Educator, Wellbeing Tourism is a 90-ECTS master's programme delivered by Humak (Humak University of Applied Sciences) in cooperation with Xamk (South-Eastern Finland University of Applied Sciences), combining community development expertise with tourism entrepreneurship. You gain the skills to build and lead sustainable businesses i
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 14000.0 (lähteen summa; tarkista ehdot) ; Early Bird discount: A 15% discount (€2,100) on the first-year tuition fee, provided that the study place is accepted within 7 days and the tuition fee is paid within 14 days of the publication of the student selection decision.
-Toteutus: ON_SITE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-21T15:00
+Sasky oppisopimus- ja työelämäpalvelut
+Sastamala
+Yhteenveto: Liiketoiminta muuttuu nopeasti ja alalla on hyvin moninaisia ja nopeasti muuntuvia työtehtäviä. Liiketoiminnan erikoisammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa vaativissa  liiketoiminnan asiantuntija- tai esimiestehtävissä. Opiskelija kehittää taitojaan erityisesti asiakaslähtöisen liiketoimintaosaamisen johtamisen ja kehittämisen näkökulmasta. Opiskelija vahvistaa taitojaan toimia erilai
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-06T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041991>)
-
-### 85/100 — STRONG — Tradenomi (AMK), tietojenkäsittely
-
-Hämeen ammattikorkeakoulu
-Hämeenlinna
-Yhteenveto: Kasva IT-alan ammattilaiseksi kehittämään tulevaisuuden ratkaisuja liiketoiminnalle! Tietojenkäsittelyn koulutuksessa opit kehittämään, turvaamaan ja ylläpitämään laadukkaita ja kestäviä ohjelmistoratkaisuja sekä saat mahdollisuuden kasvaa osaavaksi työyhteisön jäseneksi ratkomalla todellisia työelämältä tulevia haasteita. Opiskelet tekemällä, yhteistyössä muiden opiskelijoiden ja yritysten kanssa. Tekoälyä hyödynnetään IT-alalla enenevissä määri
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-13T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002276>)
-
-### 85/100 — STRONG — Tradenomi (AMK), Tietojenkäsittely, verkkototeutus
-
-Karelia-ammattikorkeakoulu
-Joensuu
-Yhteenveto: Maailma ei muutu vain teknologioilla, vaan niiden avulla rakennetuilla älykkäillä ratkaisuilla. Tekoäly, automaatio ja pilvipalvelut muokkaavat parhaillaan sitä, miten elämme ja teemme töitä. Tulevaisuuden IT -asiantuntijana et vain seuraa tätä kehitystä, vaan hyödynnät ja johdat sitä. Tekoälyn nopea kehitys ja vaikutukset työelämään on herättänyt paljon keskustelua jo viimevuosina; opintoja suunnitellessa voi jopa tulla mieleen, onko IT- ala ede
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-04-30T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003168>)
-
-### 85/100 — STRONG — Erillishaut Lapin AMK, Tradenomi (AMK), tietojenkäsittely, Siirtohaku ja Avoimen AMKin ja/tai muilla opinnoilla tutkinto-opiskelijaksi
-
-Lapin ammattikorkeakoulu
-Tornio
-Yhteenveto: Avoimen AMKin ja/tai muilla opinnoilla Hakuaika on 1.6. - 30.11., kun aloittaa opiskelun syyslukukaudella. Hakuaika on 1.12. - 31.5., kun aloittaa opiskelun kevätlukukaudella. Siirtohaku Hakuajat 1.-15.5. ja 1.-15.11. Lisää tietoa löytyy täältä .
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005545>)
-
-### 75/100 — STRONG — Tradenomi AMK, tietojenkäsittely, verkkototeutus
-
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Tekoälyn ja ohjelmoinnin taitajana luot ratkaisuja Kiinnostaako sinua ohjelmointi ja tekoäly? Tietojenkäsittelyn tutkinto-ohjelmasta valmistut tradenomiksi, joka hallitsee ohjelmistonkehitystehtävät sekä tekoälyä hyödyntävien palveluiden suunnittelun ja toteutuksen. Tutkinto-ohjelman toteuttavat yhteistyössä Tampereen ammattikorkeakoulu (TAMK) ja Vaasan ammattikorkeakoulu (VAMK). Koulutus toteutetaan kokonaan verkossa ja se sisältää aikaan sidott
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-15T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003258>)
-
-### 70/100 — STRONG — Bachelor of Engineering, Information Technology, daytime studies
-
-Metropolia Ammattikorkeakoulu
-Espoo
-Yhteenveto: As a graduated engineer you have a vast technological knowledge and understanding of the field of Information Technology and core engineering subjects. You have also gained knowledge in mathematics and natural sciences needed in your profession. You are able to communicate both orally and in writing in engineering surroundings and you are also able to work independently and as a member of a team. You have skills to operate in working life and you
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: lukuvuosimaksu: 11500.0 (lähteen summa; tarkista ehdot) ; Applicants from EU/EEA: free of charge. Applicants from outside of EU/EEA: annual tuition fee is €11.500. Read more about tuition fees and scholarships on our website.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-03-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001427>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044118>)
 
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
 - LinkedIn: BLOCKED — robots.txt disallows automated access
-- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread
+- Jobly: BLOCKED — robots.txt HTTP 403
 - Laura: FAILED — 500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
-
-Työmarkkinan havainnot:
-- Azure mainittiin 5 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 5 tämän haun relevantissa ilmoituksessa.
-- Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -16367,6 +16106,24 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan SQL; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/senior-quality-assurance-engineer-greenstep-espoo-2815056>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Linux & Infrastructure Specialist, Loviisa
+
+Organisaatio tuntematon
+Loviisa
+Yhteenveto: Tehtävänkuvaus Asiakasyrityksemme etsii kokenutta osaajaa liittymään pitkään talossa toimineeseen asiantuntijatiimiin. Roolissa pääset osaksi vakaata ja osaavaa tiimiä, joten et joudu työskentelemään yksin, vaan tukenasi on kokenut porukka. Tehtävässä vastaat omalta osaltasi kriittisten palvelin- ja sovellusympäristöjen teknisestä elinkaaresta, päivittäisestä ylläpidosta sekä jatkuvasta kehittämisestä liiketoiminnan tarpeiden mukaisesti. Pääset y
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- ? sijainti / etätyöoikeus Suomesta varmistettava
+- ? ilmoituksessa mainitaan Kubernetes; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/linux--infrastructure-specialist-loviisa/XVK51T>)
 Tila: UUSI
 Muistiinpanot: 
 
