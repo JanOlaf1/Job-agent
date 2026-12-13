@@ -1,49 +1,33 @@
 # JOB AGENT
 
-Haku: 2026-12-12T23:28+02:00
+Haku: 2026-12-13T22:39+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 1 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 1
-Tällä ajolla luettuja hakutuloksia: 204 | Lähetysrajan täyttäviä työpaikkoja: 92
-Vahvat: 1 | Harkitse: 0
+Uusia sopivia työpaikkoja: 0
+Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 93
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 75/100 — STRONG — Tiiminvetäjä (Kevät/Kesä) - Pääkaupunkiseutu
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
 
-ReWo Enterprises Oy
-Helsinki, FI, Espoo, Vantaa, Kirkkonummi
-Julkaistu: 2026-12-12
-Yhteenveto: Haluatko ottaa vastuun omasta myyntitiimistä ja näyttää, mihin pystyt johtajana? Etsimme Ikkunaveljille kokeneempia myyjiä ottamaan vastuuta ja vetämään 8–10 hengen myyntitiimejä kevään ja kesän 2027 ikkunanpesumyyntiin. Tiiminvetäjänä vastaat siitä, että tiimisi onnistuu: Jaat myyntialueet ja seuraat tiimisi tuloksia Kuljet uusien myyjien mukana ja valmennat heidät vauhtiin Myyt itse aktiivisesti ja näytät esimerkkiä Pääset halutessasi vaikuttam
-Hakuaika päättyy: 2026-12-25
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tiiminvetaja-kevat-kesa-paakaupunkiseutu-2816767>)
-
-## KOULUTUKSET — 2 UUTTA / MUUTTUNUTTA
-
-### 85/100 — STRONG — Tradenomi (AMK), liiketalous Helsinki
+### 85/100 — STRONG — Bachelor of Business Administration, Aviation Business
 
 Haaga-Helia ammattikorkeakoulu
-Helsinki
-Yhteenveto: Haaga-Helian laaja ja monipuolinen koulutustarjonta mahdollistaa opintojesi joustavan ja yksilöllisen suunnittelun sekä erilaiset opiskelutavat. Opiskelet liiketalouden osa-alueita käytännönläheisesti ja pääset osallistumaan aitoihin yritysprojekteihin. Haaga-Heliasta valmistuneet tradenomit työllistyvät hyvin ja ovat arvostettuja ammattilaisia asiantuntija-, kehittämis- ja esihenkilötehtävissä. Päivätoteutuksen suuntautumisvaihtoehdot ovat: · HR
+Porvoo
+Yhteenveto: Aviation is a unique, continuously developing industry, and offers versatile career opportunities. The degree programme in Aviation Business provides you skills and competences to work in various positions in aviation and also in other fields of business. During your studies, your will gain expertise in the aviation business environment and an understanding of the key aviation business processes. You will also acquire skills in sales and services
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Lisensiaatin tutkinto, Ulkomainen korkeakoulututkinto (Master), Tohtorin tutkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ei pohjakoulutusvaatimusta, Avoimen yliopiston opinnot
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
+Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
 Haku: OPEN
 Hakuaika päättyy: 2026-12-17T15:00
 Lähteet: Opintopolku
@@ -55,31 +39,99 @@ Miksi / huomioitavaa:
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000011276>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000010027>)
 
-### 85/100 — STRONG — Liiketoiminnan perustutkinto - JATKUVA HAKU
+### 75/100 — STRONG — Hallintotieteet ja johtaminen, hallintotieteiden tai yhteiskuntatieteiden kandidaatti ja hallintotieteiden tai yhteiskuntatieteiden maisteri (3 v + 2 v)
 
-Valkeakosken ammattiopisto
-Valkeakoski
-Yhteenveto: Merkonomina ja liiketoiminnan monitaiturina voit työskennellä monipuolisissa myynnin ja markkinoinnin, taloushallinnon tai kirjastoalan tehtävissä. Sinulla on rohkeutta ja aktiivisuutta työskennellä asiakkaiden parissa, ja seuraat mitä maailmalla tapahtuu. Sinulle suunnitellaan oma opiskelupolku, johon valitset opintojesi painopisteen. Opinnoissasi kehität osaamistasi monipuolisesti mm. asiakaspalvelussa, viestinnässä, digitaalisten työkalujen kä
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton ; Opetus on maksutonta. 1.8.2026 alkaen EU- ja ETA-maiden ulkopuolta tuleville opiskelijoille maksullista. Lisätietoja Lukuvuosimaksu EU/ETA-maiden ulkopuolelta tuleville - Valkeakosken ammattiopisto - VAAO
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Peruskoulu
+Lapin yliopisto
+Rovaniemi
+Yhteenveto: Hallintotieteiden ja johtamisen tutkinto-ohjelma antaa sinulle vahvan hallintotieteeseen ja liiketaloustieteeseen perustuvan tietopohjan organisaatioiden ja työyhteisöjen kehittämiseen kestävällä ja oikeudenmukaisella tavalla. Tutkinto-ohjelman opinnot ovat sisällöllisesti monipuolisia ja ainutlaatuisia. Ne tarjoavat sinulle laaja-alaista näkemystä organisaatioiden toimintaan ja kohdentuvat tulevaisuuden työelämän tarpeisiin. Kehität johtamisvalm
+Koulutustyyppi: BACHELOR + MASTER
+Laajuus: 300.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002344>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, International Business and Logistics, daytime studies
+
+Metropolia Ammattikorkeakoulu
+Helsinki, Vantaa
+Yhteenveto: The International Business and Logistics program offers practically oriented business administration studies with a special focus on operations of international trade, supply chain management and marketing. It responds to the needs of future business leaders developing their strategic knowledge and practical skills required in the management of people, material and information flows. We offer you a dynamic international study environment with cla
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 11500.0 (lähteen summa; tarkista ehdot) ; Applicants from EU/EEA: Free of charge. Applicants from outside of EU/EEA: annual tuition fee is €11.500. Read more about tuition fees and scholarships on our website.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
-Hakuaika päättyy: 2027-01-03T00:00
+Hakuaika päättyy: 2027-03-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037793>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001424>)
+
+### 70/100 — STRONG — Bachelor's Degree Programme, International Business, full-time (BBA)
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Are you interested in studying next to the largest energy technology cluster of Northern Europe? Together with the international students, the degree programme in International Business is the perfect way for you to gain higher education, excellent English skills and cultural experience. International marketing, foreign trade and international management will be your superpowers. As you will study in English, you will be perfectly equipped for yo
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Information on tuition fees can be found on VAMK website at vamk.fi/en/applicant/apply/tuitionfees More information about Early Bird discount can be found from here . Tuition fees are subject to change.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ulkomainen toisen asteen tutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-04-30T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001566>)
+
+### 70/100 — STRONG — Further Vocational Qualification in Entrepreneurship
+
+Omnia
+Espoo
+Yhteenveto: Are you planning to start a business? Are you considering entrepreneurship alongside other work? Refine your business idea and build a strong foundation for your business by completing the Further Vocational Qualification in Entrepreneurship. Description of the training If you are planning to start your own business, the Further Vocational Qualification in Entrepreneurship gives you the confidence and practical skills to turn your idea into reali
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: maksullinen: 450.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 6400.0 (lähteen summa; tarkista ehdot) ; For EU/EEA citizens apprenticeship training is free of charge. The price of independent education: 450 €. Tuition fee for non-EU/EEA citizens: 6 400 €. Read more on Tuition fees Terms of cancellation If the student has accepted the study place and resigns within one month of the start of the studies
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043097>)
 
 
 Lähteiden ongelmat:
