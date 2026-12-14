@@ -1,137 +1,188 @@
 # JOB AGENT
 
-Haku: 2026-12-13T22:39+02:00
+Haku: 2026-12-15T01:26+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+Sinulle on 9 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 93
-Vahvat: 0 | Harkitse: 0
+Uusia sopivia työpaikkoja: 9
+Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 89
+Vahvat: 9 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
+### 95/100 — STRONG — Junior Account Manager
 
-### 85/100 — STRONG — Bachelor of Business Administration, Aviation Business
-
-Haaga-Helia ammattikorkeakoulu
-Porvoo
-Yhteenveto: Aviation is a unique, continuously developing industry, and offers versatile career opportunities. The degree programme in Aviation Business provides you skills and competences to work in various positions in aviation and also in other fields of business. During your studies, your will gain expertise in the aviation business environment and an understanding of the key aviation business processes. You will also acquire skills in sales and services
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
-Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2026-12-17T15:00
-Lähteet: Opintopolku
+Ocean Outdoor Finland Oy
+Helsinki, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Oletko kiinnostunut kasvamaan mediamyynnin osaajaksi? Haluatko kehittyä asiakastyössä? Ocean Outdoor Finland etsii nyt Junior Account Manageria osaksi energistä myyntitiimiämme. Tehtävänkuvaus: Aloittaessasi Junior Account Managerina roolisi painottuu uusasiakashankintaan. Kokemuksesi sekä asiakasportfolion karttuessa pääset hallinnoimaan myös olemassa olevia asiakkuuksia. Päivittäinen työnkuvasi kattaa koko myyntiprosessin laajuuden: prospektoit
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000010027>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/junior-account-manager-2817404>)
 
-### 75/100 — STRONG — Hallintotieteet ja johtaminen, hallintotieteiden tai yhteiskuntatieteiden kandidaatti ja hallintotieteiden tai yhteiskuntatieteiden maisteri (3 v + 2 v)
+### 90/100 — STRONG — Asiakkuuspäällikkö, StaffPoint Professionals, Helsinki
 
-Lapin yliopisto
-Rovaniemi
-Yhteenveto: Hallintotieteiden ja johtamisen tutkinto-ohjelma antaa sinulle vahvan hallintotieteeseen ja liiketaloustieteeseen perustuvan tietopohjan organisaatioiden ja työyhteisöjen kehittämiseen kestävällä ja oikeudenmukaisella tavalla. Tutkinto-ohjelman opinnot ovat sisällöllisesti monipuolisia ja ainutlaatuisia. Ne tarjoavat sinulle laaja-alaista näkemystä organisaatioiden toimintaan ja kohdentuvat tulevaisuuden työelämän tarpeisiin. Kehität johtamisvalm
-Koulutustyyppi: BACHELOR + MASTER
-Laajuus: 300.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T23:59
-Lähteet: Opintopolku
+StaffPoint Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat asiakassalkun kasvusta ja kannattavuudesta sekä uusasiakashankinnasta. Menestyminen edellyttää tuloksellista B2B-ratkaisumyyntiä ja sujuvaa suomen ja englannin taitoa. Työpaikka sijaitsee Helsingin Salmisaaressa, ja tehtävässä on hybridityömahdollisuus sekä satunnaista matkustamista. Kiinteä kuukausipalkka on noin 4 000–4 800 euroa, ja lisäksi maksetaan tulospalkkioita. Tämä tiivistelmä on luotu tekoäly
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS, SOCIAL
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002344>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-staffpoint-professionals-helsinki-2817832>)
 
-### 70/100 — STRONG — Bachelor of Business Administration, International Business and Logistics, daytime studies
+### 90/100 — STRONG — Yritysmyyjä, Valokuitunen
 
-Metropolia Ammattikorkeakoulu
-Helsinki, Vantaa
-Yhteenveto: The International Business and Logistics program offers practically oriented business administration studies with a special focus on operations of international trade, supply chain management and marketing. It responds to the needs of future business leaders developing their strategic knowledge and practical skills required in the management of people, material and information flows. We offer you a dynamic international study environment with cla
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 11500.0 (lähteen summa; tarkista ehdot) ; Applicants from EU/EEA: Free of charge. Applicants from outside of EU/EEA: annual tuition fee is €11.500. Read more about tuition fees and scholarships on our website.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-03-31T23:59
-Lähteet: Opintopolku
+Eezy Henkilöstöpalvelut
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt Valokuitusen valokuitu- ja ICT-ratkaisuja yrityksille, yhdistyksille ja kiinteistöyhtiöille Uudellamaalla. Työhön kuuluu asiakkaiden kontaktointi, tapaamisten sopiminen ja tarpeisiin sopivien ratkaisujen myynti. Tehtävä on vakituinen ja kokoaikainen, ja palkka on 2 800 €/kk sekä provisio. Odotamme vähintään noin kahden vuoden myyntikokemusta, teknistä kiinnostusta, oma-aloitteisuutta ja B-ajokorttia. Tämä 
+Hakuaika päättyy: 2027-01-01
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001424>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/yritysmyyja-valokuitunen-2817689>)
 
-### 70/100 — STRONG — Bachelor's Degree Programme, International Business, full-time (BBA)
+### 90/100 — STRONG — Team Leader, B2C pientalomyynti, Valokuitunen Oy, Uusimaa
 
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Are you interested in studying next to the largest energy technology cluster of Northern Europe? Together with the international students, the degree programme in International Business is the perfect way for you to gain higher education, excellent English skills and cultural experience. International marketing, foreign trade and international management will be your superpowers. As you will study in English, you will be perfectly equipped for yo
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Information on tuition fees can be found on VAMK website at vamk.fi/en/applicant/apply/tuitionfees More information about Early Bird discount can be found from here . Tuition fees are subject to change.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ulkomainen toisen asteen tutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-04-30T15:00
-Lähteet: Opintopolku
+Rainmaker 
+Vantaa, FI, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat Etelä-Suomen pientalomyynnin tiimiä sekä vastaat omista ja tiimin tuloksista. Tehtävässä menestyt myyntikokemuksella, asiakaslähtöisyydellä ja vahvoilla vuorovaikutustaidoilla. Työ on vakituinen ja kokoaikainen Uudellamaalla, ja edellyttää ajokorttia sekä oman auton käyttömahdollisuutta. Palkka on 15 €/h pohjapalkka provisioineen, ja ilmoitettu palkkahaarukka on 25–50 €/h. Tämä tiivistelmä o
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001566>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/team-leader-b2c-pientalomyynti-valokuitunen-oy-uusimaa-2817073>)
 
-### 70/100 — STRONG — Further Vocational Qualification in Entrepreneurship
+### 90/100 — STRONG — Yritysmyyjä, Uusimaa - Valokuitunen Oy
 
-Omnia
-Espoo
-Yhteenveto: Are you planning to start a business? Are you considering entrepreneurship alongside other work? Refine your business idea and build a strong foundation for your business by completing the Further Vocational Qualification in Entrepreneurship. Description of the training If you are planning to start your own business, the Further Vocational Qualification in Entrepreneurship gives you the confidence and practical skills to turn your idea into reali
-Koulutustyyppi: VOCATIONAL
-Laajuus: 150 osaamispistettä
-Ajankohta: Kevät 2027
-Hinta: maksullinen: 450.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 6400.0 (lähteen summa; tarkista ehdot) ; For EU/EEA citizens apprenticeship training is free of charge. The price of independent education: 450 €. Tuition fee for non-EU/EEA citizens: 6 400 €. Read more on Tuition fees Terms of cancellation If the student has accepted the study place and resigns within one month of the start of the studies
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-01-31T23:59
-Lähteet: Opintopolku
+Rainmaker 
+Espoo, FI, Vantaa, Helsinki, Uusimaa
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt valokuitu-, sisäverkko- ja ICT-ratkaisuja yrityksille Uudellamaalla ja lähialueilla. Vastaat asiakaskontaktoinnista, tarpeiden kartoituksesta, tapaamisista ja myyntiprosessien läpiviennistä. Tehtävässä tarvitaan myyntikokemusta, oma-aloitteisuutta, hyviä vuorovaikutustaitoja, B-ajokorttia ja omaa autoa. Palkka on 2 800 €/kk ja provisiot, ja tavoiteansio on 4 000 €/kk. Tämä tiivistelmä on luotu tekoälyn avu
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043097>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/yritysmyyja-uusimaa-valokuitunen-oy-2817750>)
+
+### 90/100 — STRONG — B2B-myyjä | Pohja + provisio tai 40 % provisio
+
+Raiva Talent
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: B2B-myyjä | SaaS | Pohja + provisio tai 40 % provisio Haluatko rakentaa korkean ansiotason omilla myyntituloksillasi? Yksi toteutunut kauppa viikossa voi tarkoittaa noin 6 000–7 000 € kuukausiansiota 40 % provisiomallilla. Etsimme nyt asiakasyrityksellemme tavoitteellista B2B-myyjää Helsinkiin. Jos sinulla on vähintään noin 6 kuukauden kokemus myyntityöstä ja haluat kasvattaa ansaintasi oman tekemisesi kautta, tämä voi olla seuraava askel urallas
+Hakuaika päättyy: 2026-12-28
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/b2b-myyja-pohja-provisio-tai-40-provisio-2817864>)
+
+### 90/100 — STRONG — Myynnin kasvuhakuinen asiantuntija/Sales Development Representative, StaffPoint Oy, Helsinki
+
+StaffPoint Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Rakennat myyntiputkea, hankit ja kvalifioit liidejä sekä buukkaat asiakastapaamisia. Teet tiivistä yhteistyötä markkinoinnin ja myyntitiimin kanssa ja ylläpidät CRM-tietoja. Tehtävässä odotetaan myyntikokemusta, tuloshakuisuutta, oma-aloitteisuutta ja erinomaista suomen taitoa. Tarjolla on vakituinen kokoaikatyö joustavin työajoin, etätyömahdollisuuksin sekä peruspalkka ja myyntiprovisio. Tämä tiivistelmä on lu
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myynnin-kasvuhakuinen-asiantuntija-sales-development-representative-staffpoint-oy-helsinki>)
+
+### 75/100 — STRONG — SAP Cutover Manager
+
+Organisaatio tuntematon
+Fully remote work within Finland is possible
+Yhteenveto: About the role As a SAP Cutover Manager, you will be responsible for planning, coordinating and leading cutover activities across various SAP projects in an international organisation. Your objective is to ensure smooth and successful transitions into production while managing schedules, dependencies, risks and stakeholder communication. You will work closely with project managers, technical specialists, test and release management teams, busines
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/sap-cutover-manager/QARYV5>)
+
+### 70/100 — STRONG — Varaosamyyjä suurasiakasmyyntiin, K-Auto Vantaa
+
+K Auto Oy
+Vantaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Hakuaika alkaa: 14.12.2026 Hakuaika päättyy: 27.12.2026 Merkkejä tulevaisuudesta – tule osaksi yli tuhannen autoalan ammattilaisen joukkoa. Etsimme Suurasiakasmyynnin tiimiimme ammattitaitoista ja monipuolista varaosamyyjää määräaikaiseen työsuhteeseen ajalle 1.2.–30.9.2027. Määräaikaisuuden perusteena on perhevapaan sijaisuus sekä kesätyö. K-Auto Suurasiakasmyynti tarjoaa kilpailukykyisillä hinnoilla alkuperäisiä varaosia sekä laajan valikoiman 
+Hakuaika päättyy: 2026-12-28
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -20 pyytää vähintään 18 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/varaosamyyja-suurasiakasmyyntiin-k-auto-vantaa-2817063>)
 
 
 Lähteiden ongelmat:
@@ -143,8 +194,8 @@ Lähteiden ongelmat:
 
 Työmarkkinan havainnot:
 - Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 5 tämän haun relevantissa ilmoituksessa.
 - Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
-- Azure mainittiin 4 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -563,6 +614,28 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/summer-trainee-business-process-modelling-and-reporting-2809117>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 95/100 — STRONG — Junior Account Manager
+
+Ocean Outdoor Finland Oy
+Helsinki, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Oletko kiinnostunut kasvamaan mediamyynnin osaajaksi? Haluatko kehittyä asiakastyössä? Ocean Outdoor Finland etsii nyt Junior Account Manageria osaksi energistä myyntitiimiämme. Tehtävänkuvaus: Aloittaessasi Junior Account Managerina roolisi painottuu uusasiakashankintaan. Kokemuksesi sekä asiakasportfolion karttuessa pääset hallinnoimaan myös olemassa olevia asiakkuuksia. Päivittäinen työnkuvasi kattaa koko myyntiprosessin laajuuden: prospektoit
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/junior-account-manager-2817404>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -1983,7 +2056,7 @@ Muistiinpanot:
 
 Clevry
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-08
+Julkaistu: 2026-12-14
 Yhteenveto: Tulisiko sinusta Clevryn seuraava Account Manager? Jos viihdyt monipuolisessa roolissa, jossa yhdistyvät uusasiakashankinta, asiakkuuksien hoito, neuvonta ja pitkäjänteinen asiakassuhteiden rakentaminen - jatka lukemista. Me Clevryllä etsimme joukkoomme kunnianhimoista Account Manageria toimistollemme Helsinkiin. Tehtävä on toistaiseksi voimassa oleva, ja työskentely tapahtuu pääasiallisesti Kampin toimistollamme. Tulet osaksi kansainvälistä tiim
 Hakuaika päättyy: 2026-12-22
 Lähteet: Jobly
@@ -2292,7 +2365,7 @@ Muistiinpanot:
 
 MariElectronics Oy
 Tuusula, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tekninen myyjä MariElectronics Oy:lle vastaten uusien asiakkaiden hankinnasta, nykyisten asiakassuhteiden kehittämisestä ja teknisten turvallisuus- ja sensoriratkaisujen myynnistä. Tehtävä vaatii alempaa korkeakoulututkintoa, vähintään 6 kuukauden kokemusta, sujuvan suomen ja englannin kielen taidon sekä B-ajokortin. Työsuhde on kokoaikainen ja vakituinen, palkkakausi on kuukausittain, ja työssä edellytetään ak
 Hakuaika päättyy: 2027-01-08
 Lähteet: Jobly
@@ -3128,7 +3201,7 @@ Muistiinpanot:
 
 Mirasys
 Espoo, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support international sales operations by preparing quotes, processing orders, coordinating licenses, and managing partner registrations. Maintain CRM and partner records, track renewals, support reporting, and answer partners’ pricing and licensing questions. Bring sales administration experience, B2B process knowledge, CRM and Excel skills, and fluency in Finnish and English. This permanent hybrid role is bas
 Hakuaika päättyy: 2027-02-05
 Lähteet: Jobly
@@ -3352,6 +3425,132 @@ Miksi / huomioitavaa:
 - +10 etätyö Suomesta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-manager-b2b-2815392>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — B2B-myyjä | Pohja + provisio tai 40 % provisio
+
+Raiva Talent
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: B2B-myyjä | SaaS | Pohja + provisio tai 40 % provisio Haluatko rakentaa korkean ansiotason omilla myyntituloksillasi? Yksi toteutunut kauppa viikossa voi tarkoittaa noin 6 000–7 000 € kuukausiansiota 40 % provisiomallilla. Etsimme nyt asiakasyrityksellemme tavoitteellista B2B-myyjää Helsinkiin. Jos sinulla on vähintään noin 6 kuukauden kokemus myyntityöstä ja haluat kasvattaa ansaintasi oman tekemisesi kautta, tämä voi olla seuraava askel urallas
+Hakuaika päättyy: 2026-12-28
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/b2b-myyja-pohja-provisio-tai-40-provisio-2817864>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Asiakkuuspäällikkö, StaffPoint Professionals, Helsinki
+
+StaffPoint Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat asiakassalkun kasvusta ja kannattavuudesta sekä uusasiakashankinnasta. Menestyminen edellyttää tuloksellista B2B-ratkaisumyyntiä ja sujuvaa suomen ja englannin taitoa. Työpaikka sijaitsee Helsingin Salmisaaressa, ja tehtävässä on hybridityömahdollisuus sekä satunnaista matkustamista. Kiinteä kuukausipalkka on noin 4 000–4 800 euroa, ja lisäksi maksetaan tulospalkkioita. Tämä tiivistelmä on luotu tekoäly
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-staffpoint-professionals-helsinki-2817832>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Myynnin kasvuhakuinen asiantuntija/Sales Development Representative, StaffPoint Oy, Helsinki
+
+StaffPoint Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Rakennat myyntiputkea, hankit ja kvalifioit liidejä sekä buukkaat asiakastapaamisia. Teet tiivistä yhteistyötä markkinoinnin ja myyntitiimin kanssa ja ylläpidät CRM-tietoja. Tehtävässä odotetaan myyntikokemusta, tuloshakuisuutta, oma-aloitteisuutta ja erinomaista suomen taitoa. Tarjolla on vakituinen kokoaikatyö joustavin työajoin, etätyömahdollisuuksin sekä peruspalkka ja myyntiprovisio. Tämä tiivistelmä on lu
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myynnin-kasvuhakuinen-asiantuntija-sales-development-representative-staffpoint-oy-helsinki>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Yritysmyyjä, Uusimaa - Valokuitunen Oy
+
+Rainmaker 
+Espoo, FI, Vantaa, Helsinki, Uusimaa
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt valokuitu-, sisäverkko- ja ICT-ratkaisuja yrityksille Uudellamaalla ja lähialueilla. Vastaat asiakaskontaktoinnista, tarpeiden kartoituksesta, tapaamisista ja myyntiprosessien läpiviennistä. Tehtävässä tarvitaan myyntikokemusta, oma-aloitteisuutta, hyviä vuorovaikutustaitoja, B-ajokorttia ja omaa autoa. Palkka on 2 800 €/kk ja provisiot, ja tavoiteansio on 4 000 €/kk. Tämä tiivistelmä on luotu tekoälyn avu
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/yritysmyyja-uusimaa-valokuitunen-oy-2817750>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Yritysmyyjä, Valokuitunen
+
+Eezy Henkilöstöpalvelut
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt Valokuitusen valokuitu- ja ICT-ratkaisuja yrityksille, yhdistyksille ja kiinteistöyhtiöille Uudellamaalla. Työhön kuuluu asiakkaiden kontaktointi, tapaamisten sopiminen ja tarpeisiin sopivien ratkaisujen myynti. Tehtävä on vakituinen ja kokoaikainen, ja palkka on 2 800 €/kk sekä provisio. Odotamme vähintään noin kahden vuoden myyntikokemusta, teknistä kiinnostusta, oma-aloitteisuutta ja B-ajokorttia. Tämä 
+Hakuaika päättyy: 2027-01-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/yritysmyyja-valokuitunen-2817689>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Team Leader, B2C pientalomyynti, Valokuitunen Oy, Uusimaa
+
+Rainmaker 
+Vantaa, FI, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat Etelä-Suomen pientalomyynnin tiimiä sekä vastaat omista ja tiimin tuloksista. Tehtävässä menestyt myyntikokemuksella, asiakaslähtöisyydellä ja vahvoilla vuorovaikutustaidoilla. Työ on vakituinen ja kokoaikainen Uudellamaalla, ja edellyttää ajokorttia sekä oman auton käyttömahdollisuutta. Palkka on 15 €/h pohjapalkka provisioineen, ja ilmoitettu palkkahaarukka on 25–50 €/h. Tämä tiivistelmä o
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/team-leader-b2c-pientalomyynti-valokuitunen-oy-uusimaa-2817073>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -3785,7 +3984,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Oulu
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Forward Deployment Engineer role in Oulu embeds in client development programs to troubleshoot deep 4G/5G protocol issues and integrate custom software into live production systems. The engineer will lead large-scale deployment initiatives, take end-to-end ownership of complex defects, design automation and diagnostics, and deliver controlled patches and releases alongside client teams. The position require
 Hakuaika päättyy: 2027-01-15
 Lähteet: Jobly
@@ -8398,9 +8597,9 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Buukkaari kontaktoi yrityspäättäjiä ja sopii myyntitapaamisia Helsingin myyntitiimille. Työhön kuuluu asiakkaiden tarpeiden kartoittaminen ja asiakastietojen ylläpito. Tehtävässä arvostetaan aktiivisuutta, hyviä vuorovaikutustaitoja ja sujuvaa suomen kielen taitoa; myyntikokemus ei ole välttämätöntä. Työnantaja tarjoaa kattavan perehdytyksen ja kannustavan tiimin, ja palkka koostuu tuntipalkasta ja provisiosta.
-Hakuaika päättyy: 2026-12-14
+Hakuaika päättyy: 2026-12-28
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -8417,8 +8616,8 @@ Muistiinpanot:
 
 Prescott Oy / co Mercuri Urval
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-11-30
-Yhteenveto: Haluatko johtaa makeisportfoliota, jossa yhdistyvät sesonkimakeisten perinteikkyys ja herkullisuus sekä ympärivuotisten makeisten värikkyys ja leikkisyys? Etsimme näkemyksellistä Category Manageria johtamaan Prescottin makeisportfolion kategoriastrategiaa ja vahvistamaan yrityksen roolia asiakkaiden kasvukumppanina. Roolissa vastaat Prescottin makeisportfolion strategiasta ja kannattavuudesta, tunnistat uusia kasvumahdollisuuksia sekä valmennat t
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat Prescottin makeiskategorian strategiaa, kasvua, valikoimaa ja kannattavuutta. Kehität asiakas- ja päämiessuhteita sekä johdat kahden asiantuntijan tiimiä. Tehtävä edellyttää vähintään viiden vuoden kaupallista tai kategoriajohtamisen kokemusta ja soveltuvaa ylempää korkeakoulututkintoa. Toimistosi sijaitsee Helsingissä, ja työssä on joustavat etätyömahdollisuudet. Tämä tiivistelmä on luotu tekoälyn avull
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
 
@@ -8989,7 +9188,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Haluaisitko hyödyntää sosiaalista luonnettasi tapaamalla päivittäin uusia ihmisiä? Oletko sinnikäs ja motivoitunut kehittämään itseäsi jatkuvasti? Sytytkö siitä, että voit itse vaikuttaa palkkatasoosi ja innostut erilaisista kilpailuista? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! Merkityksellistä myyntityötä tarjolla Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen työsuhteeseen osaksi kannu
 Hakuaika päättyy: 2026-12-18
 Lähteet: Jobly
@@ -9121,7 +9320,7 @@ Muistiinpanot:
 
 TECA Oy
 FI, Vantaa
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Haluatko avata uusia asiakkuuksia Etelä-Suomen teollisuudessa ja päästä mukaan tehtaiden tuleviin investointeihin? TECA etsii aluemyyntipäällikköä Etelä-Suomeen. Saat vastuullesi TECAn myynniltään suurimman teollisuusmyynnin alueen. Alueella on jo ostavia asiakkaita, ja yhteistyö urakoitsijoiden kanssa on vakiintunutta. Tärkein tehtäväsi on kasvattaa myyntiä löytämällä uusia teollisuusasiakkaita. Työ on itsenäistä kenttämyyntiä. Tapaat tehtailla 
 Hakuaika päättyy: 2026-12-16
 Lähteet: Jobly
@@ -9209,6 +9408,24 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tiiminvetaja-kevat-kesa-paakaupunkiseutu-2816767>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — SAP Cutover Manager
+
+Organisaatio tuntematon
+Fully remote work within Finland is possible
+Yhteenveto: About the role As a SAP Cutover Manager, you will be responsible for planning, coordinating and leading cutover activities across various SAP projects in an international organisation. Your objective is to ensure smooth and successful transitions into production while managing schedules, dependencies, risks and stakeholder communication. You will work closely with project managers, technical specialists, test and release management teams, busines
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/sap-cutover-manager/QARYV5>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9492,7 +9709,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Sales Executive vastaa uusasiakashankinnasta Suomessa ja myy Hypergenen ratkaisuja Helsingin toimistolta käsin keskittyen mid-market- ja enterprise-asiakkaisiin. Tehtävään kuuluu koko myyntisykli prospektoinnista ja tarvekartoituksesta neuvotteluihin ja kauppojen päättämiseen sekä myynnin ennustaminen ja aktiivinen CRM-työ. Etsimme henkilöä, jolla on vahvat näytöt monimutkaisesta B2B-myynnistä ja pitkästä myynt
 Hakuaika päättyy: 2026-12-18
 Lähteet: Jobly
@@ -9898,6 +10115,28 @@ Miksi / huomioitavaa:
 - -20 pyytää vähintään 185 vuotta kokemusta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/product-manager-b-braun-medical-oy-2814045>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 70/100 — STRONG — Varaosamyyjä suurasiakasmyyntiin, K-Auto Vantaa
+
+K Auto Oy
+Vantaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Hakuaika alkaa: 14.12.2026 Hakuaika päättyy: 27.12.2026 Merkkejä tulevaisuudesta – tule osaksi yli tuhannen autoalan ammattilaisen joukkoa. Etsimme Suurasiakasmyynnin tiimiimme ammattitaitoista ja monipuolista varaosamyyjää määräaikaiseen työsuhteeseen ajalle 1.2.–30.9.2027. Määräaikaisuuden perusteena on perhevapaan sijaisuus sekä kesätyö. K-Auto Suurasiakasmyynti tarjoaa kilpailukykyisillä hinnoilla alkuperäisiä varaosia sekä laajan valikoiman 
+Hakuaika päättyy: 2026-12-28
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -20 pyytää vähintään 18 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/varaosamyyja-suurasiakasmyyntiin-k-auto-vantaa-2817063>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11879,7 +12118,7 @@ Muistiinpanot:
 
 Suoramarkkinointi Mega Oy
 Kerava, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Voit työskennellä päivä- tai iltavuorossa joko yritys- tai kuluttajamyynnissä. Myös kotoa käsin tehtävä etätyö on mahdollista. Päivävuoroissamme työskennellään pääosin kokoaikaisesti klo 8.30-16.00. Monet myyjistä ovat kouliintuneita myynnin ammattilaisia, mutta meillä on myös välivuotta pitäviä opiskelijoita, tulevia myyntitykkejä ja lisäansioita hakevia eläkeläisiä. Megalla usea työsuhde on kestänyt pitkään ja monilla jopa yli kymmenenkin 10 vu
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -13186,9 +13425,9 @@ Muistiinpanot:
 
 Manpower
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-10-22
+Julkaistu: 2026-12-14
 Yhteenveto: ICT / Data support - ECHA The European Chemicals Agency (ECHA) is the driving force among regulatory authorities in implementing the EU's groundbreaking chemicals legislation for the benefit of human health and the environment as well as for innovation and competitiveness. ECHA helps companies to comply with the legislation, advances the safe use of chemicals, provides information on chemicals and addresses chemicals of concern. https://echa.euro
-Hakuaika päättyy: 2026-12-14
+Hakuaika päättyy: 2027-02-12
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -13768,7 +14007,7 @@ Muistiinpanot:
 
 Academic Work
 Salo, FI, Lohja
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat SSO:n hallinnon ja toimipisteiden IT-laitteista, verkoista ja turvallisuusjärjestelmistä. Tehtäviin kuuluvat Windows-verkkojen ylläpito, laitetuki ja kenttäkäynnit. Työskentelet Lohjalla tai Halikossa hybridimallilla, ja tehtävään sisältyy matkustamista. Sinulla on verkkotekniikan osaamista, asiakaspalveluasennetta, sujuva suomen taito ja B-ajokortti. Tämä tiivistelmä on luotu tekoälyn avulla. Etsimme a
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -15210,6 +15449,27 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, Power BI, SQL; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-ja-analytiikka-asiantuntija-2815395>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 45/100 — REVIEW — ICT-asiantuntija harjoittelija, Helsinki
+
+Granlund
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Ylläpidät Granlund Managerin SaaS-palvelua, palvelimia ja verkkoyhteyksiä sekä osallistut päivityksiin ja häiriöiden selvittämiseen. Tehtävä sopii korkeakoulussa IT-alaa opiskelevalle, joka on kiinnostunut infrastruktuurista ja järjestelmien ylläpidosta. Harjoittelu on palkallinen, työajat joustavat ja perehdytyksen jälkeen työ onnistuu myös etänä. Lähetä hakemus, CV ja opintosuoritusote viimeistään 7.2.2027; a
+Hakuaika päättyy: 2027-02-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+- -20 pyytää vähintään 60 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ict-asiantuntija-harjoittelija-helsinki-2817381>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -16752,6 +17012,48 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 40/100 — REVIEW — Ohjelmistosuunnittelija
+
+Mipro Oy
+Mikkeli, FI, Espoo, Oulu
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Mipro Oy etsii kokenutta Java-ohjelmistosuunnittelijaa kehittämään taustapalveluita. Tehtäviin kuuluvat suunnittelu, koodikatselmoinnit, testaus, virheiden korjaaminen ja suorituskyvyn parantaminen. Edellytyksenä ovat vähintään kolme vuotta Java-kehityskokemusta sekä QA-osaamista; Quarkus, Kafka, PostgreSQL ja REST ovat keskeisiä teknologioita. Tarjolla on koulutusta, urakehityksen tukea ja kattavat työsuhde-ed
+Hakuaika päättyy: 2027-01-07
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: java, python
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ohjelmistosuunnittelija-2817751>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Ohjelmistosuunnittelija
+
+Mipro Oy
+Mikkeli, FI, Espoo, Oulu
+Julkaistu: 2026-12-14
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, kehität ja ylläpidät Java-pohjaisia käyttöliittymäsovelluksia Mipron tuotteisiin. Tehtävä edellyttää vähintään kahden vuoden Java-kehityskokemusta ja vuoden käyttöliittymäkehityskokemusta. Tarvitset REST API -osaamista, ketterän kehityksen tuntemusta sekä sujuvaa englannin taitoa. Työskentelet tiimissä, jossa ratkot ongelmia, kehität koodia ja dokumentaatiota sekä kasvat osaajana. Tämä tiivistelmä
+Hakuaika päättyy: 2027-01-07
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: java
+- +10 Uusimaa
+- ? pyytää 2 vuotta kokemusta; tarkista vaadittu ala
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ohjelmistosuunnittelija-2817747>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 39/100 —  — AI-Driven Software Engineer (Agentic Development)
 
 Organisaatio tuntematon
@@ -17150,7 +17452,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Haluaisitko työskennellä yrityksessä, jossa parhaimmat myyjät lennätetään kaksi kertaa vuodessa ulkomaanmatkalle? Sytytkö ihmisten kohtaamisesta ja itsesi haastamisesta? Haluatko vaikuttaa suoraan omaan palkkaasi? Mahtavaa, tervetuloa myyjäksi meidän jengiin! Tarjolla osa-aikaista myyntityötä Etsimme nyt myyjiä vakituiseen työsuhteeseen. Työ on liikkuvaa myyntityötä, ja pääset samalla nautiskelemaan raittiista ulkoilmasta. Työ sopii mainiosti myö
 Hakuaika päättyy: 2026-12-18
 Lähteet: Jobly
@@ -18189,7 +18491,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-07
+Julkaistu: 2026-12-14
 Yhteenveto: Haluaisitko saada työkokemusta, josta on aidosti hyötyä tulevaisuuden urallasi? Entä kuulostaako työ, jossa kohtaat uusia ihmisiä, kehität taitojasi ja pääset vaikuttamaan omiin ansioihisi juuri siltä mitä etsit? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! 😎 Merkityksellistä myyntityötä tarjolla ⭐ Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen kokoaikaiseen työsuhteeseen osaksi kannustavaa t
 Hakuaika päättyy: 2026-12-18
 Lähteet: Jobly

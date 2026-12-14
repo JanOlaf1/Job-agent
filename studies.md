@@ -5784,7 +5784,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Information and Service Management, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Yritysjohtajien työ on muuttunut perusteellisesti, kun digitalisaatio ja tekoäly ovat tulleet osaksi liiketoimintaa ja päätöksentekoa. Information and Service Management (ISM) -maisteriohjelman tarkoituksena on kouluttaa seuraavan sukupolven yritysjohtajia teknologiavetoisten yritysten vuosisadalla. Ohjelmassa on kolme erikoistumisvaihtoehtoa: liiketoiminta-analytiikka, tietojärjestelmät sekä logistiikka ja palvelujohtaminen. ISM-maisteriohjelmas
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -5968,7 +5968,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Business Analytics, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Opiskelu Business Analytics -maisteriohjelmassa antaa opiskelijoille ainutlaatuisen yhdistelmän sellaista liiketoiminta- ja teknologiaosaamista, joka on olennaista dataan pohjautuvassa päätöksenteossa ja ongelmanratkaisussa. Näille taidoille on suurta kysyntää, sillä niiden avulla innovatiiviset tulevaisuuden johtajat voivat vastata tulevaisuuden tarpeisiin digitalisaation, tekoälyn ja kestävyyshaasteiden aikakaudella. Ohjelma antaa opiskelijoill
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6060,7 +6060,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Marketing, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Markkinointi on keskeinen tekijä siinä, miten organisaatiot ymmärtävät asiakkaitaan, tekevät strategisia päätöksiä ja luovat kilpailuetua. Samalla tekoälyn, markkinoinnin automaation ja big datan nopea kehitys, akuutit kestävän kehityksen haasteet ja eettiset haasteet muuttavat markkinoinnin perusperiaatteiden soveltamistapaa. Aalto-yliopiston Marketing-maisteriohjelma antaa sinulle työkalut vastata näihin haasteisiin: saat syventävää osaamista m
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6152,7 +6152,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — International Design Business Management, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Emme työskentele siiloissa, joten miksi meidän pitäisi opiskella sellaisissa? IDBM-maisteriohjelman opiskelijat ratkaisevat monimutkaisia todellisia haasteita monialaisissa tiimeissä ja oppivat ymmärtämään kokonaisvaltaisesti tulevaisuuden haasteita. Ohjelmassa käsitellään muotoilua laajemmin menetelmänä, ajattelutapana ja kilpailuetuna. Tämä tapahtuu keskittymällä tuote-, palvelu- ja liiketoimintamuotoiluun, tekniikkaan ja innovaatiojohtamiseen.
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6198,7 +6198,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Sustainable entrepreneurship, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Nykypäivän haasteet vaativat osaamista, omistautumista ja sydämellä tekemistä. Sustainable Entrepreneurship -maisteriohjelma pyrkii vastaamaan tähän tarpeeseen kouluttamalla seuraavan sukupolven kestävän liiketoiminnan johtavia osaajia, jotka ovat sitoutuneita samanaikaisesti yhteiskunnallisten asioiden edistämiseen, positiivisiin ympäristövaikutuksiin ja taloudelliseen menestykseen. Liike-elämä siirtyy kohti holistisempaa yrittäjyyskäsitystä, jo
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6244,7 +6244,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Economics, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Asiantuntijat, joilla on vankka taloustieteellinen osaaminen yhdistettynä laskenta- ja tietojenkäsittelytaitoihin, ovat hyvin kysyttyjä. Economics-maisteriohjelma on tarkoitettu opiskelijoille, jotka haluavat lähestyä maailman erilaisia haasteita systemaattisesti ja empiirisesti. Miten kansainvälinen kauppa ja maahanmuutto vaikuttavat globaaliin eriarvoisuuteen? Miten voidaan rakentaa instituutioita, jotka kestävät talouskriisien kaltaiset iskut?
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6267,7 +6267,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — International Management, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: International Management -maisteriohjelmasta valmistuneet toimivat vastuullisina päätöksentekijöinä vaikutusvaltaisissa tehtävissä globaalissa ympäristössä. Opinnot kehittävät opiskelijoiden osaamista strategiassa, liiketoiminnan kehittämisessä, johtajuudessa ja eri liiketoimintaympäristöissä toimimisessa. International Management yhdistää ainutlaatuisella tavalla kaksi arvostettua ohjelmaa: valmistuvat saavat sekä Kauppatieteiden maisterin tutki
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6290,7 +6290,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Creative Sustainability, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Creative Sustainability -maisteriohjelma tarjoaa poikkitieteellisen alustan liiketoiminnan, muotoilun, materiaalitekniikan and kemian tekniikan opintoihin. Kauppatieteen opiskelijoille ohjelma antaa valmiudet edistää kestävää kehitystä liiketoiminnan avulla. Liiketoiminnan ja kestävyyden yhteydet ovat nykypäivän organisaatioissa äärimmäisen tärkeitä riippumatta siitä, onko opiskelijan tavoitteena olla liike-elämän kestävyysasiantuntija tai johtam
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6382,7 +6382,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — People Management and Organizational Development, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Aalto-yliopisto on yksi Euroopan johtavista yliopistoista johtamisen alalla, kahdeksas vuonna 2021 (Academic Ranking of World Universities). People Management and Organizational Development -maisteriohjelman tavoitteena on kouluttaa vastuullisia ammattilaisia ja tulevaisuuden johtajia, jotka osaavat johtaa henkilöstöresursseja menestyksellisesti ja kehittää organisaatioiden toimintoja nopeasti muuttuvassa maailmassa. Ohjelma on monitieteinen ja s
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -6405,7 +6405,7 @@ Miksi / huomioitavaa:
 ### 75/100 — STRONG — Strategic management in a changing world, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Strategic Management in a Changing World -maisteriohjelma yhdistää ainutlaatuisella tavalla liiketoiminnan, kestävän kehityksen, johtamisen ja yrittäjyyden. Opiskelijat oppivat päivittämään ja pitämään strategian menestyksekkäänä monimutkaisessa ja muuttuvassa liiketoimintaympäristössä. Ohjelma tarjoaa opiskelijoille arvokasta tietotaitoa strategisessa, dataan perustuvassa päätöksenteossa. Aalto yliopisto on Financial Timesin European Business Sc
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -9559,7 +9559,7 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees in the academic year 2027-2028 For Non-EU/EEA citizens the Tuition fee at SEAMK in Bachelor degree programmes conducted in English is 9500 € per academic year. More information about tuition fees and scholarships at SEAMK webpage .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Lukio ja/tai ylioppilastutkinto
+Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2027-04-22T15:00
 Lähteet: Opintopolku
@@ -9579,10 +9579,10 @@ Riihimäki
 Yhteenveto: Join the robotics evolution! In our Degree Programme in Information and Communication Technology, Robotics, you learn to use technology to improve people’s lives and advance sustainability. You will learn how to program and integrate robotics in service, business, and industry operations to save resources, boost efficiency, and improve quality. You will understand human-robot interaction and can design collaborative robotics in different sectors 
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Ajankohta: Kevät 2027 ; Syksy 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship o
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
 Haku: OPEN
 Hakuaika päättyy: 2027-05-14T15:00
 Lähteet: Opintopolku
@@ -12599,7 +12599,7 @@ Miksi / huomioitavaa:
 ### 60/100 — REVIEW — Economics, Bachelor of Science and Master of Science (Economics and Business Administration) (3+2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Keillä on enemmän kuin toisilla? Miksi näin on? Mitkä ovat ilmaston lämpenemisen torjuntaan tähtäävien eri ympäristöpolitiikkojen kustannukset ja hyödyt? Mitkä ovat työttömyyden syyt ja vaikutukset? Taloustiede on koko historiansa ajan pyrkinyt ymmärtämään, miten maailma toimii ja miten luodaan ympäristö, jossa yksilöt ja kansakunnat menestyvät. Se on houkutteleva tieteenala opiskelijoille, jotka ovat kiinnostuneita politiikasta, historiasta, kan
 Koulutustyyppi: BACHELOR + MASTER
 Laajuus: 300.0 opintopistettä
@@ -12621,7 +12621,7 @@ Miksi / huomioitavaa:
 ### 60/100 — REVIEW — Finance, Bachelor of Science and Master of Science (Economics and Business Administration) (3+2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Rahoitus muokkaa yhteiskuntamme tulevaisuutta. Se määrittää, miten pääomaa jaetaan yrityksille ja instituutioille, miten uusia innovaatioita rahoitetaan ja miten yhteiskunnat reagoivat tämän hetken polttaviin globaaleihin haasteisiin. Nykyään rahoitus on yhä monimutkaisempaa ja entistä kiinteämpi osa elämäämme. Siksi nyt on enemmän kuin koskaan kysyntää rahoituksen osaajille, jotka ymmärtävät aihetta syvällisesti strategisista, datalähtöisistä ja
 Koulutustyyppi: BACHELOR + MASTER
 Laajuus: 300.0 opintopistettä
@@ -13325,7 +13325,7 @@ Miksi / huomioitavaa:
 ### 60/100 — REVIEW — International Business, Bachelor of Science and Master of Science (Economics and Business Administration) (3+2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Aalto-yliopiston International Business -kandidaattiohjelma on maailmanlaajuisesti tunnustettu koulutusohjelma, joka tarjoaa kattavan koulutuksen alalla, joka on jatkuvassa muutoksessa ja jossa kilpailu on kovaa. Ohjelma on tarkoitettu opiskelijoille, jotka haluavat yhdistää vahvan liiketoimintaosaamisensa ja kansainvälisen viestintätaitonsa nyky-yhteiskunnan suurien haasteiden ratkaisemiseksi. Opintojesi aikana saat hyvät perustaidot liiketoimin
 Koulutustyyppi: BACHELOR + MASTER
 Laajuus: 300.0 opintopistettä
@@ -13637,10 +13637,10 @@ Joensuu
 Yhteenveto: Kareliasta valmistuneena ICT-insinöörinä olet tieto- ja viestintätekniikan osaaja, joka osaa toimia sovelluskehittäjänä tai älykkään automaation erikoisosaajana. Sinulla on monipuoliset projektinhallinnan ja tiimityöskentelyn taidot. Olet myös perehtynyt yrittäjyyteen, koska tieto- ja viestintätekniikka luo jatkuvasti mahdollisuuksia uusille sovelluksille, integraatioille ja automaatioon. Hankit ICT-perusosaamisen lisäksi osaamista älykkäässä aut
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
+Ajankohta: Kevät 2027 ; Syksy 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot)
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master)
 Haku: UPCOMING
 Hakuaika päättyy: 2027-01-21T15:00
 Lähteet: Opintopolku
@@ -13747,7 +13747,7 @@ Kokkola
 Yhteenveto: Tutkinnon tavoitteena on opiskella laaja-alaiset valmiudet tieto- ja viestintätekniikka-alan työtehtäviin. Suuntautumisopinnoissa syvennät osaamistasi elektroniikka-asentajaksi, hyvinvointiteknologia-asentajaksi, tietoliikenneasentajaksi, IT-tukihenkilöksi tai ohjelmistokehittäjäksi. Tutkinnon suoritettuasi olet tietojenkäsittelyn ammattilainen. Tutkinnossa opiskelet perusteita tietoteknisen ympäristön hallinnasta mm. käyttöjärjestelmistä, lähive
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Syksy 2026 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Toisen asteen koulutuksen lukuvuosimaksut Jos aloitat opinnot 1.8.2026 jälkeen ja olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.kpedu.fi/hakijalle/hakeutuminen-koulutukseen/lukuvuo
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
@@ -16078,6 +16078,30 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045180>)
 
+### 60/100 — REVIEW — Lukio, 150 opintopistettä
+Lukion musiikkilinja , 150 opintopistettä
+Lukion teknologialinja, 150 opintopistettä
+
+Vuosaaren lukio
+Helsinki
+Yhteenveto: Vuosaaren lukiossa on valittavanasi kolme linjaa: yleislinja (230 paikkaa), musiikkilinja (20 paikkaa) ja teknologialinja (16 paikkaa). Lisäksi Vuosaaren lukiossa on yrittäjyyspainotus, jonka opintoja kaikki voivat opiskella linjasta riippumatta. Lukio toimii uudessa rakennuksessa ja sijaitsee erinomaisten kulkuyhteyksien varrella. Vuosaaren lukiossa opit uutta, löydät omat vahvuutesi ja saat valmiuksia jatko-opintoihin sekä työelämään. Meillä pa
+Koulutustyyppi: lk
+Laajuus: 150.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton ; Kolmansista maista eli muista kuin Euroopan unionin jäsenvaltiosta, Norjasta, Islannista, Liechtensteinista tai Sveitsistä tuleville toisen asteen opiskelijoille tulee lukukausimaksut. Maksut koskevat 1.8.2026 ja sen jälkeen aloitettuja opintoja. Lisätietoa: Hae lukioon - Lukuvuosimaksut kolmansista
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-16T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008680>)
+
 ### 55/100 — REVIEW — Tietojenkäsittelytieteen maisteriohjelma, filosofian maisteri (2 v), kevät 2027
 
 Jyväskylän yliopisto
@@ -16361,7 +16385,7 @@ Miksi / huomioitavaa:
 ### 55/100 — REVIEW — Finance, Master of Science (Economics and Business Administration) (2 yrs)
 
 Aalto-yliopisto
-Helsinki
+Espoo
 Yhteenveto: Rahoituksen opiskelussa tutkitaan päätöksentekoa riskitilanteessa. Opiskelijat oppivat analysoimaan ja mittaamaan riskejä sekä punnitsemaan niitä suhteessa mahdollisiin hyötyihin. Näitä periaatteita voidaan soveltaa monessa rahoituksen kontekstissa: silloin, kun yritykset punnitsevat eri rahoitusvaihtoehtoja tai silloin, kun sijoittaja muodostaa arvopaperisalkkuaan. Ohjelma antaa perustavanlaatuista tietoa siitä, miten yritykset keräävät varoja, 
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
@@ -17042,10 +17066,10 @@ Turku
 Yhteenveto: Information and Communications Technology (ICT) deals with technologies, methods and tools such as software applications and engineering, data networks and cybersecurity, games and embedded IoT devices and systems. This programme offers you versatile opportunities as a future ICT professional. The extent of the Bachelor of Engineering degree programme is 240 ECTS credits and the planned duration of the studies is four years. The degree is placed 
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027
+Ajankohta: Kevät 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Harkinnanvaraisuus tai erivapaus
 Haku: CLOSED
 Hakuaika päättyy: 2026-11-13T15:00
 Lähteet: Opintopolku
