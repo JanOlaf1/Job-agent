@@ -1,26 +1,26 @@
 # JOB AGENT
 
-Haku: 2026-12-16T03:54+02:00
+Haku: 2026-12-16T18:40+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 6 uutta sopivaa työpaikkaa.
+Sinulle on 10 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 6
-Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 88
-Vahvat: 5 | Harkitse: 1
+Uusia sopivia työpaikkoja: 10
+Tällä ajolla luettuja hakutuloksia: 202 | Lähetysrajan täyttäviä työpaikkoja: 91
+Vahvat: 10 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 95/100 — STRONG — Product Sales Mid-level Assistant
+### 90/100 — STRONG — SME-myynnin tiiminvetäjä
 
-Experis
+Mehiläinen Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-15
-Yhteenveto: Responsibilities Marketing strategy and development: Implement marketing strategies, under guidance, for one or two mature products in high-value regions, and be able to communicate with junior-level customers. Collect opportunity information in the region. Market segmentation and digital marketing : Support product market segment management and overall GTM strategy planning, and ensure effective implementation of sales strategies. Support digita
-Hakuaika päättyy: 2027-02-13
+Julkaistu: 2026-12-16
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat 6–10 hengen SME-myyntitiimiä kohti sovittuja tavoitteita. Kehität myyntiputkea, myyntikanavien käyttöä ja tiedolla johdettavaa, kustannustehokasta myyntityötä. Tehtävässä edellytetään näyttöjä B2B-palvelumyynnin tiimin esihenkilötyöstä ja myyjien tulosten kehittämisestä. Työ on vakituinen ja kokoaikainen pääkaupunkiseudulla, ja hakuaika päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn av
+Hakuaika päättyy: 2027-02-14
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -29,72 +29,159 @@ Miksi / huomioitavaa:
 - +5 teknologia: IT-palvelujen ymmärrys
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sme-myynnin-tiiminvetaja-2818826>)
+
+### 90/100 — STRONG — Tarjouslaskija / Tekninen sisämyyjä
+
+ASSA ABLOY Entrance Systems Finland Oy
+Vantaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Tiimistämme on edennyt osaajia uusiin tehtäviin organisaatiossamme, ja hae
+Hakuaika päättyy: 2027-01-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tarjouslaskija-tekninen-sisamyyja-2819209>)
+
+### 90/100 — STRONG — Huoltosopimusmyynnin päällikkö
+
+ASSA ABLOY Entrance Systems Finland Oy
+Vantaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Haluatko näkyvän roolin, jossa yhdistyvät myynnin johtaminen ja palveluide
+Hakuaika päättyy: 2027-01-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/huoltosopimusmyynnin-paallikko-2819210>)
+
+### 90/100 — STRONG — B2B- myynnin harjoittelu talvelle 2026
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Oletko kaupallisen alan opiskelija, joka haluaa oppia yritysmyynnin salat? Oletko innostunut kasvamaan yhdessä urallasi uudelle tasolle? Mahtavaa, nimittäin nyt kannattaa lukea pidemmälle! Haemme harjoittelijoita talvelle 2026. Tarjoamme kaupallisen alan opiskelijalle mahdollisuuden yhdistää opintojen teoriaa käytännönläheisesti myyntiprosesseihin aina asiakaskontaktoinnista tarjouksen lähettämiseen asti. Tämän ansiosta tulet oppimaan yritysmyynn
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/b2b-myynnin-harjoittelu-talvelle-2026-2818833>)
+
+### 80/100 — STRONG — Myyntiharjoittelu / Sales Trainee – Opi myyntiä, tienaa ja rakenna oma myyntiurasi
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Haluatko oppia myyntiä käytännössä – et vain kirjoista? Intensive Sales Partners Oy tarjoaa mahdollisuuden aloittaa myyntiura ympäristössä, jossa saat oikeaa kokemusta, koulutusta, vastuuta ja mahdollisuuden tienata samalla kun kehität myyntitaitojasi. Etsimme nyt motivoituneita opiskelijoita, alanvaihtajia ja myynnistä kiinnostuneita mukaan myynnin trainee-ohjelmaan. Tämä voi olla juuri se paikka, jossa ensimmäinen myyntityö muuttuu ensimmäiseks
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
 - +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiharjoittelu-sales-trainee-opi-myyntia-tienaa-ja-rakenna-oma-myyntiurasi-2818836>)
+
+### 80/100 — STRONG — Sales Team Leader Trainee – Myynnin esihenkilöharjoittelija l harjoittelu l oppisopimus
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Oletko kaupallisen alan opiskelija? Haluatko edistää uraasi seuraavalla askeleella vastuullisessa roolissa, jossa pääset vastaamaan omasta tiimistä ja sen tuloksesta? Juuri sinä, tämä ilmoitus varmasti kiinnostaa sinua!🫵 Etsimme tekijää noin 5-6 kuukauden harjoitteluun, joka hakee seuraavaa askelta urallaan myynnin johtamisen parissa. Työ on suunnattu korkeakouluopiskelijalle (esim. tradenomi, KTM jne.), jolla on opintoihin liittyvä harjoittelu s
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-team-leader-trainee-myynnin-esihenkiloharjoittelija-l-harjoittelu-l-oppisopimus-1>)
+
+### 75/100 — STRONG — Project Engineer, Vaisala, Vantaa
+
+Vaisala Oyj
+Vantaa
+Yhteenveto: About the role In this role, you will be responsible for the technical execution of customer-specific orders from specification all the way to the delivery of the finished product. The position combines technical engineering, close internal and external communication, and a hands-on approach to project delivery. We offer a versatile and independent role at the interface of R&D and production, where you can genuinely influence the implementation o
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/project-engineer-vaisala-vantaa/X1XM4Q>)
+
+### 75/100 — STRONG — Kokoaikainen BUUKKARI / 40h/vko
+
+Intensive Sales Partners Oy
+Helsinki, FI, Vantaa, Espoo, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Intensive Sales Partners Oy hakee kokenutta ja tavoitteellista buukkaria kokoaikaiseen tehtävään. Jos pidät puhelintyöstä, nautit tavoitteiden saavuttamisesta ja haluat, että oma tekemisesi näkyy suoraan palkkapussissa, tämä tehtävä voi olla sinulle. Mitä työssä teet? Työsi tärkein tehtävä on sopia tapaamisia myyntiedustajille . Kontaktoit puhelimitse potentiaalisia asiakkaita eri puolilta Suomea ja kartoitat heidän kiinnostustaan tarjottuihin pa
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokoaikainen-buukkari-40h-vko-2818835>)
+
+### 70/100 — STRONG — Sales Engineer / Sales Manager (Technical Specialist, Sales Back Office), Oilon Oy / Lahti
+
+Technical Sales Support Engineer
+Lahti
+Yhteenveto: About the role In the Sales Engineer / Sales Manager role, you will serve as key technical support for Oilon's international front-line sales in the burner business. Instead of traditional new customer acquisition, the role strongly emphasizes technical specialist work, where you help find and size the best equipment and process solutions for customer needs. You will work in close collaboration and regular meetings with the rest of the sales orga
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
 - +10 etätyö Suomesta
+- -20 pyytää vähintään 5 vuotta kokemusta
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/product-sales-mid-level-assistant-2818563>)
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/sales-engineer--sales-manager-technical-specialist-sales-back-office-oilon-oy--lahti/3AQ1AY>)
 
-### 90/100 — STRONG — Tekninen myyjä, Teollisuus, Ahlsell Porvoo
+### 65/100 — STRONG — Junior BIM-koordinaattori, Ramboll, Espoo/Hybrid
 
-Ahlsell Oy
-Porvoo, FI
-Julkaistu: 2026-12-15
-Yhteenveto: Innostutko asiakkaiden kohtaamisesta, myynnistä ja siitä, että löydät asiakkaalle juuri oikean teknisen ratkaisun? Haemme nyt teknistä myyjää Porvoon yksikköömme vahvistamaan Ahlsellin myyntitiimiä. Teknisenä myyjänä olet asiakkaidemme tärkeä kumppani arjen erilaisissa tilanteissa. Autat teknisen alan ammattilaisia löytämään heidän tarpeisiinsa sopivat tuotteet ja ratkaisut laajasta teollisuuden valikoimastamme sekä huolehdit siitä, että asiointi
-Hakuaika päättyy: 2027-01-03
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tekninen-myyja-teollisuus-ahlsell-porvoo-2818520>)
-
-### 90/100 — STRONG — Avoin haku kesätöihin operaattorialan myyntitehtäviin, Kerava+Järvenpää
-
-Rainmaker 
-Järvenpää, FI, Kerava
-Julkaistu: 2026-12-15
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haemme kesälle 2027 myyjiä operaattorialan tehtäviin Keravalle ja Järvenpäähän. Työskentelet myymälässä, myyntiständeillä, chatissa tai puhelinmyynnissä ja tarjoat asiakkaille sopivia palveluja. Takuupalkka on tehtävästä riippuen vähintään 13,76 €/h, minkä lisäksi maksetaan myyntiprovisioita. Tehtävässä tarvitaan täysi-ikäisyyttä, sujuvaa suomen taitoa sekä aktiivista ja tavoitteellista asennetta. Tämä tiiviste
-Hakuaika päättyy: 2027-02-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-keravajarvenpaa-2818285>)
-
-### 65/100 — STRONG — Competence Development Specialist (Citizen Developer / AI & Automation), Helsinki/Espoo
-
-Academic Work
-Helsinki, Uusimaa, FI, Espoo
-Julkaistu: 2026-12-15
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support digital learning and training for over 1,100 engineers worldwide. Create AI-powered training content and automate administrative workflows with low-code tools. Bring strong AI tool and Power Automate skills, fluent English, and an interest in learning development. Work in a hybrid Helsinki/Espoo setup with structured onboarding and a supportive team. Tämä tiivistelmä on luotu tekoälyn avulla. We are loo
-Hakuaika päättyy: 2027-02-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
-- +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/competence-development-specialist-citizen-developer-ai-automation-helsinki-espoo-2818614>)
-
-### 65/100 — STRONG — Competence Development Specialist (Citizen Developer / AI & Automation), Helsinki/Espoo
-
-Organisaatio tuntematon
-Helsinki and Espoo
-Yhteenveto: About the role In this junior-level role, you will act as a Citizen Developer within the Customer Solutions Engineering department. You will focus on learning and competence development by automating administrative workflows and digitalizing training content. You will collaborate closely with a global team to build modern virtual training environments. You are offered You will benefit from an award-winning, structured onboarding experience, a hig
+Ramboll Finland Oy
+Itsehallintokuja 3, 02600 ESPOO
+Yhteenveto: Tehtävänkuvaus Junior BIM-koordinaattorina varmistat osaltasi, että monialaisten suunnittelutiimien tietomallit toimivat saumattomasti yhteen ennen rakennusvaihetta. Työskentelet osana 17 hengen Security-yksikön ryhmää ja 8 hengen tiivistä BIM-tiimiä, tehden päivittäistä yhteistyötä sekä kotimaisten asiantuntijoiden että kansainvälisten mallintajien kanssa. Tehtävässäsi saat vahvan startin muun muassa oman office buddyn ja kokeneempien kollegoide
 Lähteet: Academic Work
 
 Miksi / huomioitavaa:
@@ -104,125 +191,33 @@ Miksi / huomioitavaa:
 - +5 junior-/aloitustaso
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/competence-development-specialist-citizen-developer--ai--automation-helsinkiespoo/CSX61L>)
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/junior-bimkoordinaattori-ramboll-espoohybrid/TPKM99>)
 
-### 60/100 — REVIEW — Senior Consultant, Business Central
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-Greenstep Oy
-Vantaa, FI, Vaasa, Turku, Tampere, Seinäjoki, Rovaniemi, Pori, Oulu, Lappeenranta, Lahti, Kuopio, Jyväskylä, Joensuu, Hämeenlinna, Espoo
-Julkaistu: 2026-12-15
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, toteutat ja kehität Microsoft Dynamics 365 Business Central -ratkaisuja asiakkaille. Vastaat käyttöönottojen ja asiakasprojektien kokonaisuuksista sekä kehität asiakkaiden liiketoimintaprosesseja. Tehtävässä edellytetään vahvaa Business Central -kokemusta, asiakaslähtöistä työotetta sekä sujuvaa suomen ja englannin taitoa. Tarjolla on kokemusta vastaava kuukausipalkka, tulospalkkiomahdollisuus ja 
-Hakuaika päättyy: 2027-02-13
-Lähteet: Jobly
+### 85/100 — STRONG — Yrittäjyyden ammattitutkinto
 
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-- -30 senioriteetti ylittää nykyisen taustan
-- ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/senior-consultant-business-central-2818489>)
-
-## KOULUTUKSET — 4 UUTTA / MUUTTUNUTTA
-
-### 100/100 — STRONG — Strategisen myynnin maisteriohjelma, kauppatieteiden maisteri (2 v), Lahti
-
-Lappeenrannan-Lahden teknillinen yliopisto LUT
-Lahti
-Yhteenveto: Jokainen yritys tarvitsee osaavia myynnin ammattilaisia, koska myynti tuo yrityksille rahaa. Siksi myyntityötä ja myynnin johtamista kannattaa kehittää strategisesti. Kovassa kilpailussa menestyvät sellaiset myyntiorganisaatiot, jotka osaavat tuottaa asiakkaalle arvoa. Kiihtyneen digitalisaation ja globaalin kilpailun vuoksi on entistä tärkeämpää, että myyntiä tehdään toimivan myyntiprosessin, tarpeellisten teknologioiden ja osaavan myyntihenkilö
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-01-21T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000025527>)
-
-### 85/100 — STRONG — Information Networks, Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Aikamme suuria haasteita tiedon manipuloinnista algoritmiseen johtamiseen ja geopoliittisiin jännitteisiin yhdistää yksi piirre: ne ovat monimutkaisia yhteiskunnallisia ilmiöitä, joiden ratkaiseminen vaatii monitieteistä lähestymistapaa, jossa tunnistetaan asioiden laajemmat yhteydet. Master's Programme in Information Networks -maisteriohjelmassa yhdistyvät tietotekniikka, yhteiskuntatieteet ja organisaatiotutkimus. Se tarjoaa opiskelijoille katt
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: OPEN
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, SOCIAL
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008121>)
-
-### 75/100 — STRONG — Tekoälyn hyödyntäminen työprosessissa, 15 osp
-
-Rasekon ammattiopisto
-Raisio
-Yhteenveto: Miten tekoäly voisi helpottaa juuri sinun työtäsi? Haluatko saada enemmän irti työpäivästäsi ja sujuvoittaa arjen tekemistä uusilla tavoilla? Tässä opintokokonaisuudessa opit hyödyntämään tekoälyä käytännössä ja suoraan omien työtehtäviesi tukena. Tutustu tekoälyn mahdollisuuksiin ja löydä keinoja kehittää omaa työtäsi käytännönläheisesti. Samalla kehität kykyäsi arvioida tekoälyn tuotoksia kriittisesti ja opit huomioimaan tietoturvan, tietosuoja
-Koulutustyyppi: amm-tutkinnon-osa
-Laajuus: UNKNOWN
+Forssan ammatti-instituutti
+Forssa
+Yhteenveto: Tee unelmistasi totta – kasva yrittäjäksi tai kehitä liikeideaasi käytännönläheisen koulutuksen avulla! Yrittäjyyden ammattitutkinto tarjoaa konkreettisia työkaluja yritystoiminnan suunnitteluun, käynnistämiseen ja kehittämiseen. Kenelle Tämä koulutus on suunniteltu sinulle, joka harkitset yritystoiminnan aloittamista tai yrittäjäksi ryhtymistä omistajanvaihdoksen kautta. Se tarjoaa käytännönläheistä tukea ja tietoa, jonka avulla voit rakentaa va
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 220.0 (lähteen summa; tarkista ehdot) ; Koulutus on maksutonta oppisopimuksella. Oppisopimusta varten sinulla täytyy olla alan työpaikka. Omaehtoisen ammattitutkintokoulutuksen tutkinnon osan opiskelijamaksu 220 €. Kustannuksia saattaa lisäksi syntyä mm. opintomatkoista, materiaaleista, välineistä tai työ- ja suojavaatteista, jotka jäävät
-Toteutus: HYBRID
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-01T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041040>)
-
-### 75/100 — STRONG — Ravintolan asiakaspalvelu ja myynti, Tampere JATKUVA HAKU 
-
-Tampereen seudun ammattiopisto Tredu
-Tampere
-Yhteenveto: Lue koulutuksen toteutuksesta Tredun verkkosivuilta: Ravintola- ja catering-alan perustutkinnon (PT) osatutkinto Ravintolan asiakaspalvelu ja myynti Koulutus soveltuu hakijalle, jolla on aiempaa kokemusta ammattikeittiössä tai ravintolan asiakaspalvelutehtävissä työskentelystä tai hakijalle joka on työskennellyt ravintola- ja catering-alalla ja haluaa täydentää osaamistaan. Mikäli hakijalla ei vielä ole alan työkokemusta tai perusosaamista, suosi
-Koulutustyyppi: amm-tutkinnon-osa
-Laajuus: UNKNOWN
-Ajankohta: Kevät 2027
-Hinta: Maksuton ; Toisen asteen koulutuksen lukuvuosimaksut Jos olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.tredu.fi/hakijalle/apua-hakeutumiseen/toisen-asteen-koulutuksen-lukuvuosimaksut/
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Peruskoulu
-Haku: UPCOMING
-Hakuaika päättyy: 2027-02-10T12:00
+Hinta: maksullinen: 590.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: OPEN
+Hakuaika päättyy: 2027-12-31T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045607>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039869>)
 
 
 Lähteiden ongelmat:
@@ -1908,7 +1903,7 @@ Muistiinpanot:
 
 Osuma Henkilöstöpalvelut Oy
 Uusimaa, FI, Espoo, Helsinki, Järvenpää, Kauniainen, Kerava, Nurmijärvi, Tuusula, Vantaa
-Julkaistu: 2026-12-03
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: After sales -myyjä Valokuitunenille osa-aikaiseen, toistaiseksi voimassa olevaan työsuhteeseen Uudellemaalle, työ on ilta- ja viikonloppupainotteinen ja työtunteja tehdään keskimäärin 25–37 h/vko. Tehtävänä on jalkautuva kuluttajamyynti ja jälkitoimitus pientaloalueilla osana myyntitiimiä. Työhön kuuluu kattava perehdytys ja tiimituki, mahdollisuus kasvaa ja edetä yrityksen sisällä sekä eduksi katsotaan myyntik
 Hakuaika päättyy: 2027-02-01
 Lähteet: Jobly
@@ -3326,7 +3321,7 @@ Muistiinpanot:
 
 Rainmaker 
 Hyvinkää, FI
-Julkaistu: 2026-12-15
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haemme myyjiä operaattorialan kesätöihin Hyvinkäälle touko–syyskuuksi 2027. Työtä on myyntipisteillä, myymälöissä, chatissa ja puhelinmyynnissä, ja tehtäviin kuuluu asiakkaiden tarpeisiin sopivien palveluiden myynti. Palkka sisältää vähintään 12,70 €/h takuupalkan tehtävästä riippuen sekä myyntiprovisiot. Tehtävässä arvostetaan aktiivista ja tavoitteellista asennetta, sujuvaa suomen kielen taitoa ja täysi-ikäis
 Hakuaika päättyy: 2027-02-07
 Lähteet: Jobly
@@ -3655,6 +3650,90 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-keravajarvenpaa-2818285>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Huoltosopimusmyynnin päällikkö
+
+ASSA ABLOY Entrance Systems Finland Oy
+Vantaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Haluatko näkyvän roolin, jossa yhdistyvät myynnin johtaminen ja palveluide
+Hakuaika päättyy: 2027-01-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/huoltosopimusmyynnin-paallikko-2819210>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Tarjouslaskija / Tekninen sisämyyjä
+
+ASSA ABLOY Entrance Systems Finland Oy
+Vantaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Tiimistämme on edennyt osaajia uusiin tehtäviin organisaatiossamme, ja hae
+Hakuaika päättyy: 2027-01-12
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tarjouslaskija-tekninen-sisamyyja-2819209>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — B2B- myynnin harjoittelu talvelle 2026
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Oletko kaupallisen alan opiskelija, joka haluaa oppia yritysmyynnin salat? Oletko innostunut kasvamaan yhdessä urallasi uudelle tasolle? Mahtavaa, nimittäin nyt kannattaa lukea pidemmälle! Haemme harjoittelijoita talvelle 2026. Tarjoamme kaupallisen alan opiskelijalle mahdollisuuden yhdistää opintojen teoriaa käytännönläheisesti myyntiprosesseihin aina asiakaskontaktoinnista tarjouksen lähettämiseen asti. Tämän ansiosta tulet oppimaan yritysmyynn
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/b2b-myynnin-harjoittelu-talvelle-2026-2818833>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — SME-myynnin tiiminvetäjä
+
+Mehiläinen Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat 6–10 hengen SME-myyntitiimiä kohti sovittuja tavoitteita. Kehität myyntiputkea, myyntikanavien käyttöä ja tiedolla johdettavaa, kustannustehokasta myyntityötä. Tehtävässä edellytetään näyttöjä B2B-palvelumyynnin tiimin esihenkilötyöstä ja myyjien tulosten kehittämisestä. Työ on vakituinen ja kokoaikainen pääkaupunkiseudulla, ja hakuaika päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn av
+Hakuaika päättyy: 2027-02-14
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sme-myynnin-tiiminvetaja-2818826>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -4570,6 +4649,46 @@ Miksi / huomioitavaa:
 - -10 pyytää vähintään 3 vuotta kokemusta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/equipment-sales-engineer-datakeskus-trane-finland-oy-2704558>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Myyntiharjoittelu / Sales Trainee – Opi myyntiä, tienaa ja rakenna oma myyntiurasi
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Haluatko oppia myyntiä käytännössä – et vain kirjoista? Intensive Sales Partners Oy tarjoaa mahdollisuuden aloittaa myyntiura ympäristössä, jossa saat oikeaa kokemusta, koulutusta, vastuuta ja mahdollisuuden tienata samalla kun kehität myyntitaitojasi. Etsimme nyt motivoituneita opiskelijoita, alanvaihtajia ja myynnistä kiinnostuneita mukaan myynnin trainee-ohjelmaan. Tämä voi olla juuri se paikka, jossa ensimmäinen myyntityö muuttuu ensimmäiseks
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiharjoittelu-sales-trainee-opi-myyntia-tienaa-ja-rakenna-oma-myyntiurasi-2818836>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Sales Team Leader Trainee – Myynnin esihenkilöharjoittelija l harjoittelu l oppisopimus
+
+Intensive Sales Partners Oy
+Helsinki, FI, Espoo, Vantaa, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Oletko kaupallisen alan opiskelija? Haluatko edistää uraasi seuraavalla askeleella vastuullisessa roolissa, jossa pääset vastaamaan omasta tiimistä ja sen tuloksesta? Juuri sinä, tämä ilmoitus varmasti kiinnostaa sinua!🫵 Etsimme tekijää noin 5-6 kuukauden harjoitteluun, joka hakee seuraavaa askelta urallaan myynnin johtamisen parissa. Työ on suunnattu korkeakouluopiskelijalle (esim. tradenomi, KTM jne.), jolla on opintoihin liittyvä harjoittelu s
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-team-leader-trainee-myynnin-esihenkiloharjoittelija-l-harjoittelu-l-oppisopimus-1>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9533,6 +9652,43 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 75/100 — STRONG — Kokoaikainen BUUKKARI / 40h/vko
+
+Intensive Sales Partners Oy
+Helsinki, FI, Vantaa, Espoo, Järvenpää
+Julkaistu: 2026-12-16
+Yhteenveto: Intensive Sales Partners Oy hakee kokenutta ja tavoitteellista buukkaria kokoaikaiseen tehtävään. Jos pidät puhelintyöstä, nautit tavoitteiden saavuttamisesta ja haluat, että oma tekemisesi näkyy suoraan palkkapussissa, tämä tehtävä voi olla sinulle. Mitä työssä teet? Työsi tärkein tehtävä on sopia tapaamisia myyntiedustajille . Kontaktoit puhelimitse potentiaalisia asiakkaita eri puolilta Suomea ja kartoitat heidän kiinnostustaan tarjottuihin pa
+Hakuaika päättyy: 2026-12-29
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokoaikainen-buukkari-40h-vko-2818835>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Project Engineer, Vaisala, Vantaa
+
+Vaisala Oyj
+Vantaa
+Yhteenveto: About the role In this role, you will be responsible for the technical execution of customer-specific orders from specification all the way to the delivery of the finished product. The position combines technical engineering, close internal and external communication, and a hands-on approach to project delivery. We offer a versatile and independent role at the interface of R&D and production, where you can genuinely influence the implementation o
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/project-engineer-vaisala-vantaa/X1XM4Q>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 73/100 —  — Software Developer
 
 Organisaatio tuntematon
@@ -10139,7 +10295,7 @@ Muistiinpanot:
 
 UPM
 Leuna, Saksi-Anhalt, DE, Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-09
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: UPM seeks a Business Development and Sales Manager for lignin, based in Leuna or Helsinki. The role develops customer partnerships, manages sales opportunities, and leads technical validation through commercialization. Applicants need 6–10 years of relevant commercial experience, technical knowledge of lignin and polymers, and strong English plus Finnish, German, or Chinese. Submit a CV and cover letter through
 Hakuaika päättyy: 2027-01-31
 Lähteet: Jobly
@@ -10241,6 +10397,26 @@ Miksi / huomioitavaa:
 - -20 pyytää vähintään 18 vuotta kokemusta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/varaosamyyja-suurasiakasmyyntiin-k-auto-vantaa-2817063>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 70/100 — STRONG — Sales Engineer / Sales Manager (Technical Specialist, Sales Back Office), Oilon Oy / Lahti
+
+Technical Sales Support Engineer
+Lahti
+Yhteenveto: About the role In the Sales Engineer / Sales Manager role, you will serve as key technical support for Oilon's international front-line sales in the burner business. Instead of traditional new customer acquisition, the role strongly emphasizes technical specialist work, where you help find and size the best equipment and process solutions for customer needs. You will work in close collaboration and regular meetings with the rest of the sales orga
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+- -20 pyytää vähintään 5 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/sales-engineer--sales-manager-technical-specialist-sales-back-office-oilon-oy--lahti/3AQ1AY>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -10983,6 +11159,24 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/competence-development-specialist-citizen-developer--ai--automation-helsinkiespoo/CSX61L>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 65/100 — STRONG — Junior BIM-koordinaattori, Ramboll, Espoo/Hybrid
+
+Ramboll Finland Oy
+Itsehallintokuja 3, 02600 ESPOO
+Yhteenveto: Tehtävänkuvaus Junior BIM-koordinaattorina varmistat osaltasi, että monialaisten suunnittelutiimien tietomallit toimivat saumattomasti yhteen ennen rakennusvaihetta. Työskentelet osana 17 hengen Security-yksikön ryhmää ja 8 hengen tiivistä BIM-tiimiä, tehden päivittäistä yhteistyötä sekä kotimaisten asiantuntijoiden että kansainvälisten mallintajien kanssa. Tehtävässäsi saat vahvan startin muun muassa oman office buddyn ja kokeneempien kollegoide
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/junior-bimkoordinaattori-ramboll-espoohybrid/TPKM99>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -12363,7 +12557,7 @@ Muistiinpanot:
 
 HUS
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-09
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: HUS hakee vakituista tietoanalyytikkoa kehittämään datan hyödyntämistä, raportointia ja tiedolla johtamista terveydenhuollossa. Työhön kuuluu laajojen tietoaineistojen käsittelyä, analyysejä ja tietopoimintoja sekä yhteistyötä kliinikoiden ja tutkijoiden kanssa. Tehtävä edellyttää soveltuvaa ylempää korkeakoulututkintoa, kokemusta tietoaineistoista sekä Python-, PySpark- ja SQL-osaamista. Tehtäväkohtainen palkk
 Hakuaika päättyy: 2027-02-07
 Lähteet: Jobly
@@ -12396,6 +12590,26 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Kubernetes; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/saas-asiantuntija-2818629>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 55/100 — REVIEW — Fullstack-sovelluskehittäjä – rakenna digipalveluja, joilla on merkitystä
+
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kehität ja ylläpidät valtionhallinnon digitaalisia palveluja fullstack-tiimissä. Työhön kuuluu käyttöliittymien, rajapintojen, tietokantojen ja integraatioiden toteutusta sekä testausta. Tehtävä edellyttää vahvaa Node.js-, TypeScript/JavaScript-, React-, REST/JSON- ja pilviteknologiaosaamista. Työskentelet yhdessä projektissa kerrallaan, ja voit työskennellä miltä tahansa CGI-paikkakunnalta valmiina matkustamaa
+Hakuaika päättyy: 2027-02-14
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: javascript, typescript, react
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan AWS; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/fullstack-sovelluskehittaja-rakenna-digipalveluja-joilla-merkitysta-2819337>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -14057,7 +14271,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Espoo, Hyvinkää
-Julkaistu: 2026-12-09
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Product Designer will bridge business stakeholders and development teams to design solutions for the programming process of automation lines. Key duties include gathering global requirements, writing IT specifications, maintaining documentation, and managing an agile backlog in 2–4 week sprints. The fixed-term position is based in Espoo and Hyvinkää and runs until June 24, 2027 with opportunities to work in
 Hakuaika päättyy: 2027-01-24
 Lähteet: Jobly
@@ -14514,7 +14728,7 @@ Muistiinpanot:
 
 Clevry
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-16
 Yhteenveto: IT-tukihenkilö, Helsinki Oletko palveluhenkinen ja pidätkö yritysasiakkaiden auttamisesta teknisissä haasteissa? Työskenteletkö ratkaisukeskeisesti ja vietkö asiat mielelläsi loppuun? Saatat olla etsimämme henkilö! Etsimme Clevryllä nyt IT-tukihenkilöä vakituiseen työsuhteeseen Helsinkiin. Tehtävä on kokoaikainen. Työllistyt Clevryn palvelukseen ja työskentelet asiakkaamme tiloissa. Työtä tehdään arkipäivisin normaalina toimistoaikana. Työ alkaa 
 Hakuaika päättyy: 2027-02-07
 Lähteet: Jobly
@@ -14718,6 +14932,26 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/cost-controller-mantsala/UE5VVL>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Koodaava arkkitehti – suunnittele ratkaisuja, jotka kestävät käyttöä ja muutosta
+
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet ja toteutat valtionhallinnon digitaalisten palvelujen arkkitehtuuria ja ohjelmistoja. Tehtävä edellyttää vahvaa koodaus- ja arkkitehtuuriosaamista sekä Node.js:n, TypeScriptin, pilvipalvelujen ja mikropalvelujen tuntemusta. Huomioit ratkaisuissa tietoturvan, suorituskyvyn ja ylläpidettävyyden sekä hyödynnät tekoälytyökaluja vastuullisesti. Työskentelet kokeneessa asiantuntijatiimissä CGI:n paikkaku
+Hakuaika päättyy: 2027-02-14
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan AWS; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/koodaava-arkkitehti-suunnittele-ratkaisuja-jotka-kestavat-kayttoa-ja-muutosta-2819394>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -17216,7 +17450,7 @@ Muistiinpanot:
 
 Greenstep Oy
 Espoo, FI
-Julkaistu: 2026-12-09
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead hands-on QA for Greenstep’s multi-tenant accounting platform, ensuring accurate financial data and tenant isolation. Test across UI, APIs, and databases, automate key checks, and validate releases independently. Bring SaaS QA experience, multi-tenant testing skills, strong API and SQL knowledge, and automation experience with Playwright or similar. Work in a hybrid Espoo role with a salary based on experie
 Hakuaika päättyy: 2027-02-07
 Lähteet: Jobly
@@ -17252,11 +17486,11 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
-### 40/100 — REVIEW — Ohjelmistosuunnittelija
+### 40/100 — REVIEW — Ohjelmistosuunnittelija (Java-taustajärjestelmäkehittäjä)
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Mipro Oy etsii kokenutta Java-ohjelmistosuunnittelijaa kehittämään taustapalveluita. Tehtäviin kuuluvat suunnittelu, koodikatselmoinnit, testaus, virheiden korjaaminen ja suorituskyvyn parantaminen. Edellytyksenä ovat vähintään kolme vuotta Java-kehityskokemusta sekä QA-osaamista; Quarkus, Kafka, PostgreSQL ja REST ovat keskeisiä teknologioita. Tarjolla on koulutusta, urakehityksen tukea ja kattavat työsuhde-ed
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
@@ -17273,11 +17507,11 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
-### 40/100 — REVIEW — Ohjelmistosuunnittelija
+### 40/100 — REVIEW — Ohjelmistosuunnittelija (Java-käyttöliittymäkehittäjä)
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, kehität ja ylläpidät Java-pohjaisia käyttöliittymäsovelluksia Mipron tuotteisiin. Tehtävä edellyttää vähintään kahden vuoden Java-kehityskokemusta ja vuoden käyttöliittymäkehityskokemusta. Tarvitset REST API -osaamista, ketterän kehityksen tuntemusta sekä sujuvaa englannin taitoa. Työskentelet tiimissä, jossa ratkot ongelmia, kehität koodia ja dokumentaatiota sekä kasvat osaajana. Tämä tiivistelmä
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
@@ -17695,7 +17929,7 @@ Muistiinpanot:
 
 Privaon Oy
 Espoo, FI
-Julkaistu: 2026-12-09
+Julkaistu: 2026-12-16
 Yhteenveto: Tietosuojan ja tekoälyn asiantuntija Mikäli intohimonasi on tietosuojaan ja tekoälyn vaatimustenmukaisuuteen liittyvät kysymykset, tule meille auttamaan asiakkaita tietosuojassa ja tekoälyn vaatimustenmukaisuudessa ja kehittämään käytännön ratkaisuja tietosuojan ja tekoälyn nopeasti muuttuvaan maailmaan. Saat ympärillesi tietosuojaan ja tekoälyn vaatimustenmukaisuuteen erikoistuneen asiantuntijayhteisön, jossa osaamista jaetaan aktiivisesti. Meil
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -18310,7 +18544,7 @@ Muistiinpanot:
 
 Osuma Henkilöstöpalvelut Oy
 Uusimaa, FI
-Julkaistu: 2026-12-04
+Julkaistu: 2026-12-16
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Etsitään Kattokeskukselle kokoaikaista kattomyyjää Uudenmaan alueelle, työ on pääosin päivätyötä mutta sisältää myös iltakäyntejä. Työ on aktiivista kenttämyyntiä, joka sisältää asiakashankinnan puhelimitse, ovelta ovelle, ständeillä ja messuilla, asiakaskäyntejä sekä kauppojen maaliin viemistä. Työhön vaaditaan ajokortti ja suomen kielen taito, ja aiempi kokemus myynnistä tai rakennusalalta on etu, mutta tärke
 Hakuaika päättyy: 2027-02-02
 Lähteet: Jobly
@@ -18713,9 +18947,9 @@ Muistiinpanot:
 
 Osuma Henkilöstöpalvelut Oy
 Uusimaa, FI, Helsinki
-Julkaistu: 2026-11-25
+Julkaistu: 2026-12-16
 Yhteenveto: Haemme asiakasyrityksellemme Valokuitunen Oy:lle myyjää taloyhtiömyyntiin toistaiseksi voimassa olevaan työsuhteeseen Uudenmaan alueelle . Työ on kokoaikainen (37,5 h/vko) ja töitä tehdään pääsääntöisesti maanantaista perjantaihin alkaen kello 12. Valokuitunen Oy rakentaa valokuituverkkoja ympäri Suomea taajamien. Kasvamme vauhdikkaasti, joten pääset osaksi aitoa kasvutarinaa - sekä meidän että omaasi. Työmme on palkitsevaa: teemme kodeista toimi
-Hakuaika päättyy: 2027-01-24
+Hakuaika päättyy: 2027-02-14
 Lähteet: Jobly
 
 Miksi / huomioitavaa:

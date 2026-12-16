@@ -409,10 +409,10 @@ Hämeenlinna
 Yhteenveto: Kehitä ja kasvata yritystoimintaa – kaupallista ideasi ja osaamisesi HAMKin Yrittäjyyden ja yritystoiminnan kehittämisen YAMK-koulutus on suunnattu sinulle, joka haluat kehittää omaa tai organisaatiosi liiketoimintaa ja kasvaa strategiseksi, vastuulliseksi johtajaksi. Opinnoissa yhdistyvät yrittäjämäinen ajattelu, palvelumuotoilu, kaupallistaminen ja liiketoiminnan johtaminen. Opit tunnistamaan uusia liiketoimintamahdollisuuksia, rakentamaan kann
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
 Haku: OPEN
 Hakuaika päättyy: 2027-05-31T15:00
 Lähteet: Opintopolku
@@ -2986,7 +2986,7 @@ Miksi / huomioitavaa:
 
 Vaasan ammattikorkeakoulu
 Vaasa
-Yhteenveto: Sosiaali- ja terveysalan kehittäminen ja johtaminen on maisteritasoinen koulutus, joka antaa valmiudet toimia käytännön asiantuntija-, kehittämis- ja johtotehtävissä. Opinnot on tarkoitus suorittaa noin 1,5 vuodessa. Koulutus toteutetaan monimuoto-opiskeluna etätapaamisin, itseopiskeluna sekä ryhmätöinä. Käyt tutkivaan oppimiseen pohjautuvaa ammatillista dialogia yhteisissä workshopeissa sekä etäopiskelun aikana Moodlen oppimisympäristössä. Yhdes
+Yhteenveto: Haluatko siirtyä johto- ja kehitystehtäviin työn ohessa opiskellen? YAMK-opinnot (90 op) ovat maisteritasoista koulutusta, jonka suoritettuasi tunnet sosiaali- ja terveysalan toimintaympäristön keskeisiä muutoksia ja ymmärrät niiden yhteydet hyvinvointi- ja terveyspolitiikan linjauksiin. Osaat soveltaa tätä tietoa sosiaali- ja terveysalan johtamisessa ja kehittämisessä. YAMK-tutkinnon suoritettuasi osaat työskennellä monialaisissa verkostoissa se
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 90.0 opintopistettä
 Ajankohta: Syksy 2027
@@ -5352,7 +5352,7 @@ Hinta: maksullinen: 590.0 (lähteen summa; tarkista ehdot)
 Toteutus: ONLINE
 Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T00:00
+Hakuaika päättyy: 2027-12-31T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -9748,7 +9748,7 @@ Laajuus: 150.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton ; Lukuvuosimaksu koskee muun maan kuin Euroopan unionin jäsenvaltion, Islannin, Liechtensteinin, Norjan tai Sveitsin kansalaista. Lukuvuosimaksuja ei peritä esimerkiksi pysyvän oleskeluluvan saaneilta tai vaihto-opiskelijoita.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Perusopetuksen yksilöllistetty/rajattu oppimäärä, Peruskoulu
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
 Haku: OPEN
 Lähteet: Opintopolku
 
