@@ -377,6 +377,31 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008645>)
 
+### 100/100 — STRONG — Strategisen myynnin maisteriohjelma, kauppatieteiden maisteri (2 v), Lahti
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lahti
+Yhteenveto: Jokainen yritys tarvitsee osaavia myynnin ammattilaisia, koska myynti tuo yrityksille rahaa. Siksi myyntityötä ja myynnin johtamista kannattaa kehittää strategisesti. Kovassa kilpailussa menestyvät sellaiset myyntiorganisaatiot, jotka osaavat tuottaa asiakkaalle arvoa. Kiihtyneen digitalisaation ja globaalin kilpailun vuoksi on entistä tärkeämpää, että myyntiä tehdään toimivan myyntiprosessin, tarpeellisten teknologioiden ja osaavan myyntihenkilö
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-21T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000025527>)
+
 ### 100/100 — STRONG — Tradenomi (ylempi AMK), Insinööri (ylempi AMK), Artenomi (ylempi AMK), Luonnonvara-ala (ylempi AMK), Sosiaali- ja terveysala (ylempi AMK), Yrittäjyyden ja yritystoiminnan kehittäminen, verkko-opinnot
 
 Hämeen ammattikorkeakoulu
@@ -2765,30 +2790,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043496>)
 
-### 90/100 — STRONG — Strategisen myynnin maisteriohjelma, kauppatieteiden maisteri (2 v), Lahti
-
-Lappeenrannan-Lahden teknillinen yliopisto LUT
-Lahti
-Yhteenveto: Jokainen yritys tarvitsee osaavia myynnin ammattilaisia, koska myynti tuo yrityksille rahaa. Siksi myyntityötä ja myynnin johtamista kannattaa kehittää strategisesti. Kovassa kilpailussa menestyvät sellaiset myyntiorganisaatiot, jotka osaavat tuottaa asiakkaalle arvoa. Kiihtyneen digitalisaation ja globaalin kilpailun vuoksi on entistä tärkeämpää, että myyntiä tehdään toimivan myyntiprosessin, tarpeellisten teknologioiden ja osaavan myyntihenkilö
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-21T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000025527>)
-
 ### 90/100 — STRONG — Master of Engineering, Sustainability Management, on-site
 
 Karelia-ammattikorkeakoulu
@@ -4986,6 +4987,30 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043626>)
 
+### 85/100 — STRONG — Information Networks, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Aikamme suuria haasteita tiedon manipuloinnista algoritmiseen johtamiseen ja geopoliittisiin jännitteisiin yhdistää yksi piirre: ne ovat monimutkaisia yhteiskunnallisia ilmiöitä, joiden ratkaiseminen vaatii monitieteistä lähestymistapaa, jossa tunnistetaan asioiden laajemmat yhteydet. Master's Programme in Information Networks -maisteriohjelmassa yhdistyvät tietotekniikka, yhteiskuntatieteet ja organisaatiotutkimus. Se tarjoaa opiskelijoille katt
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008121>)
+
 ### 85/100 — STRONG — Tekoälyn hyödyntäminen työprosessissa 15 osp
 
 Etelä-Savon ammattiopisto
@@ -5065,7 +5090,7 @@ Jyväskylä
 Yhteenveto: Myynnin ja asiakaspalvelun suunnittelun ja toteuttamisen opinnot sopivat henkilölle, joka haluaa syventää myynti- ja asiakaspalveluosaamistaan asiantuntijatasolle. Koulutus antaa valmiudet suunnitella ja toteuttaa myyntiä ja asiakaspalvelua asiakaslähtöisesti. Opiskelija oppii kartoittamaan asiakkaiden tarpeita, esittelemään ja perustelemaan tuotteita ja palveluita, tekemään myynti- ja asiakaspalvelusuunnitelmia sekä toimimaan yhteistyössä asiakk
 Koulutustyyppi: amm-tutkinnon-osa
 Laajuus: UNKNOWN
-Ajankohta: Syksy 2026
+Ajankohta: Kevät 2027
 Hinta: maksullinen: 190.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 8100.0 (lähteen summa; tarkista ehdot) ; Oppisopimuskoulutus on opiskelijalle maksutonta. Lukuvuosimaksut EU- ja ETA-alueen ulkopuolisille opiskelijoille 1.8.2026 alkaen: • 1. elokuuta 2026 alkaen Suomessa otetaan käyttöön lukuvuosimaksut toisen asteen opiskelijoille, jotka tulevat EU- ja ETA-alueen ulkopuolelta. • Lukuvuosimaksu koskee op
 Toteutus: HYBRID
 Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
@@ -7515,28 +7540,28 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039882>)
 
-### 75/100 — STRONG — Information Networks, Master of Science (Technology) (2 yrs)
+### 75/100 — STRONG — Tekoälyn hyödyntäminen työprosessissa, 15 osp
 
-Aalto-yliopisto
-Espoo
-Yhteenveto: Aikamme suuria haasteita tiedon manipuloinnista algoritmiseen johtamiseen ja geopoliittisiin jännitteisiin yhdistää yksi piirre: ne ovat monimutkaisia yhteiskunnallisia ilmiöitä, joiden ratkaiseminen vaatii monitieteistä lähestymistapaa, jossa tunnistetaan asioiden laajemmat yhteydet. Master's Programme in Information Networks -maisteriohjelmassa yhdistyvät tietotekniikka, yhteiskuntatieteet ja organisaatiotutkimus. Se tarjoaa opiskelijoille katt
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
+Rasekon ammattiopisto
+Raisio
+Yhteenveto: Miten tekoäly voisi helpottaa juuri sinun työtäsi? Haluatko saada enemmän irti työpäivästäsi ja sujuvoittaa arjen tekemistä uusilla tavoilla? Tässä opintokokonaisuudessa opit hyödyntämään tekoälyä käytännössä ja suoraan omien työtehtäviesi tukena. Tutustu tekoälyn mahdollisuuksiin ja löydä keinoja kehittää omaa työtäsi käytännönläheisesti. Samalla kehität kykyäsi arvioida tekoälyn tuotoksia kriittisesti ja opit huomioimaan tietoturvan, tietosuoja
+Koulutustyyppi: amm-tutkinnon-osa
+Laajuus: UNKNOWN
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Hinta: maksullinen: 220.0 (lähteen summa; tarkista ehdot) ; Koulutus on maksutonta oppisopimuksella. Oppisopimusta varten sinulla täytyy olla alan työpaikka. Omaehtoisen ammattitutkintokoulutuksen tutkinnon osan opiskelijamaksu 220 €. Kustannuksia saattaa lisäksi syntyä mm. opintomatkoista, materiaaleista, välineistä tai työ- ja suojavaatteista, jotka jäävät
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
+Hakuaika päättyy: 2027-03-01T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, SOCIAL
+- +40 kiinnostava aihe: IT
 - +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008121>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041040>)
 
 ### 75/100 — STRONG — Datatieteen maisteriohjelma, syksy 2027
 
@@ -7676,6 +7701,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043414>)
+
+### 75/100 — STRONG — Ravintolan asiakaspalvelu ja myynti, Tampere JATKUVA HAKU 
+
+Tampereen seudun ammattiopisto Tredu
+Tampere
+Yhteenveto: Lue koulutuksen toteutuksesta Tredun verkkosivuilta: Ravintola- ja catering-alan perustutkinnon (PT) osatutkinto Ravintolan asiakaspalvelu ja myynti Koulutus soveltuu hakijalle, jolla on aiempaa kokemusta ammattikeittiössä tai ravintolan asiakaspalvelutehtävissä työskentelystä tai hakijalle joka on työskennellyt ravintola- ja catering-alalla ja haluaa täydentää osaamistaan. Mikäli hakijalla ei vielä ole alan työkokemusta tai perusosaamista, suosi
+Koulutustyyppi: amm-tutkinnon-osa
+Laajuus: UNKNOWN
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Toisen asteen koulutuksen lukuvuosimaksut Jos olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.tredu.fi/hakijalle/apua-hakeutumiseen/toisen-asteen-koulutuksen-lukuvuosimaksut/
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: UPCOMING
+Hakuaika päättyy: 2027-02-10T12:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045607>)
 
 ### 70/100 — STRONG — Liiketalouden ylempi AMK-tutkinto, tietojenkäsittely, erillishaku aiemmin YAMK-opintoja suorittaneille
 
@@ -17106,30 +17154,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041718>)
-
-### 55/100 — REVIEW — Tekoälyn hyödyntäminen työprosessissa, 15 osp
-
-Rasekon ammattiopisto
-Raisio
-Yhteenveto: Miten tekoäly voisi helpottaa juuri sinun työtäsi? Tässä opintokokonaisuudessa opit hyödyntämään tekoälyä käytännössä ja suoraan omien työtehtäviesi tukena. Haluatko saada enemmän irti työpäivästäsi ja sujuvoittaa arjen tekemistä uusilla tavoilla? Tutustu tekoälyn mahdollisuuksiin ja löydä keinoja kehittää omaa työtäsi käytännönläheisesti. Samalla kehität kykyäsi arvioida tekoälyn tuotoksia kriittisesti ja opit huomioimaan tietoturvan, tietosuoja
-Koulutustyyppi: amm-tutkinnon-osa
-Laajuus: UNKNOWN
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 220.0 (lähteen summa; tarkista ehdot) ; Koulutus on maksutonta oppisopimuksella. Oppisopimusta varten sinulla täytyy olla alan työpaikka. Omaehtoisen ammattitutkintokoulutuksen tutkinnon osan opiskelijamaksu 220 €. Kustannuksia saattaa lisäksi syntyä mm. opintomatkoista, materiaaleista, välineistä tai työ- ja suojavaatteista, jotka jäävät
-Toteutus: HYBRID
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: CLOSED
-Hakuaika päättyy: 2026-08-30T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041040>)
 
 ### 55/100 — REVIEW — Kasvata myyntiä digitaalisesti
 
