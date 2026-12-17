@@ -1,170 +1,27 @@
 # JOB AGENT
 
-Haku: 2026-12-16T18:40+02:00
+Haku: 2026-12-17T14:24+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 10 uutta sopivaa työpaikkaa.
+Sinulle on 4 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 10
-Tällä ajolla luettuja hakutuloksia: 202 | Lähetysrajan täyttäviä työpaikkoja: 91
-Vahvat: 10 | Harkitse: 0
+Uusia sopivia työpaikkoja: 4
+Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 88
+Vahvat: 4 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — SME-myynnin tiiminvetäjä
+### 90/100 — STRONG — Liity osaksi kasvavaa B2B-tiimiämme pk-seudulle!
 
-Mehiläinen Oy
-Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-16
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat 6–10 hengen SME-myyntitiimiä kohti sovittuja tavoitteita. Kehität myyntiputkea, myyntikanavien käyttöä ja tiedolla johdettavaa, kustannustehokasta myyntityötä. Tehtävässä edellytetään näyttöjä B2B-palvelumyynnin tiimin esihenkilötyöstä ja myyjien tulosten kehittämisestä. Työ on vakituinen ja kokoaikainen pääkaupunkiseudulla, ja hakuaika päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn av
-Hakuaika päättyy: 2027-02-14
+Rainmaker 
+Kirkkonummi, FI, Vantaa, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-17
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt valokuitua taloyhtiöille pääkaupunkiseudulla pääosin kentällä. Työhön kuuluu asukkaiden kontaktointia, neuvotteluja ja esiintymistä yhtiökokouksissa. Tehtävässä tarvitaan myyntimotivaatiota, hyviä vuorovaikutustaitoja sekä B-ajokorttia ja oman auton käyttömahdollisuutta. Palkka on 3 465–4 800 €/kk, ja se muodostuu 13,5 €/h pohjapalkasta sekä myyntiprovisiosta. Tämä tiivistelmä on luotu tekoälyn avulla. B2B
+Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sme-myynnin-tiiminvetaja-2818826>)
-
-### 90/100 — STRONG — Tarjouslaskija / Tekninen sisämyyjä
-
-ASSA ABLOY Entrance Systems Finland Oy
-Vantaa, FI
-Julkaistu: 2026-12-16
-Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Tiimistämme on edennyt osaajia uusiin tehtäviin organisaatiossamme, ja hae
-Hakuaika päättyy: 2027-01-12
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tarjouslaskija-tekninen-sisamyyja-2819209>)
-
-### 90/100 — STRONG — Huoltosopimusmyynnin päällikkö
-
-ASSA ABLOY Entrance Systems Finland Oy
-Vantaa, FI
-Julkaistu: 2026-12-16
-Yhteenveto: ASSA ABLOY Entrance Systems Finland Oy on osa ASSA ABLOY -konsernia, maailman johtavaa sisäänkäyntiratkaisuiden toimittajaa. ASSA ABLOY Entrance Systems Finland Oy on toiminut Suomen markkinoilla jo vuodesta 1962. Olemme markkinajohtajia alallamme ja tarjoamme maailman kattavimman valikoiman automatisoituja sisäänkäyntiratkaisuja. Lue meistä lisää: www.assaabloyentrance.fi Haluatko näkyvän roolin, jossa yhdistyvät myynnin johtaminen ja palveluide
-Hakuaika päättyy: 2027-01-12
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/huoltosopimusmyynnin-paallikko-2819210>)
-
-### 90/100 — STRONG — B2B- myynnin harjoittelu talvelle 2026
-
-Intensive Sales Partners Oy
-Helsinki, FI, Espoo, Vantaa, Järvenpää
-Julkaistu: 2026-12-16
-Yhteenveto: Oletko kaupallisen alan opiskelija, joka haluaa oppia yritysmyynnin salat? Oletko innostunut kasvamaan yhdessä urallasi uudelle tasolle? Mahtavaa, nimittäin nyt kannattaa lukea pidemmälle! Haemme harjoittelijoita talvelle 2026. Tarjoamme kaupallisen alan opiskelijalle mahdollisuuden yhdistää opintojen teoriaa käytännönläheisesti myyntiprosesseihin aina asiakaskontaktoinnista tarjouksen lähettämiseen asti. Tämän ansiosta tulet oppimaan yritysmyynn
-Hakuaika päättyy: 2026-12-29
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/b2b-myynnin-harjoittelu-talvelle-2026-2818833>)
-
-### 80/100 — STRONG — Myyntiharjoittelu / Sales Trainee – Opi myyntiä, tienaa ja rakenna oma myyntiurasi
-
-Intensive Sales Partners Oy
-Helsinki, FI, Espoo, Vantaa, Järvenpää
-Julkaistu: 2026-12-16
-Yhteenveto: Haluatko oppia myyntiä käytännössä – et vain kirjoista? Intensive Sales Partners Oy tarjoaa mahdollisuuden aloittaa myyntiura ympäristössä, jossa saat oikeaa kokemusta, koulutusta, vastuuta ja mahdollisuuden tienata samalla kun kehität myyntitaitojasi. Etsimme nyt motivoituneita opiskelijoita, alanvaihtajia ja myynnistä kiinnostuneita mukaan myynnin trainee-ohjelmaan. Tämä voi olla juuri se paikka, jossa ensimmäinen myyntityö muuttuu ensimmäiseks
-Hakuaika päättyy: 2026-12-29
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiharjoittelu-sales-trainee-opi-myyntia-tienaa-ja-rakenna-oma-myyntiurasi-2818836>)
-
-### 80/100 — STRONG — Sales Team Leader Trainee – Myynnin esihenkilöharjoittelija l harjoittelu l oppisopimus
-
-Intensive Sales Partners Oy
-Helsinki, FI, Espoo, Vantaa, Järvenpää
-Julkaistu: 2026-12-16
-Yhteenveto: Oletko kaupallisen alan opiskelija? Haluatko edistää uraasi seuraavalla askeleella vastuullisessa roolissa, jossa pääset vastaamaan omasta tiimistä ja sen tuloksesta? Juuri sinä, tämä ilmoitus varmasti kiinnostaa sinua!🫵 Etsimme tekijää noin 5-6 kuukauden harjoitteluun, joka hakee seuraavaa askelta urallaan myynnin johtamisen parissa. Työ on suunnattu korkeakouluopiskelijalle (esim. tradenomi, KTM jne.), jolla on opintoihin liittyvä harjoittelu s
-Hakuaika päättyy: 2026-12-29
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-team-leader-trainee-myynnin-esihenkiloharjoittelija-l-harjoittelu-l-oppisopimus-1>)
-
-### 75/100 — STRONG — Project Engineer, Vaisala, Vantaa
-
-Vaisala Oyj
-Vantaa
-Yhteenveto: About the role In this role, you will be responsible for the technical execution of customer-specific orders from specification all the way to the delivery of the finished product. The position combines technical engineering, close internal and external communication, and a hands-on approach to project delivery. We offer a versatile and independent role at the interface of R&D and production, where you can genuinely influence the implementation o
-Lähteet: Academic Work
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/project-engineer-vaisala-vantaa/X1XM4Q>)
-
-### 75/100 — STRONG — Kokoaikainen BUUKKARI / 40h/vko
-
-Intensive Sales Partners Oy
-Helsinki, FI, Vantaa, Espoo, Järvenpää
-Julkaistu: 2026-12-16
-Yhteenveto: Intensive Sales Partners Oy hakee kokenutta ja tavoitteellista buukkaria kokoaikaiseen tehtävään. Jos pidät puhelintyöstä, nautit tavoitteiden saavuttamisesta ja haluat, että oma tekemisesi näkyy suoraan palkkapussissa, tämä tehtävä voi olla sinulle. Mitä työssä teet? Työsi tärkein tehtävä on sopia tapaamisia myyntiedustajille . Kontaktoit puhelimitse potentiaalisia asiakkaita eri puolilta Suomea ja kartoitat heidän kiinnostustaan tarjottuihin pa
-Hakuaika päättyy: 2026-12-29
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokoaikainen-buukkari-40h-vko-2818835>)
-
-### 70/100 — STRONG — Sales Engineer / Sales Manager (Technical Specialist, Sales Back Office), Oilon Oy / Lahti
-
-Technical Sales Support Engineer
-Lahti
-Yhteenveto: About the role In the Sales Engineer / Sales Manager role, you will serve as key technical support for Oilon's international front-line sales in the burner business. Instead of traditional new customer acquisition, the role strongly emphasizes technical specialist work, where you help find and size the best equipment and process solutions for customer needs. You will work in close collaboration and regular meetings with the rest of the sales orga
-Lähteet: Academic Work
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
@@ -173,41 +30,519 @@ Miksi / huomioitavaa:
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
 - +10 etätyö Suomesta
-- -20 pyytää vähintään 5 vuotta kokemusta
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/sales-engineer--sales-manager-technical-specialist-sales-back-office-oilon-oy--lahti/3AQ1AY>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/liity-osaksi-kasvavaa-b2b-tiimiamme-pk-seudulle-2819616>)
 
-### 65/100 — STRONG — Junior BIM-koordinaattori, Ramboll, Espoo/Hybrid
+### 75/100 — STRONG — Avainasiakaspäällikkö
 
-Ramboll Finland Oy
-Itsehallintokuja 3, 02600 ESPOO
-Yhteenveto: Tehtävänkuvaus Junior BIM-koordinaattorina varmistat osaltasi, että monialaisten suunnittelutiimien tietomallit toimivat saumattomasti yhteen ennen rakennusvaihetta. Työskentelet osana 17 hengen Security-yksikön ryhmää ja 8 hengen tiivistä BIM-tiimiä, tehden päivittäistä yhteistyötä sekä kotimaisten asiantuntijoiden että kansainvälisten mallintajien kanssa. Tehtävässäsi saat vahvan startin muun muassa oman office buddyn ja kokeneempien kollegoide
-Lähteet: Academic Work
+Cora Refinish Oy
+Vantaa, FI, Pori
+Julkaistu: 2026-12-17
+Yhteenveto: Cora Refinish Oy on PPG automaalien sekä muiden automaalaustarvikkeiden ja laitteiden maahantuoja ja tukkumyyjä. Alallaan yhtiö on johtavassa asemassa Suomessa ja edustamme kansainvälisesti tunnettuja ja arvostettuja päämiehiä. Yhtiömme toimitilat sijaitsevat Vantaalla ja Porissa, ja toimimme yhteistyössä jälleenmyyjiemme kanssa koko maassa. Lue lisää https://corarefinish.fi/ . Haluatko tehdä teknistä B2B-myyntiä, jossa pääset aidosti rakentamaan
+Hakuaika päättyy: 2026-12-31
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
-- +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avainasiakaspaallikko-key-account-manager-2819568>)
+
+### 75/100 — STRONG — Myyjä Corporate Sales -tiimiin / Valokuitunen
+
+Osuma Henkilöstöpalvelut Oy
+Uusimaa, FI, Espoo, Helsinki, Vantaa
+Julkaistu: 2026-12-16
+Yhteenveto: Haemme asiakasyrityksellemme Valokuitunen Oy:lle myyjää Corporate Sales -tiimiin . Työ on kokoaikainen päivätyö, ja työskentelyalueesi on Uusimaa. Työtä voi tehdä osin etänä, mutta työhön kuuluu viikoittain asiakaskäyntejä sekä ajoittain matkustamista myös muille alueille yön yli majoittuen. Työt alkavat sopimuksen mukaan. Valokuitunen Oy rakentaa valokuituverkkoja ympäri Suomea. Kasvamme vauhdikkaasti, joten pääset osaksi aitoa kasvutarinaa - se
+Hakuaika päättyy: 2027-02-14
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-corporate-sales-tiimiin-valokuitunen-2819421>)
+
+### 75/100 — STRONG — Asiakaspäällikkö
+
+Saarioinen
+Helsinki, FI
+Julkaistu: 2026-12-17
+Yhteenveto: Saarioinen on ikoninen perheyritys ja Suomen johtava valmisruokatalo, jolla on halu ajatella toisin. Saarioislaisuus tarkoittaa suunnannäyttäjän asennetta, tekemisen rohkeutta ja vahvaa välittämistä. Oletko sinä kukkojen sukua? Saarioisten Food Servicen myyntiä ja asiakassuhteita kehittämään tarvitsemme rohkean ja uudistushakuisen myynnin ja asiakaskohtaamisten huippuammattilaisen. Nyt Saarioisten kukko kutsuu joukkoonsa Asiakaspäällikköä Vastaam
+Hakuaika päättyy: 2027-01-11
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/junior-bimkoordinaattori-ramboll-espoohybrid/TPKM99>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakaspaallikko-2819513>)
 
-## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+## KOULUTUKSET — 37 UUTTA / MUUTTUNUTTA
 
-### 85/100 — STRONG — Yrittäjyyden ammattitutkinto
+### 100/100 — STRONG — Insinööri (ylempi AMK), tietojohtaminen ja älykkäät palvelut, verkko-opinnot
 
-Forssan ammatti-instituutti
-Forssa
-Yhteenveto: Tee unelmistasi totta – kasva yrittäjäksi tai kehitä liikeideaasi käytännönläheisen koulutuksen avulla! Yrittäjyyden ammattitutkinto tarjoaa konkreettisia työkaluja yritystoiminnan suunnitteluun, käynnistämiseen ja kehittämiseen. Kenelle Tämä koulutus on suunniteltu sinulle, joka harkitset yritystoiminnan aloittamista tai yrittäjäksi ryhtymistä omistajanvaihdoksen kautta. Se tarjoaa käytännönläheistä tukea ja tietoa, jonka avulla voit rakentaa va
-Koulutustyyppi: VOCATIONAL
-Laajuus: 150 osaamispistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 590.0 (lähteen summa; tarkista ehdot)
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Opi tietojohtamisen ja palveluliiketoiminnan ammattilaiseksi! Muuttuvan toimintaympäristön hallinta edellyttää uudenlaista johtajuutta. Tietojohtaminen ja älykkäät palvelut -koulutuksessa pääset mukaan data-analytiikan, tekoälyn ja tietojohtamisen trendeihin, ja osaat soveltaa niitä muun muassa yrityksen kilpailuedun rakentamisessa. Opit datan merkityksen kokonaisuutena ja osaat hyödyntää tietoa strategisessa suunnittelussa. Meillä saat edellytyk
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 60.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
 Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Harkinnanvaraisuus tai erivapaus, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor)
 Haku: OPEN
-Hakuaika päättyy: 2027-12-31T00:00
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002682>)
+
+### 95/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot, lv 2026-2027
+
+Päijät-Hämeen kesäyliopisto
+Lahti
+Yhteenveto: Kohti laadukasta johtamista kasvatuksessa ja koulutuksessa Perusopinnoissa käsitellään kasvatuksen ja koulutuksen strategista johtamista, henkilöstöjohtamista, lainsäädäntöä ja hallintoa, pedagogista johtamista ja laatujohtamista sekä arviointia toiminnan kehittämisen tukena. Opintokokonaisuus on suunnattu erityisesti opettajaksi opiskeleville sekä opetus- ja johtamistehtävissä toimiville. Perusopinnot antavat valmiuksia varhaiskasvatuksen, esi- 
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 390.0 (lähteen summa; tarkista ehdot) ; a) yhdellä ilmoittautumisella koko opintokokonaisuuteen , jolloin opintojen hinta on Päijät-Hämeen kesäyliopiston perimä lukuvuosimaksu 90 € + Itä-Suomen avoimen yliopiston perimä maksu 12 € / opintopiste. Opintokokonaisuuteen voit ilmoittautua tällä sivulla klikkaamalla ”ilmoittaudu tästä” -painike
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039955>)
+
+### 90/100 — STRONG — Kauppatieteet: Johtaminen ja organisointi (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Kauppakorkeakoulun opintojaksoja järjestetään neljällä opetusperiodilla lukuvuoden aikana. Tarkista, millä periodeilla eri oppiaineiden opintojaksoja järjestetään. Tarkemmat tiedot ovat opintojen esittelysivulla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/turun-kauppakorkeakoulun-opinnot
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0–62.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 18.0 (lähteen summa; tarkista ehdot) ; Opintomaksu on 18 euroa/op.
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-06-20T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014838>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet, lv 2026-2027, verkko-opinnot
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Sisältö Johtamisen tehtävät ja tasot. Yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden ja muutoksen johtaminen, oppiva organisaatio, johtaminen globaalissa ympäristössä, eettinen johtaminen, organisaation yhteiskuntavastuu. Suoritustapa: Opinnot suoritetaan verkko-opintoin
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-22T23:45
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037871>)
+
+### 90/100 — STRONG — Avoin yo: Muutoksen johtaminen, lv 2026-2027, verkko-opinnot
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Sisältö Organisaatioiden muuttaminen ja kehittäminen, muutosjohtamisen lähestymistavat. Muutos ja resilienssi organisaation ja johtamisen ilmiöinä. Muutosjohtamisen ajankohtaiset teemat ja kysymykset Suoritustapa: Harjoitustyö. Itsenäinen työskentely 162 t. Harjoitustehtävän voi tehdä myös ryhmässä. Opinnot suoritetaan verkko-opintoina perehtymällä oppimateriaaliin ja palauttamalla oppimistehtäviä.Opiskelu on täysin itsenäistä. Akateeminen opiske
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:45
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037953>)
+
+### 90/100 — STRONG — Avoin yo: Lainsäädäntö, hallinto ja johtaminen, kevät 2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Suoritustapa: Luento (tallenteet) 6 t; seminaariin osallistuminen 11 t, työelämätehtävä, itsenäinen työskentely 64 t. Toteutustapa: Monimuoto-opinnot, koulutusmuodoittain eriytyvä seminaari ja työelämätehtävä. Huomioi opetukseen osallistumisvelvoite myös etänä, ks opetuksen kellonajat Pepin opinto-oppaasta. Oppimateriaali: Tiedotetaan myöhemmin Huomioitavaa: Ennen ilmoittautumista tutustu huolella jakson sisältöön, suorittamistapoihin ja aikataul
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20€ / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. Ki
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-24T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038330>)
+
+### 90/100 — STRONG — Avoin yo: Yritysten kasvun johtaminen
+
+Pohjois-Pohjanmaan kesäyliopisto
+Oulu
+Yhteenveto: Opintojakson suoritettuaan opiskelija: pystyy kuvailemaan yritysten kasvun, kasvun johtamisen ja kasvunhallinnan perusteet ja erityispiirteet tuntee yritysten kasvuvaiheet ja yritysten kasvunhallintaan liittyvät osa-alueet ymmärtää perusteet ihmisten johtamisessa yrityksen kasvussa ja muutoksessa kykenee tunnistamaan tärkeimmät kasvun johtamisen taloudelliset näkökulmat
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-10T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038785>)
+
+### 90/100 — STRONG — Avoin yo: Terveyden edistämisen johtaminen, lv 2026-2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 01.09.2026 - 31.07.2027 Verkko-opintojakso, jonka voi suorittaa oman aikataulunsa mukaisesti. Kirjallisuustentti eLearn Moodlessa lukuvuoden ajan tentittävissä. Ilmoittaudu opintojaksolle viimeistään 15.6.2027 mennessä. Suoritustapa : Itsenäinen työskentely ja kirjallisuustentti eLearn Moodlessa, 135 tuntia Kirjallisuustentti (verkkotentti Moodlessa). Opintojakson suorittaminen on mahd
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-06-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039044>)
+
+### 90/100 — STRONG — Avoin yo: Terveyden edistämisen johtaminen (UEF), lv.2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 18 op (UEF), opintopaketti 1 opintoihin. Opintojakson sisältö: terveyden edistämisen johtamisen strategiat, tehtävät ja työvälineet ja terveyden edistämisen johtamisen arvoperusta ja eettiset kysymykset. Opintojakson suoritustapana on itsenäinen työskentely ja kirjallisuustentti eLearn Moodlessa (135 t) Opintojakso on suoritettavissa 1.9.2026–30.7.2027.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 105.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 60 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039594>)
+
+### 90/100 — STRONG — Muutoksen johtaminen, lv. 2026-2027
+
+Hämeen kesäyliopisto
+Hämeenlinna
+Yhteenveto: Muutoksen johtaminen -opintojakso tarjoaa ajankohtaista ja tutkimukseen perustuvaa ymmärrystä siitä, miten organisaatioita johdetaan jatkuvassa muutoksessa. Verkossa/etänä toteutettavalla opintojaksolla perehdytään muutosprosessien keskeisiin vaiheisiin, megatrendeihin sekä muutosjohtamisen käytännön menetelmiin. Opit tunnistamaan muutoksen kipukohdat ja soveltamaan muutosjohtamisen tutkimustietoa konkreettisiin arjen tilanteisiin. Koulutus sopii
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 122.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039729>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet 6 op (UEF), lv. 2026-2027, verkko-opinnot
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Kauppatieteen perusopintoihin 30 op (UEF) , Johtamisen perusopintoihin 30 op (UEF) , sekä Kasvatus- ja koulutusalan johtaminen perusopintoihin 25 op Opintojakson sisältönä on johtamisen tehtävät ja tasot, yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden 
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 115.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 72 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039780>)
+
+### 90/100 — STRONG — Avoin yo: Yritysten kasvun johtaminen, kevät 2027
+
+Oulun yliopisto
+Oulu
+Yhteenveto: Opiskelija saa yleiskuvan yritysten kasvusta, kasvun johtamisesta ja kasvunhallinnan teoriasta sekä työkaluja yrityksen kasvun ymmärtämiseen. Kurssin käytyään opiskelija tuntee kasvun johtamisen merkityksen ja kasvunhallinnan osa-alueet, kuten talouden johtaminen ja henkilöstön johtaminen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-04-11T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041019>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet 2026-2027, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Johtamisen tehtävät ja tasot. Yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden ja muutoksen johtaminen, oppiva organisaatio, johtaminen globaalissa ympäristössä, eettinen johtaminen, organisaation yhteiskuntavastuu. Suoritustapa: Opinnot suoritetaan verkko-opintoina pereht
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Verkkomaksu suoritetaan ilmoittautumisen yhteydessä.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041213>)
+
+### 90/100 — STRONG — Avoin yo: Lainsäädäntö, hallinto ja johtaminen 2027, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Opintojakso kuuluu pakollisena opintojaksona Kasvatus- ja koulutusalan johtaminen 25 op -kokonaisuuteen. Huomioi opetukseen osallistumisvelvoite vähintään 80% myös etänä. Tarkista opetusaikataulu yliopiston sähköisestä opinto-oppaasta . Sisältö: Julkishallinto ja lainsäädäntö kasvatus- ja koulutusalan organisaatioiden toiminnassa ja menettelyssä, keskeiset sovellettavat lait ja asetukset, sopimukset ja säännöt. Suorittaminen: Luento (tallenteet),
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Verkkomaksu suoritetaan ilmoittautumisen yhteydessä.
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-17T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041215>)
+
+### 90/100 — STRONG — Tekniikan ylempi AMK, rakennusprojektin tehokas johtaminen
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Opinnoissa syvennytään rakennusprojektin tehokkaaseen johtamiseen nykyaikaisia johtamismenetelmiä käyttäen. Rakentamisen tuotantojohdon osaaminen rakentuu ammatillisesta tuotanto-osaamisesta, joka koostuu työmaa- ja tuotantotekniikasta, aikataulu-ja hanketalousosaamisesta sekä projektinjohto- ja johtamisosaamisesta. Rakennusprojektien modernit toteutus- ja urakkamuodot, kuten allianssi- ja elinkaarimallit. Tehokas asiakaslähtöinen rakennusprojekt
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 60.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041722>)
+
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin ja joustavammin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokanna
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005381>)
+
+### 85/100 — STRONG — Tradenomi (AMK), data-analytiikka, verkkototeutus
+
+Kaakkois-Suomen ammattikorkeakoulu
+Kouvola
+Yhteenveto: Kiinnostavatko sinua tiedonhallinta, -analysointi ja visualisointi tai työskentely muuten datan parissa? Haluatko oppia, kuinka tiedolla ohjataan yrityksen tai yhteisön toimintaa ja luodaan uutta, tulevaisuuden liiketoimintaa? Data-analytiikan koulutuksessa opit liiketoiminnan ja data-analytiikan perusteiden lisäksi teknisiä taitoja ja työkaluja datan käsittelyyn. Opit datan käsittelyä ja visualisointia erilaisilla työkaluilla ja itse ohjelmoimal
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Henkilökohtaisen suunnitelman mukaan ; Syksy 2026 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-03-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000011013>)
+
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, verkkototeutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokannat, pilvipalvelut
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000023848>)
+
+### 85/100 — STRONG — Tradenomi (AMK), hyvinvointiliiketoiminnan johtaminen, verkkototeutus
+
+Kaakkois-Suomen ammattikorkeakoulu
+Mikkeli
+Yhteenveto: Oletko kiinnostunut liiketoiminnasta ja hyvinvoinnista? Hyvinvointiliiketoiminnan johtaminen -koulutuksessa opit kehittämään ja toteuttamaan dataan perustuvia hyvinvointipalveluja huipputeknologian avulla. Liikunnalla ja terveydellä on tärkeä rooli ihmisen työ- ja toimintakykyyn. Teknologian avulla hyvinvointia on entistä helpompaa mitata ja arvioida hyvinvoinnin vaikuttavuutta. Mittaaminen tuottaa dataa, jonka pohjalta voidaan tuottaa uusia hyvi
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-03-31T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -217,7 +552,423 @@ Miksi / huomioitavaa:
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039869>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028290>)
+
+### 85/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: OPEN
+Hakuaika päättyy: 2026-12-18T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
+
+### 85/100 — STRONG — Bachelor of Business Administration, International Operations and Business, full-time
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: The Bachelor of International Operations and Business produce experts who are capable of work in various positions in today's and tomorrow's international operations. The bases of the education are supply chain systems planning, sourcing & procurement, logistics, and business controlling. In supply chain systems planning, sourcing & procurement and logistics, students learn about the essence of building a well-functioning supply chain network wit
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
+Haku: OPEN
+Hakuaika päättyy: 2027-04-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000031224>)
+
+### 85/100 — STRONG — Merkonomi, liiketoiminnan perustutkinto, jatkuva haku
+
+Turun ammatti-instituutti
+Turku
+Yhteenveto: Liiketoiminnan perustutkinto antaa monipuoliset valmiudet toimia yrityksen asiakaspalvelu-, myynti-, taloushallinto- tai toimistotehtävissä. Saat myös valmiuksia yrittäjyyteen.
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027 ; Syksy 2026
+Hinta: lukuvuosimaksu: 9900.0 (lähteen summa; tarkista ehdot) ; Opetus on maksutonta, mutta kuluja voi tulla esim. oppimateriaalin hankinnoista. Lukuvuosimaksut EU/ETA-​maiden ulkopuolelta tuleville 1.8.2026 alkaen Jos aloitat opiskelun 1.8.2026 tai sen jälkeen ja olet EU- tai ETA-alueen sekä Sveitsin ulkopuolisen maan eli kolmannen maan kansalainen , sinulta vo
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036965>)
+
+### 75/100 — STRONG — Tradenomi (AMK), Liiketalous, verkkototeutus, Huittinen
+
+Satakunnan ammattikorkeakoulu
+Pori, Huittinen
+Yhteenveto: Tradenomiksi joustavasti verkossa: finanssi ja talous sekä esihenkilötyö ja johtaminen Liiketalouden verkkototeutuksessa voit kehittää ammatillista osaamistasi ja hyödyntää oppimaasi käytännön työelämässä. Opiskelu tapahtuu 100-prosenttisesti verkko-opiskeluna, joten se on mahdollista työssäkäynnin ohella. Liiketalouden opintoihin sisältyy kaikille opiskelijoille suunnatut liiketalouden tutkinto-ohjelman ja yhteiset ammattiopinnot. Näiden opintoj
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000423>)
+
+### 75/100 — STRONG — International Strategy and Sustainability, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla ainoastaan englanniksi. Hanken ei tarjoa opetusta suomeksi. Kansainvälisen strategian ja kestävän kehityksen maisteriohjelma valmistaa sinua johtamis-, esihenkilö- ja kehittämistehtäviin, joissa edistetään kestävän kehityksen tavoitteita organisaatioissa ja yrityksissä erilaisissa yhteiskunnallis-taloudellisissa toimintaympäristöissä ympäri maailmaa. Opit tunnistamaan ja hallitsemaan organisaatioihin, hallintoon ja kest
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot)
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Avoimen yliopiston opinnot, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001970>)
+
+### 75/100 — STRONG — Accounting/Redovisning, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Vuonna 2027 ohjelma tarjotaan ainoastaan englanniksi. Laskentatoimen maisteriohjelma keskittyy kansainväliseen laskentatoimeen ja yritysten kestävyyteen. Opinnot sopivat sinulle, joka haluat hankkia asiantuntijatason osaamista yrityksen toimintaan ja talouteen liittyvän tiedon tuottamisesta ja hyödyntämisestä. Opinnoissa käsitellään muun muassa kirjanpitoa ja tilinpäätöksiä sekä niihin liittyvää lainsäädäntöä, konsernitilinpäätöksiä, tilintarkast
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001973>)
+
+### 75/100 — STRONG — Tradenomi (AMK), liiketalous, Strateginen päätöksenteko ja tietopohjainen kehittäminen, verkko-opinnot
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Haluatko rakentaa asiantuntijauraa liiketoiminnan ytimessä ja kehittää osaamistasi joustavasti verkossa? Koulutuksessa suuntaudut strategiseen päätöksentekoon ja tietopohjaiseen kehittämiseen. Lisäksi täydennät osaamistasi oman kiinnostuksesi ja uratavoitteidesi mukaisesti. Opinnot toteutetaan verkko-opintoina, mikä mahdollistaa opiskelun työn ohessa ja paikkakunnasta riippumatta. Strateginen päätöksenteko ja tietopohjainen kehittäminen - suuntau
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035689>)
+
+### 75/100 — STRONG — Economics/Nationalekonomi, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Taloustieteen maisteriohjelma on oikea valinta, jos haluat oppia jäsentämään ja ymmärtämään markkinoiden toimintaa sekä niiden vuorovaikutusta laajemmasta näkökulmasta. Opinnot antavat erinomaiset valmiudet tehtäviin, jotka edellyttävät laaja-alaista taloustieteellistä ja rahoituksellista asiantuntemusta sekä vahvoja analyyttisia taitoja. Hankenin talo
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042595>)
+
+### 75/100 — STRONG — Finance/Finansiell ekonomi, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Vuonna 2027 ohjelma tarjotaan ainoastaan englanniksi. Rahoituksen maisteriohjelma Hankenilla on yksi Suomen johtavista rahoituksen akateemisista opetus- ja tutkimusyksiköistä. Rahoituksen ohjelma keskittyy sijoitusten johtamiseen ja yritysrahoitukseen. Rahoitusmarkkinat ovat nykyisin aiempaa epävakaampia ja niihin kohdistuu yhä enemmän sääntelyä. Rahoitussopimusten ja taloudellisen raportoinnin monimuotoisuus ja monimutkaisuus, niin yritysmaailma
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042598>)
+
+### 75/100 — STRONG — Supply Chain Management/Styrning av försörjningskedjor, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Toimitusketjujen johtamisen maisteriohjelma antaa opiskelijoille valmiudet nykyaikaisten toimitusketjujen johtamiseen ja kehittämiseen. Ohjelmassa painotetaan vahvasti kestävyyttä, humanitaarista logistiikkaa ja resilienssiä, ja se valmistaa valmistuneet kohtaamaan monimutkaisia haasteita keskinäisriippuvaisessa maailmassa. Teoreettisen osaamisen ja kä
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042627>)
+
+### 75/100 — STRONG — Intellectual Property and Business Law/Immaterialrätt och affärsjuridik, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Immateriaalioikeuden ja liikejuridiikan maisteriohjelma tarjoaa ainutlaatuisen yhdistelmän oikeustieteen ja liiketalouden opintoja. Kattava opetussuunnitelmamme perustuu vahvasti liiketoiminnan käytännön tarpeisiin ja antaa vankan pohjan nykyistä yritystoimintaa ohjaavan monimutkaisen lainsäädännön ja sääntelyn ymmärtämiseen. Kurssit pohjautuvat henkil
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042630>)
+
+### 75/100 — STRONG — Entrepreneurship and Management/Entreprenörskap och företagsledning, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Yrittäjyyden ja johtamisen maisteriohjelma sopii sinulle, jos olet kiinnostunut yritysjohtamisesta, kasvusta, liiketoiminnan kehittämisestä ja kansainvälistymisestä. Jos haluat oppia johtamaan sekä uusia yrityksiä että vakiintuneita organisaatioita, tämä pääaine on sinua varten. Opinnot antavat valmiudet tarkastella ja ratkaista monenlaisia kysymyksiä 
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042675>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, International Business, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja suuntaa kohti kansainvälistä liiketaloutta! Bachelor of Business Administration, International Business (BBA) -tutkinto-ohjelmasta valmistuu monitaitoisia liiketalouden osaajia, joiden osaaminen painottuu kansainväliseen kauppaan ja myyntiin. BBA-ohjelmasta valmistuneet ovat tärkeä voimavara erikokoisten yritysten kansainvälistymisessä. Tutkinto-ohjelmasta valmistuneet työskentelevät tuonnin ja viennin, markkinoinnin, kans
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001404>)
+
+### 70/100 — STRONG — Bachelor of Engineering, Information Technology (Internet of Things), päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja kouluttaudu kansainväliseksi Internet of Things -osaajaksi! Bachelor of Engineering, Information Technology (Internet of Things) -tutkinto-ohjelmasta valmistuu esineiden internetiin erikoistuneita IT-osaajia. Tutkinto-ohjelmasta valmistunut insinööri hallitsee esineiden internetin, Big Datan ja tekoälyn parissa työskentelyn – erityisesti digitaalisten terveyspalveluiden ja teollisen internetin alueella. Opiskelija oppii my
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001467>)
+
+### 70/100 — STRONG — Open UAS Studies and Transfer Students, International Business
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Applying on the basis of open UAS studies You can apply via website www.studyinfo.fi . You can find us when you type in the search field of Lapland University of Applied Sciences and choose the education which you are applying, as well as after the search in a Open UAS Path Studies - Lapland University of Applied Sciences. Apply online to autumn semester 1.6. - 30.11. and to spring semester 1.12. - 31.5. Transfer Student Transfer Students who wis
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee concerns students from outside EU/ETA area. For information concerning tuition fees, please visit: Lapland UAS: Tuition fee at Lapland UAS Study info: Am I required to pay tuition fee?
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005549>)
+
+### 70/100 — STRONG — Open UAS Studies and Transfer Students, International Sport Business
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Applying on the basis of open UAS studies You can apply via website www.studyinfo.fi . You can find us when you type in the search field of Lapland University of Applied Sciences and choose the education which you are applying, as well as after the search in a Open UAS Path Studies - Lapland University of Applied Sciences. Apply online to autumn semester 1.6. - 30.11. and to spring semester 1.12. - 31.5. Transfer Student Transfer Students who wis
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee concerns students from outside EU/ETA area. For information concerning tuition fees, please visit: Lapland UAS: Tuition fee at Lapland UAS Study info: Am I required to pay tuition fee?
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000021786>)
+
+### 70/100 — STRONG — Sporttimerkonomi - Liiketoiminnan perustutkinto, Eduko
+
+Kouvolan Ammattiopisto Eduko
+Kouvola
+Yhteenveto: Sporttimerkonomi on urheilijoille suunnattu liiketoiminnan perustutkinto (merkonomi), joka mahdollistaa ammatillisten opintojen ja tavoitteellisen kilpaurheilun yhdistämisen. Opinnoissa hankit ammatin ja parannat jatko-opintomahdollisuuksiasi samalla, kun kehität itseäsi urheilijana. Koulutukseen sisältyy esimerkiksi urheiluharjoituksia, valmentautumista sekä urheiluun liittyvää markkinointia, asiakaspalvelua ja yritystoimintaa. Tutkinto antaa op
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; 1.8.2026 alkaen koulutukset ovat osalle EU- ja ETA-maiden ulkopuolelta tuleville maksullisia. Lue lisää lukuvuosimaksusta Edukon sivuilta .
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036598>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, Business Analytics
+
+Centria-ammattikorkeakoulu
+Kokkola
+Yhteenveto: The Bachelor of Business Administration in Business Analytics at Centria University of Applied Sciences is designed to help you shape your future in global business through data-driven expertise . This programme prepares you to succeed in a world where data plays a central role in decision-making. By combining business knowledge with analytical and technological skills, you will learn how to understand, predict, and improve business performance i
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee (9500 €) is required: tuition fees are charged from Bachelor’s or Master’s level students studying in languages other than Finnish or Swedish. Tuition fees will be charged from citizens of a country outside the European Union (EU) and the European Economic Area (EEA) or Switzerland. 
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039106>)
 
 
 Lähteiden ongelmat:
@@ -3468,7 +4219,7 @@ Muistiinpanot:
 
 DNA Oyj
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat suurten suomalaisten yritysten uusasiakashankinnasta ja kannattavasta kasvusta konsultatiivisella myynnillä. Kehität pitkäaikaisia asiakassuhteita ja rakennat teknologiaratkaisuja asiakkaiden liiketoimintatarpeisiin. Tehtävä edellyttää vähintään viiden vuoden B2B-teknologiamyynnin kokemusta, näyttöä kasvusta sekä vahvaa suomen ja englannin taitoa. Työ sijoittuu Helsinkiin, mutta etätyö onnistuu; tehtävä
 Hakuaika päättyy: 2027-02-08
 Lähteet: Jobly
@@ -3720,7 +4471,7 @@ Muistiinpanot:
 
 Mehiläinen Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat 6–10 hengen SME-myyntitiimiä kohti sovittuja tavoitteita. Kehität myyntiputkea, myyntikanavien käyttöä ja tiedolla johdettavaa, kustannustehokasta myyntityötä. Tehtävässä edellytetään näyttöjä B2B-palvelumyynnin tiimin esihenkilötyöstä ja myyjien tulosten kehittämisestä. Työ on vakituinen ja kokoaikainen pääkaupunkiseudulla, ja hakuaika päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn av
 Hakuaika päättyy: 2027-02-14
 Lähteet: Jobly
@@ -3734,6 +4485,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sme-myynnin-tiiminvetaja-2818826>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Liity osaksi kasvavaa B2B-tiimiämme pk-seudulle!
+
+Rainmaker 
+Kirkkonummi, FI, Vantaa, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-17
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt valokuitua taloyhtiöille pääkaupunkiseudulla pääosin kentällä. Työhön kuuluu asukkaiden kontaktointia, neuvotteluja ja esiintymistä yhtiökokouksissa. Tehtävässä tarvitaan myyntimotivaatiota, hyviä vuorovaikutustaitoja sekä B-ajokorttia ja oman auton käyttömahdollisuutta. Palkka on 3 465–4 800 €/kk, ja se muodostuu 13,5 €/h pohjapalkasta sekä myyntiprovisiosta. Tämä tiivistelmä on luotu tekoälyn avulla. B2B
+Hakuaika päättyy: 2027-02-15
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/liity-osaksi-kasvavaa-b2b-tiimiamme-pk-seudulle-2819616>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9049,7 +9821,7 @@ Muistiinpanot:
 
 iLOQ Oy
 Espoo, FI, Oulu
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-17
 Yhteenveto: Making life accessible iLOQ is an international company headquartered in Finland that offers intelligent locking systems and total access management solutions. We guarantee safe access to buildings and facilities. Our mission is to make everyday life easier with a diverse range of safe and sustainable products for individual buildings and large real estate complexes. To strengthen our operations, we are looking for a BI Engineer to join our IT & 
 Hakuaika päättyy: 2027-02-01
 Lähteet: Jobly
@@ -9686,6 +10458,63 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/project-engineer-vaisala-vantaa/X1XM4Q>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Avainasiakaspäällikkö
+
+Cora Refinish Oy
+Vantaa, FI, Pori
+Julkaistu: 2026-12-17
+Yhteenveto: Cora Refinish Oy on PPG automaalien sekä muiden automaalaustarvikkeiden ja laitteiden maahantuoja ja tukkumyyjä. Alallaan yhtiö on johtavassa asemassa Suomessa ja edustamme kansainvälisesti tunnettuja ja arvostettuja päämiehiä. Yhtiömme toimitilat sijaitsevat Vantaalla ja Porissa, ja toimimme yhteistyössä jälleenmyyjiemme kanssa koko maassa. Lue lisää https://corarefinish.fi/ . Haluatko tehdä teknistä B2B-myyntiä, jossa pääset aidosti rakentamaan
+Hakuaika päättyy: 2026-12-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avainasiakaspaallikko-key-account-manager-2819568>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Asiakaspäällikkö
+
+Saarioinen
+Helsinki, FI
+Julkaistu: 2026-12-17
+Yhteenveto: Saarioinen on ikoninen perheyritys ja Suomen johtava valmisruokatalo, jolla on halu ajatella toisin. Saarioislaisuus tarkoittaa suunnannäyttäjän asennetta, tekemisen rohkeutta ja vahvaa välittämistä. Oletko sinä kukkojen sukua? Saarioisten Food Servicen myyntiä ja asiakassuhteita kehittämään tarvitsemme rohkean ja uudistushakuisen myynnin ja asiakaskohtaamisten huippuammattilaisen. Nyt Saarioisten kukko kutsuu joukkoonsa Asiakaspäällikköä Vastaam
+Hakuaika päättyy: 2027-01-11
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakaspaallikko-2819513>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Myyjä Corporate Sales -tiimiin / Valokuitunen
+
+Osuma Henkilöstöpalvelut Oy
+Uusimaa, FI, Espoo, Helsinki, Vantaa
+Julkaistu: 2026-12-16
+Yhteenveto: Haemme asiakasyrityksellemme Valokuitunen Oy:lle myyjää Corporate Sales -tiimiin . Työ on kokoaikainen päivätyö, ja työskentelyalueesi on Uusimaa. Työtä voi tehdä osin etänä, mutta työhön kuuluu viikoittain asiakaskäyntejä sekä ajoittain matkustamista myös muille alueille yön yli majoittuen. Työt alkavat sopimuksen mukaan. Valokuitunen Oy rakentaa valokuituverkkoja ympäri Suomea. Kasvamme vauhdikkaasti, joten pääset osaksi aitoa kasvutarinaa - se
+Hakuaika päättyy: 2027-02-14
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-corporate-sales-tiimiin-valokuitunen-2819421>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11711,7 +12540,7 @@ Muistiinpanot:
 
 Greenstep Oy
 Vantaa, FI, Vaasa, Turku, Tampere, Seinäjoki, Rovaniemi, Pori, Oulu, Lappeenranta, Lahti, Kuopio, Jyväskylä, Joensuu, Hämeenlinna, Espoo
-Julkaistu: 2026-12-15
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, toteutat ja kehität Microsoft Dynamics 365 Business Central -ratkaisuja asiakkaille. Vastaat käyttöönottojen ja asiakasprojektien kokonaisuuksista sekä kehität asiakkaiden liiketoimintaprosesseja. Tehtävässä edellytetään vahvaa Business Central -kokemusta, asiakaslähtöistä työotetta sekä sujuvaa suomen ja englannin taitoa. Tarjolla on kokemusta vastaava kuukausipalkka, tulospalkkiomahdollisuus ja 
 Hakuaika päättyy: 2027-02-13
 Lähteet: Jobly
@@ -14480,7 +15309,7 @@ Muistiinpanot:
 
 Academic Work
 Espoo, FI
-Julkaistu: 2026-12-15
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Finance Business Analyst will support KONE’s global Purchasing organization from Espoo. The role delivers forecasts, financial models, performance insights, and decision-making support. Candidates need strong finance and analytics skills, advanced Excel and PowerPoint, and PowerBI and AI capabilities. A relevant master’s degree, international business partnering experience, and excellent English are require
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -14845,7 +15674,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Loviisa
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat kriittisten Linux- ja Red Hat -ympäristöjen ylläpidosta, elinkaaresta ja kehittämisestä. Hyödynnät DevOps- ja automaatiotyökaluja, kuten Ansiblea, sekä konttiteknologioita. Tehtävä sijaitsee pääasiassa Loviisassa ja edellyttää läsnäoloa toimistolla vähintään pari päivää viikossa. Tehtävässä tarvitaan vahvaa Linux-osaamista, sujuvaa suomen taitoa ja valmiutta turvallisuusselvitykseen. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-08
 Lähteet: Jobly
@@ -14952,6 +15781,26 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan AWS; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/koodaava-arkkitehti-suunnittele-ratkaisuja-jotka-kestavat-kayttoa-ja-muutosta-2819394>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Production Manager
+
+DNA Oyj
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-17
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: DNA hakee vakituiseen Production Managerin tehtävään Helsinkiin; työskentely onnistuu myös etänä. Vastaat kriittisten järjestelmien häiriöttömästä ja turvallisesta toiminnasta sekä häiriöiden, muutosten ja tuotantoonottojen johtamisesta. Tehtävässä tarvitaan usean vuoden kokemusta kriittisistä IT-palveluista, infrastruktuuriosaamista sekä sujuvaa suomen ja englannin taitoa. Odotamme ITIL-, DevOps- ja pilviympär
+Hakuaika päättyy: 2027-02-15
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 etätyö Suomesta
+- ? ilmoituksessa mainitaan AWS; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/production-manager-2819658>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -15889,7 +16738,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-17
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and maintain enterprise Microsoft 365 and Power Platform environments. Implement governance, lifecycle policies, automation, and security controls. Bring hands-on M365, Power Platform, and Azure experience, plus fluent English. Work on-site in Espoo a few days weekly and complete standard security clearance. Tämä tiivistelmä on luotu tekoälyn avulla. Are you ready to put your deep Microsoft 365 and Power Pl
 Hakuaika päättyy: 2027-02-06
 Lähteet: Jobly
@@ -17982,6 +18831,26 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/osa-aikainen-myyja-helsinkiin-2813369>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 35/100 — LOW — AI Developer
+
+iCare Finland Oy
+Vantaa, FI
+Julkaistu: 2026-12-16
+Yhteenveto: Icare Finland Oy is looking for an AI Developer to build Revenio’s in-house AI development. In this new specialist role, you will automate business processes, take solutions from idea to production, and help shape the tools and practices used to develop them. Key facts Office in Vantaa. Hybrid work, with 2–3 remote days per week recommended. Occasional business travel. Permanent, full-time employment. Start date by agreement, as soon as possible.
+Hakuaika päättyy: 2027-01-04
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 etätyö Suomesta
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ai-developer-2819459>)
 Tila: UUSI
 Muistiinpanot: 
 

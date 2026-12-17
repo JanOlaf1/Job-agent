@@ -452,6 +452,31 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043944>)
 
+### 100/100 — STRONG — Insinööri (ylempi AMK), tietojohtaminen ja älykkäät palvelut, verkko-opinnot
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Opi tietojohtamisen ja palveluliiketoiminnan ammattilaiseksi! Muuttuvan toimintaympäristön hallinta edellyttää uudenlaista johtajuutta. Tietojohtaminen ja älykkäät palvelut -koulutuksessa pääset mukaan data-analytiikan, tekoälyn ja tietojohtamisen trendeihin, ja osaat soveltaa niitä muun muassa yrityksen kilpailuedun rakentamisessa. Opit datan merkityksen kokonaisuutena ja osaat hyödyntää tietoa strategisessa suunnittelussa. Meillä saat edellytyk
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 60.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Harkinnanvaraisuus tai erivapaus, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Tohtorin tutkinto, Lisensiaatin tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002682>)
+
 ### 95/100 — STRONG — Tekoälyn hyödyntämisosaaminen ajoneuvoalalla (Jotpa)
 
 Minna Learning Oy
@@ -721,6 +746,30 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039957>)
+
+### 95/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot, lv 2026-2027
+
+Päijät-Hämeen kesäyliopisto
+Lahti
+Yhteenveto: Kohti laadukasta johtamista kasvatuksessa ja koulutuksessa Perusopinnoissa käsitellään kasvatuksen ja koulutuksen strategista johtamista, henkilöstöjohtamista, lainsäädäntöä ja hallintoa, pedagogista johtamista ja laatujohtamista sekä arviointia toiminnan kehittämisen tukena. Opintokokonaisuus on suunnattu erityisesti opettajaksi opiskeleville sekä opetus- ja johtamistehtävissä toimiville. Perusopinnot antavat valmiuksia varhaiskasvatuksen, esi- 
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 390.0 (lähteen summa; tarkista ehdot) ; a) yhdellä ilmoittautumisella koko opintokokonaisuuteen , jolloin opintojen hinta on Päijät-Hämeen kesäyliopiston perimä lukuvuosimaksu 90 € + Itä-Suomen avoimen yliopiston perimä maksu 12 € / opintopiste. Opintokokonaisuuteen voit ilmoittautua tällä sivulla klikkaamalla ”ilmoittaudu tästä” -painike
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039955>)
 
 ### 90/100 — STRONG — Tradenomi (ylempi AMK), liiketoiminnan teknologiat
 
@@ -3103,6 +3152,329 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041991>)
 
+### 90/100 — STRONG — Tekniikan ylempi AMK, rakennusprojektin tehokas johtaminen
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Opinnoissa syvennytään rakennusprojektin tehokkaaseen johtamiseen nykyaikaisia johtamismenetelmiä käyttäen. Rakentamisen tuotantojohdon osaaminen rakentuu ammatillisesta tuotanto-osaamisesta, joka koostuu työmaa- ja tuotantotekniikasta, aikataulu-ja hanketalousosaamisesta sekä projektinjohto- ja johtamisosaamisesta. Rakennusprojektien modernit toteutus- ja urakkamuodot, kuten allianssi- ja elinkaarimallit. Tehokas asiakaslähtöinen rakennusprojekt
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 60.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041722>)
+
+### 90/100 — STRONG — Avoin yo: Terveyden edistämisen johtaminen (UEF), lv.2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 18 op (UEF), opintopaketti 1 opintoihin. Opintojakson sisältö: terveyden edistämisen johtamisen strategiat, tehtävät ja työvälineet ja terveyden edistämisen johtamisen arvoperusta ja eettiset kysymykset. Opintojakson suoritustapana on itsenäinen työskentely ja kirjallisuustentti eLearn Moodlessa (135 t) Opintojakso on suoritettavissa 1.9.2026–30.7.2027.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 105.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 60 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039594>)
+
+### 90/100 — STRONG — Avoin yo: Terveyden edistämisen johtaminen, lv 2026-2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 01.09.2026 - 31.07.2027 Verkko-opintojakso, jonka voi suorittaa oman aikataulunsa mukaisesti. Kirjallisuustentti eLearn Moodlessa lukuvuoden ajan tentittävissä. Ilmoittaudu opintojaksolle viimeistään 15.6.2027 mennessä. Suoritustapa : Itsenäinen työskentely ja kirjallisuustentti eLearn Moodlessa, 135 tuntia Kirjallisuustentti (verkkotentti Moodlessa). Opintojakson suorittaminen on mahd
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-06-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039044>)
+
+### 90/100 — STRONG — Avoin yo: Yritysten kasvun johtaminen
+
+Pohjois-Pohjanmaan kesäyliopisto
+Oulu
+Yhteenveto: Opintojakson suoritettuaan opiskelija: pystyy kuvailemaan yritysten kasvun, kasvun johtamisen ja kasvunhallinnan perusteet ja erityispiirteet tuntee yritysten kasvuvaiheet ja yritysten kasvunhallintaan liittyvät osa-alueet ymmärtää perusteet ihmisten johtamisessa yrityksen kasvussa ja muutoksessa kykenee tunnistamaan tärkeimmät kasvun johtamisen taloudelliset näkökulmat
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-10T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038785>)
+
+### 90/100 — STRONG — Avoin yo: Yritysten kasvun johtaminen, kevät 2027
+
+Oulun yliopisto
+Oulu
+Yhteenveto: Opiskelija saa yleiskuvan yritysten kasvusta, kasvun johtamisesta ja kasvunhallinnan teoriasta sekä työkaluja yrityksen kasvun ymmärtämiseen. Kurssin käytyään opiskelija tuntee kasvun johtamisen merkityksen ja kasvunhallinnan osa-alueet, kuten talouden johtaminen ja henkilöstön johtaminen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-04-11T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041019>)
+
+### 90/100 — STRONG — Muutoksen johtaminen, lv. 2026-2027
+
+Hämeen kesäyliopisto
+Hämeenlinna
+Yhteenveto: Muutoksen johtaminen -opintojakso tarjoaa ajankohtaista ja tutkimukseen perustuvaa ymmärrystä siitä, miten organisaatioita johdetaan jatkuvassa muutoksessa. Verkossa/etänä toteutettavalla opintojaksolla perehdytään muutosprosessien keskeisiin vaiheisiin, megatrendeihin sekä muutosjohtamisen käytännön menetelmiin. Opit tunnistamaan muutoksen kipukohdat ja soveltamaan muutosjohtamisen tutkimustietoa konkreettisiin arjen tilanteisiin. Koulutus sopii
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 122.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039729>)
+
+### 90/100 — STRONG — Avoin yo: Muutoksen johtaminen, lv 2026-2027, verkko-opinnot
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Sisältö Organisaatioiden muuttaminen ja kehittäminen, muutosjohtamisen lähestymistavat. Muutos ja resilienssi organisaation ja johtamisen ilmiöinä. Muutosjohtamisen ajankohtaiset teemat ja kysymykset Suoritustapa: Harjoitustyö. Itsenäinen työskentely 162 t. Harjoitustehtävän voi tehdä myös ryhmässä. Opinnot suoritetaan verkko-opintoina perehtymällä oppimateriaaliin ja palauttamalla oppimistehtäviä.Opiskelu on täysin itsenäistä. Akateeminen opiske
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:45
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037953>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet, lv 2026-2027, verkko-opinnot
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Sisältö Johtamisen tehtävät ja tasot. Yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden ja muutoksen johtaminen, oppiva organisaatio, johtaminen globaalissa ympäristössä, eettinen johtaminen, organisaation yhteiskuntavastuu. Suoritustapa: Opinnot suoritetaan verkko-opintoin
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Opintomaksut lukuvuonna 2026–2027 Yksittäinen opintojakso: 20 € / opintopiste Opintokokonaisuus: 15 € / opintopiste Opintomaksu kattaa opetuksen ja tentit opiskeluoikeusaikana, joka määräytyy opetussuunnitelman mukaan. Kirjallisuuden hankinta- tai lainauskulut eivät sisälly opintomaksuun. Tutustu ta
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-22T23:45
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037871>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet 6 op (UEF), lv. 2026-2027, verkko-opinnot
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Kauppatieteen perusopintoihin 30 op (UEF) , Johtamisen perusopintoihin 30 op (UEF) , sekä Kasvatus- ja koulutusalan johtaminen perusopintoihin 25 op Opintojakson sisältönä on johtamisen tehtävät ja tasot, yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden 
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 115.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 72 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039780>)
+
+### 90/100 — STRONG — Avoin yo: Johtamisen perusteet 2026-2027, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Johtamisen tehtävät ja tasot. Yksilöiden, tiimien ja ryhmien johtaminen, motivointi ja valmentaminen, johtajuusajattelun ja –mallien kehitys, organisaation sosiaalinen rakenne ja organisaatiokäyttäytyminen, henkilöstöjohtaminen, kulttuurin, innovaatioiden ja muutoksen johtaminen, oppiva organisaatio, johtaminen globaalissa ympäristössä, eettinen johtaminen, organisaation yhteiskuntavastuu. Suoritustapa: Opinnot suoritetaan verkko-opintoina pereht
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Verkkomaksu suoritetaan ilmoittautumisen yhteydessä.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-03-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041213>)
+
+### 90/100 — STRONG — Avoin yo: Lainsäädäntö, hallinto ja johtaminen 2027, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Opintojakso kuuluu pakollisena opintojaksona Kasvatus- ja koulutusalan johtaminen 25 op -kokonaisuuteen. Huomioi opetukseen osallistumisvelvoite vähintään 80% myös etänä. Tarkista opetusaikataulu yliopiston sähköisestä opinto-oppaasta . Sisältö: Julkishallinto ja lainsäädäntö kasvatus- ja koulutusalan organisaatioiden toiminnassa ja menettelyssä, keskeiset sovellettavat lait ja asetukset, sopimukset ja säännöt. Suorittaminen: Luento (tallenteet),
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Verkkomaksu suoritetaan ilmoittautumisen yhteydessä.
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-17T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041215>)
+
+### 90/100 — STRONG — Avoin yo: Lainsäädäntö, hallinto ja johtaminen, kevät 2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Suoritustapa: Luento (tallenteet) 6 t; seminaariin osallistuminen 11 t, työelämätehtävä, itsenäinen työskentely 64 t. Toteutustapa: Monimuoto-opinnot, koulutusmuodoittain eriytyvä seminaari ja työelämätehtävä. Huomioi opetukseen osallistumisvelvoite myös etänä, ks opetuksen kellonajat Pepin opinto-oppaasta. Oppimateriaali: Tiedotetaan myöhemmin Huomioitavaa: Ennen ilmoittautumista tutustu huolella jakson sisältöön, suorittamistapoihin ja aikataul
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20€ / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. Ki
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-01-24T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038330>)
+
+### 90/100 — STRONG — Kauppatieteet: Johtaminen ja organisointi (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Kauppakorkeakoulun opintojaksoja järjestetään neljällä opetusperiodilla lukuvuoden aikana. Tarkista, millä periodeilla eri oppiaineiden opintojaksoja järjestetään. Tarkemmat tiedot ovat opintojen esittelysivulla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/turun-kauppakorkeakoulun-opinnot
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 2.0–62.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 18.0 (lähteen summa; tarkista ehdot) ; Opintomaksu on 18 euroa/op.
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-06-20T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014838>)
+
 ### 85/100 — STRONG — Tietojenkäsittely ja digitaaliset järjestelmät, diplomi-insinööri tai kauppatieteiden maisteri (2 v)
 
 Vaasan yliopisto
@@ -5482,6 +5854,174 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044268>)
 
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, verkkototeutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokannat, pilvipalvelut
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000023848>)
+
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin ja joustavammin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokanna
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005381>)
+
+### 85/100 — STRONG — Tradenomi (AMK), data-analytiikka, verkkototeutus
+
+Kaakkois-Suomen ammattikorkeakoulu
+Kouvola
+Yhteenveto: Kiinnostavatko sinua tiedonhallinta, -analysointi ja visualisointi tai työskentely muuten datan parissa? Haluatko oppia, kuinka tiedolla ohjataan yrityksen tai yhteisön toimintaa ja luodaan uutta, tulevaisuuden liiketoimintaa? Data-analytiikan koulutuksessa opit liiketoiminnan ja data-analytiikan perusteiden lisäksi teknisiä taitoja ja työkaluja datan käsittelyyn. Opit datan käsittelyä ja visualisointia erilaisilla työkaluilla ja itse ohjelmoimal
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Henkilökohtaisen suunnitelman mukaan ; Syksy 2026 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-03-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000011013>)
+
+### 85/100 — STRONG — Tradenomi (AMK), hyvinvointiliiketoiminnan johtaminen, verkkototeutus
+
+Kaakkois-Suomen ammattikorkeakoulu
+Mikkeli
+Yhteenveto: Oletko kiinnostunut liiketoiminnasta ja hyvinvoinnista? Hyvinvointiliiketoiminnan johtaminen -koulutuksessa opit kehittämään ja toteuttamaan dataan perustuvia hyvinvointipalveluja huipputeknologian avulla. Liikunnalla ja terveydellä on tärkeä rooli ihmisen työ- ja toimintakykyyn. Teknologian avulla hyvinvointia on entistä helpompaa mitata ja arvioida hyvinvoinnin vaikuttavuutta. Mittaaminen tuottaa dataa, jonka pohjalta voidaan tuottaa uusia hyvi
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-03-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028290>)
+
+### 85/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: OPEN
+Hakuaika päättyy: 2026-12-18T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
+
+### 85/100 — STRONG — Bachelor of Business Administration, International Operations and Business, full-time
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: The Bachelor of International Operations and Business produce experts who are capable of work in various positions in today's and tomorrow's international operations. The bases of the education are supply chain systems planning, sourcing & procurement, logistics, and business controlling. In supply chain systems planning, sourcing & procurement and logistics, students learn about the essence of building a well-functioning supply chain network wit
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
+Haku: OPEN
+Hakuaika päättyy: 2027-04-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000031224>)
+
+### 85/100 — STRONG — Merkonomi, liiketoiminnan perustutkinto, jatkuva haku
+
+Turun ammatti-instituutti
+Turku
+Yhteenveto: Liiketoiminnan perustutkinto antaa monipuoliset valmiudet toimia yrityksen asiakaspalvelu-, myynti-, taloushallinto- tai toimistotehtävissä. Saat myös valmiuksia yrittäjyyteen.
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027 ; Syksy 2026
+Hinta: lukuvuosimaksu: 9900.0 (lähteen summa; tarkista ehdot) ; Opetus on maksutonta, mutta kuluja voi tulla esim. oppimateriaalin hankinnoista. Lukuvuosimaksut EU/ETA-​maiden ulkopuolelta tuleville 1.8.2026 alkaen Jos aloitat opiskelun 1.8.2026 tai sen jälkeen ja olet EU- tai ETA-alueen sekä Sveitsin ulkopuolisen maan eli kolmannen maan kansalainen , sinulta vo
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036965>)
+
 ### 80/100 — STRONG — Business Opportunities in the Defence and Security industry - Defence4SME Training
 
 Metropolia Ammattikorkeakoulu
@@ -7702,7 +8242,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043414>)
 
-### 75/100 — STRONG — Ravintolan asiakaspalvelu ja myynti, Tampere JATKUVA HAKU 
+### 75/100 — STRONG — Ravintolan asiakaspalvelu ja myynti, Santalahdentie Tampere - JATKUVA HAKU 
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -7724,6 +8264,213 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045607>)
+
+### 75/100 — STRONG — Intellectual Property and Business Law/Immaterialrätt och affärsjuridik, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Immateriaalioikeuden ja liikejuridiikan maisteriohjelma tarjoaa ainutlaatuisen yhdistelmän oikeustieteen ja liiketalouden opintoja. Kattava opetussuunnitelmamme perustuu vahvasti liiketoiminnan käytännön tarpeisiin ja antaa vankan pohjan nykyistä yritystoimintaa ohjaavan monimutkaisen lainsäädännön ja sääntelyn ymmärtämiseen. Kurssit pohjautuvat henkil
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042630>)
+
+### 75/100 — STRONG — Economics/Nationalekonomi, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Taloustieteen maisteriohjelma on oikea valinta, jos haluat oppia jäsentämään ja ymmärtämään markkinoiden toimintaa sekä niiden vuorovaikutusta laajemmasta näkökulmasta. Opinnot antavat erinomaiset valmiudet tehtäviin, jotka edellyttävät laaja-alaista taloustieteellistä ja rahoituksellista asiantuntemusta sekä vahvoja analyyttisia taitoja. Hankenin talo
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042595>)
+
+### 75/100 — STRONG — Accounting/Redovisning, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Vuonna 2027 ohjelma tarjotaan ainoastaan englanniksi. Laskentatoimen maisteriohjelma keskittyy kansainväliseen laskentatoimeen ja yritysten kestävyyteen. Opinnot sopivat sinulle, joka haluat hankkia asiantuntijatason osaamista yrityksen toimintaan ja talouteen liittyvän tiedon tuottamisesta ja hyödyntämisestä. Opinnoissa käsitellään muun muassa kirjanpitoa ja tilinpäätöksiä sekä niihin liittyvää lainsäädäntöä, konsernitilinpäätöksiä, tilintarkast
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001973>)
+
+### 75/100 — STRONG — Finance/Finansiell ekonomi, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Vuonna 2027 ohjelma tarjotaan ainoastaan englanniksi. Rahoituksen maisteriohjelma Hankenilla on yksi Suomen johtavista rahoituksen akateemisista opetus- ja tutkimusyksiköistä. Rahoituksen ohjelma keskittyy sijoitusten johtamiseen ja yritysrahoitukseen. Rahoitusmarkkinat ovat nykyisin aiempaa epävakaampia ja niihin kohdistuu yhä enemmän sääntelyä. Rahoitussopimusten ja taloudellisen raportoinnin monimuotoisuus ja monimutkaisuus, niin yritysmaailma
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042598>)
+
+### 75/100 — STRONG — International Strategy and Sustainability, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla ainoastaan englanniksi. Hanken ei tarjoa opetusta suomeksi. Kansainvälisen strategian ja kestävän kehityksen maisteriohjelma valmistaa sinua johtamis-, esihenkilö- ja kehittämistehtäviin, joissa edistetään kestävän kehityksen tavoitteita organisaatioissa ja yrityksissä erilaisissa yhteiskunnallis-taloudellisissa toimintaympäristöissä ympäri maailmaa. Opit tunnistamaan ja hallitsemaan organisaatioihin, hallintoon ja kest
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot)
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Avoimen yliopiston opinnot, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001970>)
+
+### 75/100 — STRONG — Entrepreneurship and Management/Entreprenörskap och företagsledning, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Yrittäjyyden ja johtamisen maisteriohjelma sopii sinulle, jos olet kiinnostunut yritysjohtamisesta, kasvusta, liiketoiminnan kehittämisestä ja kansainvälistymisestä. Jos haluat oppia johtamaan sekä uusia yrityksiä että vakiintuneita organisaatioita, tämä pääaine on sinua varten. Opinnot antavat valmiudet tarkastella ja ratkaista monenlaisia kysymyksiä 
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042675>)
+
+### 75/100 — STRONG — Supply Chain Management/Styrning av försörjningskedjor, Master of Science (Economics and Business Administration) (2 yrs)
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Tämä hakukohde on tarjolla sekä ruotsiksi että englanniksi. Hanken ei tarjoa opetusta suomeksi. Toimitusketjujen johtamisen maisteriohjelma antaa opiskelijoille valmiudet nykyaikaisten toimitusketjujen johtamiseen ja kehittämiseen. Ohjelmassa painotetaan vahvasti kestävyyttä, humanitaarista logistiikkaa ja resilienssiä, ja se valmistaa valmistuneet kohtaamaan monimutkaisia haasteita keskinäisriippuvaisessa maailmassa. Teoreettisen osaamisen ja kä
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Ohjelmasta ei peritä lukukausimaksuja, kun opetuskieli on ruotsi.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042627>)
+
+### 75/100 — STRONG — Tradenomi (AMK), liiketalous, Strateginen päätöksenteko ja tietopohjainen kehittäminen, verkko-opinnot
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Haluatko rakentaa asiantuntijauraa liiketoiminnan ytimessä ja kehittää osaamistasi joustavasti verkossa? Koulutuksessa suuntaudut strategiseen päätöksentekoon ja tietopohjaiseen kehittämiseen. Lisäksi täydennät osaamistasi oman kiinnostuksesi ja uratavoitteidesi mukaisesti. Opinnot toteutetaan verkko-opintoina, mikä mahdollistaa opiskelun työn ohessa ja paikkakunnasta riippumatta. Strateginen päätöksenteko ja tietopohjainen kehittäminen - suuntau
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035689>)
+
+### 75/100 — STRONG — Tradenomi (AMK), Liiketalous, verkkototeutus, Huittinen
+
+Satakunnan ammattikorkeakoulu
+Pori, Huittinen
+Yhteenveto: Tradenomiksi joustavasti verkossa: finanssi ja talous sekä esihenkilötyö ja johtaminen Liiketalouden verkkototeutuksessa voit kehittää ammatillista osaamistasi ja hyödyntää oppimaasi käytännön työelämässä. Opiskelu tapahtuu 100-prosenttisesti verkko-opiskeluna, joten se on mahdollista työssäkäynnin ohella. Liiketalouden opintoihin sisältyy kaikille opiskelijoille suunnatut liiketalouden tutkinto-ohjelman ja yhteiset ammattiopinnot. Näiden opintoj
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000423>)
 
 ### 70/100 — STRONG — Liiketalouden ylempi AMK-tutkinto, tietojenkäsittely, erillishaku aiemmin YAMK-opintoja suorittaneille
 
@@ -10079,6 +10826,240 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044118>)
 
+### 70/100 — STRONG — Insinööri (ylempi AMK), Data Engineering and AI, polkuopinnot  
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: Polkuopinnoissa suoritat Master- eli ylemmän AMK-tutkinnon ensimmäisen vuoden opinnot samassa ryhmässä tutkinto-opiskelijoiden kanssa yhden lukuvuoden aikana. Master-polkuopintojen laajuus on noin 30 opintopistettä.  Polkuopinnot ovat päätoimista opiskelua, ja läsnäolovaatimus on sama kuin tutkinto-opiskelijoillakin. Master Schoolin opinnot on mahdollista suorittaa joustavasti työn ohessa tai kokonaan verkossa, koulutuksesta riippuen. Tutkintoa p
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 300.0 (lähteen summa; tarkista ehdot) ; Polkuopinnoista peritään avoimen YAMK:n opintomaksu 300 €. Opintomaksu maksetaan kertamaksuna opintojen alussa. Valitut polkuopiskelijat saavat maksuohjeet sähköpostiinsa. Lue lisää avoimen AMK:n opintomaksuista verkkosivuillamme ja tutustu peruutusehtoihin.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000016342>)
+
+### 70/100 — STRONG — Tradenomi (ylempi AMK), Data Engineering and AI, polkuopinnot  
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: Polkuopinnoissa suoritat Master- eli ylemmän AMK-tutkinnon ensimmäisen vuoden opinnot samassa ryhmässä tutkinto-opiskelijoiden kanssa yhden lukuvuoden aikana. Master-polkuopintojen laajuus on noin 30 opintopistettä.  Polkuopinnot ovat päätoimista opiskelua, ja läsnäolovaatimus on sama kuin tutkinto-opiskelijoillakin. Master Schoolin opinnot on mahdollista suorittaa joustavasti työn ohessa tai kokonaan verkossa, koulutuksesta riippuen. Tutkintoa p
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 300.0 (lähteen summa; tarkista ehdot) ; Polkuopinnoista peritään avoimen YAMK:n opintomaksu 300 €. Opintomaksu maksetaan kertamaksuna opintojen alussa. Valitut polkuopiskelijat saavat maksuohjeet sähköpostiinsa. Lue lisää avoimen AMK:n opintomaksuista verkkosivuillamme ja tutustu peruutusehtoihin.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000016361>)
+
+### 70/100 — STRONG — Master of Business Administration, Virtual Worlds part-time, path studies
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: During path studies, you will complete the first year of studies in a Master’s degree programme alongside degree students. The scope of Master’s level path studies is around 30 ECTS credits. Path studies are full-time studies, and path students are subject to the same requirements of attendance as degree students. It is possible to complete Master School studies flexibly and while working, or wholly online, depending on the programme. Open UAS pa
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 400.0 (lähteen summa; tarkista ehdot) ; The total cost of path studies is 400 €. As a new path student, you will receive instructions for completing your fee payment by e-mail after you accept your path study place on Studyinfo.fi. Find more information of the Open UAS fee and our cancellation policy .
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037961>)
+
+### 70/100 — STRONG — Tekniikan ylempi AMK, rakennusprojektin tehokas johtaminen, erillishaut
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Oulun ammattikorkeakouluun voi hakea yhteishaun lisäksi erillishauissa. Seuraavat erillishaut on tarkoitettu hakijoille, joilla on korkeakouluopintoja suoritettuna. Lue alta hakujen tarkemmat kuvaukset. Avoimen väylä: Voit hakea avoimen väylän haussa tutkinto-opiskelijaksi, jos olet suorittanut vaadittavat avoimen ammattikorkeakoulun opinnot. Ammattikorkeakoulututkintoa varten tarvitset soveltuvia avoimen ammattikorkeakoulun opintoja vähintään 30
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 60.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen ammattikorkeakoulun opinnot, Alempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto
+Haku: CLOSED
+Hakuaika päättyy: 2026-11-16T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041723>)
+
+### 70/100 — STRONG — Bachelor of Engineering, Information Technology (Internet of Things), päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja kouluttaudu kansainväliseksi Internet of Things -osaajaksi! Bachelor of Engineering, Information Technology (Internet of Things) -tutkinto-ohjelmasta valmistuu esineiden internetiin erikoistuneita IT-osaajia. Tutkinto-ohjelmasta valmistunut insinööri hallitsee esineiden internetin, Big Datan ja tekoälyn parissa työskentelyn – erityisesti digitaalisten terveyspalveluiden ja teollisen internetin alueella. Opiskelija oppii my
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001467>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, International Business, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja suuntaa kohti kansainvälistä liiketaloutta! Bachelor of Business Administration, International Business (BBA) -tutkinto-ohjelmasta valmistuu monitaitoisia liiketalouden osaajia, joiden osaaminen painottuu kansainväliseen kauppaan ja myyntiin. BBA-ohjelmasta valmistuneet ovat tärkeä voimavara erikokoisten yritysten kansainvälistymisessä. Tutkinto-ohjelmasta valmistuneet työskentelevät tuonnin ja viennin, markkinoinnin, kans
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001404>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, Business Analytics
+
+Centria-ammattikorkeakoulu
+Kokkola
+Yhteenveto: The Bachelor of Business Administration in Business Analytics at Centria University of Applied Sciences is designed to help you shape your future in global business through data-driven expertise . This programme prepares you to succeed in a world where data plays a central role in decision-making. By combining business knowledge with analytical and technological skills, you will learn how to understand, predict, and improve business performance i
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee (9500 €) is required: tuition fees are charged from Bachelor’s or Master’s level students studying in languages other than Finnish or Swedish. Tuition fees will be charged from citizens of a country outside the European Union (EU) and the European Economic Area (EEA) or Switzerland. 
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039106>)
+
+### 70/100 — STRONG — Open UAS Studies and Transfer Students, International Business
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Applying on the basis of open UAS studies You can apply via website www.studyinfo.fi . You can find us when you type in the search field of Lapland University of Applied Sciences and choose the education which you are applying, as well as after the search in a Open UAS Path Studies - Lapland University of Applied Sciences. Apply online to autumn semester 1.6. - 30.11. and to spring semester 1.12. - 31.5. Transfer Student Transfer Students who wis
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee concerns students from outside EU/ETA area. For information concerning tuition fees, please visit: Lapland UAS: Tuition fee at Lapland UAS Study info: Am I required to pay tuition fee?
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005549>)
+
+### 70/100 — STRONG — Open UAS Studies and Transfer Students, International Sport Business
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Applying on the basis of open UAS studies You can apply via website www.studyinfo.fi . You can find us when you type in the search field of Lapland University of Applied Sciences and choose the education which you are applying, as well as after the search in a Open UAS Path Studies - Lapland University of Applied Sciences. Apply online to autumn semester 1.6. - 30.11. and to spring semester 1.12. - 31.5. Transfer Student Transfer Students who wis
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee concerns students from outside EU/ETA area. For information concerning tuition fees, please visit: Lapland UAS: Tuition fee at Lapland UAS Study info: Am I required to pay tuition fee?
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000021786>)
+
+### 70/100 — STRONG — Sporttimerkonomi - Liiketoiminnan perustutkinto, Eduko
+
+Kouvolan Ammattiopisto Eduko
+Kouvola
+Yhteenveto: Sporttimerkonomi on urheilijoille suunnattu liiketoiminnan perustutkinto (merkonomi), joka mahdollistaa ammatillisten opintojen ja tavoitteellisen kilpaurheilun yhdistämisen. Opinnoissa hankit ammatin ja parannat jatko-opintomahdollisuuksiasi samalla, kun kehität itseäsi urheilijana. Koulutukseen sisältyy esimerkiksi urheiluharjoituksia, valmentautumista sekä urheiluun liittyvää markkinointia, asiakaspalvelua ja yritystoimintaa. Tutkinto antaa op
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; 1.8.2026 alkaen koulutukset ovat osalle EU- ja ETA-maiden ulkopuolelta tuleville maksullisia. Lue lisää lukuvuosimaksusta Edukon sivuilta .
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: OPEN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036598>)
+
 ### 65/100 — STRONG — Avoin yo: Tietojenkäsittelytieteen aineopintoja, lv. 2026-2027
 
 Itä-Suomen yliopisto
@@ -11188,6 +12169,178 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045157>)
+
+### 65/100 — STRONG — Kasvatus- ja koulutusalan johtaminen, perusopinnot
+
+Helsingin seudun kesäyliopisto
+Helsinki
+Yhteenveto: Tavoite ja sisältö: Kasvatus- ja koulutusalan perusopinnot antavat valmiuksia varhaiskasvatuksen, esi- ja perusopetuksen sekä lukiokoulutuksen johtamistehtävissä toimimiseen. Opintojen aikana osallistuja saa perustiedot kasvatuksen ja koulutuksen strategisesta johtamisesta, henkilöstöjohtamisesta, lainsäädännöstä ja hallinnosta, pedagogisesta johtamisesta, laatujohtamisesta sekä arvioinnista toiminnan kehittämisen tukena. Kohderyhmä: Opintokokona
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 375.0 (lähteen summa; tarkista ehdot) ; Kokonaishinta 375 euroa, josta kesäyliopiston osuus 75 € maksetaan ilmoittaumisen yhteydessä ja Itä-Suomen yliopiston (UEF) osuus (yht. 300 €) maksetaan opintojakso kerrallaan yliopiston Ilpa-rekisteröitymisen yhteydessä.
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-09-01T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039483>)
+
+### 65/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot (UEF) lv. 2026-2027
+
+Kymenlaakson kesäyliopisto
+Kouvola
+Yhteenveto: Kasvatus- ja koulutusalan johtaminen perusopinnot 25 op (UEF) Perusopinnoissa käsitellään kasvatuksen ja koulutuksen lainsäädäntöä ja hallintoa, henkilöstön ja talouden johtamista, arviointia ja kehittämistä sekä pedagogista johtajuutta ja laatujohtamista. Lainsäädäntö, hallinto ja johtaminen opintojaksolla opiskelija voi valita koulutusmuodoittain eriytyvän seminaarin suuntautumisensa mukaisesti. Opintokokonaisuus on suunnattu erityisesti opetta
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 525.0 (lähteen summa; tarkista ehdot) ; Hinta : Kymenlaakson kesäyliopiston maksu 225 € + Itä-Suomen avoimen yliopiston maksut 12 €/op
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-31T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041134>)
+
+### 65/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot, lv 2026-2027
+
+Itä-Suomen yliopisto
+Joensuu
+Yhteenveto: Aikataulutetut Kasvatus- ja koulutusalan johtamisen perusopinnot on integroitu yliopiston perus- eli tutkinto-opetukseen ja opinnot voi suorittaa kokonaan etänä. Huomioi kuitenkin kahden opintojakson osalta etäopetukseen osallistumisvelvoite ja kellonajat Pepin opinto-oppaasta löytyvistä aikatauluista! Kokonaisuus koostuu seuraavista opintojaksoista (linkki jatkuvan oppimisen koulutushaun opintojakson sivulle): Johtamisen perusteet 6 op lukuvuosi
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 500.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20€ / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Ilmoittautuminen yksittäisille jaksoille. Kokonaisuuteen ilmoittautuminen ei ole käytössä. Kevätlukukauden 2027 opintojaksoille ilmoittautuminen avautuu 23.11.2026. Tutustu avoimen yliopisto-opetuksen opi
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037816>)
+
+### 65/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot 2026-2027, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Kasvatus- ja koulutusalan johtamisen perusopintojen suorittaminen täyttää opetustoimen henkilöstön kelpoisuusvaatimuksista annetun asetuksen 2.4 § säädetyn vaatimuksen rehtorilta vaadittavista opinnoista. Opetustoimen henkilöstön kelpoisuusvaatimuksia koskevassa asetuksessa (2 §) todetaan, että: "rehtoriksi on kelpoinen henkilö, jolla on: 1) ylempi korkeakoulututkinto; 2) tässä asetuksessa säädetty asianomaisen koulutusmuodon opettajan kelpoisuus
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 500.0 (lähteen summa; tarkista ehdot) ; Vähintään 50 % osallistumismaksusta maksetaan ilmoittautumisen yhteydessä verkkomaksuna. Loput 50 % osallistumismaksusta laskutetaan joulukuussa. Loppuerän maksaminen on edellytys opintojen jatkamiselle kevätlukukaudella.
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-23T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041211>)
+
+### 65/100 — STRONG — Avoin yo: Kasvatus- ja koulutusalan johtaminen, perusopinnot (UEF), lv. 2026-2027, verkko-opinnot, 25 opintopistettä
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Perusopinnoissa käsitellään kasvatuksen ja koulutuksen strategista johtamista, henkilöstöjohtamista, lainsäädäntöä ja hallintoa, pedagogista johtamista ja laatujohtamista sekä arviointia toiminnan kehittämisen tukena. Kokonaisuuteen kuuluvien opintojaksojen keskinäinen suoritusjärjestys on vapaa. Perusopinnot suositellaan aloitettavan Johtamisen perusteet -opintojaksolla. Opintokokonaisuus muodostuu seuraavista opintojaksoista: Johtamisen peruste
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 465.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston maksut 12€/op (voimassa 1.9.2026-31.7.2027).
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038724>)
+
+### 65/100 — STRONG — Kasvatus- ja koulutusalan johtamisen opintokokonaisuus 25 op lv. 2026-27 (UEF)
+
+Kainuun kesäyliopisto
+Kajaani
+Yhteenveto: Opinnoissa käsitellään kasvatuksen ja koulutuksen strategista johtamista, henkilöstöjohtamista, lainsäädäntöä ja hallintoa, pedagogista johtamista ja laatujohtamista sekä arviointia toiminnan kehittämisen tukena. OPINTOKOKONAISUUS SISÄLTÄÄ SEURAAVAT OPINTOJAKSOT - Johtamisen perusteet 6 op - Kasvatus- ja koulutusyhteisöjen pedagoginen johtaminen 5 op - Lainsäädäntö, hallinto ja johtaminen 3 op - Henkilöstöjohtaminen 6 op - Arviointi kehittämisen 
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 500.0 (lähteen summa; tarkista ehdot) ; 500 € Hinta on opintojen kokonaishinta sisältäen Itä-Suomen yliopiston avoimen yliopiston palvelumaksuosuuden (300 €) ja Kainuun kesäyliopiston osuuden (200 €).
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040252>)
+
+### 65/100 — STRONG — Avoin yo, Henkilöstötyö ja johtaminen sosiaali- ja terveysalalla
+
+Jyväskylän yliopisto
+Jyväskylä
+Yhteenveto: Tarkat tiedot opintokokonaisuudesta, sen suoritustavoista ja aikataulusta löydät JYU avoimen yliopiston verkkosivuilta . Sisältö Henkilöstötyö ja johtaminen sosiaali- ja terveysalalla -opintokokonaisuus on suunnattu erityisesti sosiaali- ja terveys (sote) -alan toimijoille ja alasta kiinnostuneille, jotka haluavat kehittää, uudistaa ja täydentää omaa henkilöstö- ja johtamisosaamistaan työuran eri vaiheissa. JYU:n tutkinto-opiskelijoille tämä opin
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 30.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 600.0 (lähteen summa; tarkista ehdot) ; Opintojen hinta on pääsääntöisesti 20 euroa/opintopiste. Tarkka hinta ilmoitetaan ilmoittautumisen yhteydessä Jyväskylän yliopiston verkkosivuilla.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015750>)
 
 ### 60/100 — REVIEW — Avoin yo: Johdatus tietojenkäsittelytieteisiin, syksy 2026
 
@@ -16150,6 +17303,2260 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008680>)
 
+### 60/100 — REVIEW — Avoin yo, Työhyvinvoinnin johtaminen
+
+Jyväskylän yliopisto
+Jyväskylä
+Yhteenveto: Tarkat tiedot opintojaksosta, sen suoritustavoista ja aikataulusta löydät JYU avoimen yliopiston verkkosivuilta . Sisältö Työhyvinvoinnin taustatasot ja näkökulmat Positiivisen psykologian näkökulma ja työn ilo Stressi, työuupumus ja niiden ehkäisy Työn muutoksen hallinta Tietotyö ja työn hallinta Työhyvinvointisuunnitelman laatimisen perusteet Johtajuus ja työyhteisötaidot työhyvinvoinnin näkökulmasta Opintojaksolla tarkastellaan työhyvinvoinnin
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Opintojen hinta on pääsääntöisesti 20 euroa/opintopiste.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015686>)
+
+### 60/100 — REVIEW — Avoin yo: Hoitotyö ja sen johtaminen kriisiaikana, syksy 2026
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 15.09.2026 - 31.10.2026 Kirjaudu Moodleen heti jakson alkaessa. Opintojaksolla on aikataulutettuja tehtäviä ja se tulee suorittaa annetussa aikataulussa. Ilmoittaudu opintojaksolle viimeistään 8.9.2026 mennessä. Suoritustapa: Verkko-opinnot ja verkkoluennot, itsenäinen opiskelu, verkkoseminaari (pakollinen läsnäolo). Asiantuntijaluennot (10 t), seminaarityöskentely (10 t), verkkotyöske
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-09-08T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039043>)
+
+### 60/100 — REVIEW — Avoin yo: Hoitotyö ja sen johtaminen kriisiaikana 5 op (UEF), lv.2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 15 op (UEF), opintopaketti 2 opintoihin. Opintojakson sisältönä: Kansalliset ja kansainväliset ohjelmat ja suositukset kriisinhallinnasta Kriisien vaikutus terveyteen ja hyvinvointipalveluihin Kriisiviestintä Varautuminen erilaisiin kriisitilanteisiin Hoitotyön ja terveydenhuollon erityistehtävät kriisiaikana Työhyvinvointi kriisiaikana Hoitohenkilöstön osaamisen kehittäminen kriisiaikan
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 105.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 60 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-25T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039597>)
+
+### 60/100 — REVIEW — Avoin yo: Vetovoimainen hoitotyön johtaminen, kevät 2027
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 07.01.2027 - 04.04.2027 Kirjaudu Moodleen heti jakson alkaessa. Opintojaksolla on aikataulutettuja tehtäviä ja se tulee suorittaa annetussa aikataulussa. Ilmoittaudu opintojaksolle viimeistään 15.12.2026 mennessä. Suoritustapa: Opetus toteutetaan etäopetuksena ja itse järjestettynä organisaatiovierailuna pienryhmissä. - luentopäivä(t) (8 h) - itsejärjestetty vierailu pienryhminä (8 h) 
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS, SOCIAL
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039047>)
+
+### 60/100 — REVIEW — Avoin yo: Vetovoimainen hoitotyön johtaminen 6 op (UEF), lv. 2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 15 op (UEF), opintopaketti 2 opintoihin. Opintojakson sisältönä on: vetovoimaa ylläpitävä toimintakulttuuri laadukas ammatillinen toiminta voimaannuttavat rakenteet relationaalinen johtaminen tiimityöhön osallistaminen ja johtaminen uusi tieto ja innovaatiot ja parannukset hoitotyön systemaattisesti mitatut tulokset omavalvonta osana hoitotyön johtamista Opintojakson suoritustapana on lu
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 115.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 72 €
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-08T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039602>)
+
+### 60/100 — REVIEW — Avoin yo: Hoitotyön johtamisen merkitys ja arvo, syksy 2026
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 16.09.2026 - 23.10.2026 Kirjaudu Moodleen heti jakson alkaessa. Opintojaksolla on aikataulutettuja tehtäviä ja se tulee suorittaa annetussa aikataulussa. Ilmoittaudu opintojaksolle viimeistään 9.9.2026 mennessä. Suoritustapa: Verkko-opinnot ja itsenäinen opiskelu. Asiantuntijaluennot (16 tuntia), verkkokeskustelu (1 tunti), itsenäinen työskentely (143 tuntia), verkkotentti (2 tuntia) (
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 120.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-09-09T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039042>)
+
+### 60/100 — REVIEW — Avoin yo: Hoitotyön johtamisen merkitys ja arvo (UEF), lv. 2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 18 op (UEF), opintopaketti 1 opintoihin. Opintojakson sisältö: hoitotyön johtaja yhteiskunnallisena vaikuttajana, monialainen ja monitieteellinen hoitotyön ja hyvinvointipalvelujen johtaminen: hoitotyön johtajan rooli, quantum leadership: hoitotyön ja hyvinvointipalvelujen kompleksisuuden johtaminen, hoitotyön johtamisen asiantuntijuus ja vuorovaikutustaidot hoitotyön johtamisessa Opinto
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 6.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 115.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 72 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-25T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039591>)
+
+### 60/100 — REVIEW — Avoin yo: Lainsäädäntö, hallinto ja johtaminen (UEF), lv. 2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Kasvatus- ja koulutusalan johtaminen perusopintoihin 25 op (UEF) Opintojakson sisältönä on julkishallinto ja lainsäädäntö kasvatus- ja koulutusalan organisaatioiden toiminnassa ja menettelyssä, keskeiset sovellettavat lait ja asetukset sekä sopimukset ja säännöt. Suoritustapana on luento (tallenteet) 6 t; seminaariin osallistuminen 11 t (verkossa), työelämätehtävä, itsenäinen työskentely 42 t. Opintojakson iltapäiväaikaan toteu
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 85.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 36 €.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-08T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039818>)
+
+### 60/100 — REVIEW — Avoin yo: Kasvatus- ja koulutusyhteisöjen pedagoginen johtaminen (UEF), lv. 2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Kasvatus- ja koulutusalan johtaminen perusopintoihin 25 op (UEF) Opintojakson sisältö: pedagoginen johtaminen, jaettu pedagoginen johtajuus, opettajajohtajuus, laadunhallinnan elementit ja laatutekijät. Opintojakson suoritustapana on oppimateriaalien itsenäinen opiskelu ja oppimistehtävän tekeminen materiaaleja hyödyntäen 135 t. Suoritat opintojakson joustavasti ja itsenäisesti oman aikataulusi mukaan verkko-opintoina 26.10. - 
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 110.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 60 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039820>)
+
+### 60/100 — REVIEW — Avoin yo: Monikulttuurisen hoitotyön toimintaympäristön johtaminen, syksy 2026
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Katso Ohjeita opiskeluun avoimessa yliopistossa . Opetusaika: 01.09.2026 - 04.12.2026 Kirjaudu Moodleen heti jakson alkaessa. Opintojaksolla on aikataulutettuja tehtäviä ja se tulee suorittaa annetussa aikataulussa. Verkkoluento: (vapaaehtoinen läsnäolo, etäosallistuminen) 25.11.2026 13.00 - 16.00 Ilmoittaudu opintojaksolle viimeistään 6.9.2026 mennessä. Suoritustapa: Yksilötehtävät e-Learn Moodle oppimisympäristössä ja paneelikeskustelu. Opintoj
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 60.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20 € / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. K
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-09-06T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039052>)
+
+### 60/100 — REVIEW — Avoin yo: Monikulttuurisen hoitotyön toimintaympäristön johtaminen (UEF), lv. 2026-2027
+
+Mikkelin kesäyliopisto
+Mikkeli
+Yhteenveto: Opintojakso kuuluu Hoitotyön ja terveydenhuollon johtaminen 18 op (UEF), opintopaketti 1 opintoihin. Opintojakson sisältö: kulttuurien ymmärtämisen merkitys monikulttuurisessa toimintaympäristössä, viestintästrategiat monikulttuurisen työyhteisön johtamisessa ja yhteistyön tukemisessa, kulttuuritaustojen vaikutukset johtamistyyleihin ja monikulttuurisen työyhteisön edut, keskeiset tekijät ja toiminnan mahdollisuudet. Opintojakson suoritustapana o
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 85.0 (lähteen summa; tarkista ehdot) ; Hinta sisältää Mikkelin kesäyliopiston maksun ja Itä-Suomen avoimen yliopiston opintojaksokohtaisen maksun yhteensä 36 €.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-08-25T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039590>)
+
+### 60/100 — REVIEW — Insinööri (AMK), tieto- ja viestintätekniikka, Data Engineering ja AI
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: Data Engineering ja AI -koulutuksessa opit rakentamaan tekoälyjärjestelmiä, kouluttamaan koneoppimismalleja ja suunnittelemaan pilvidatavirtoja. Siirryt teknologian käyttäjästä dataan erikoistuneeksi asiantuntijaksi. Koulutuksen tavoitteena on varmistaa, että ymmärrät koko dataputken; tiedät, miten data kerätään, prosessoidaan ja varastoidaan (data engineering), miten dataa analysoidaan, ja miten dataa hyödynnetään älykkäissä sovelluksissa ja pää
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043124>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, päiväopinnot, Rovaniemi
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Liiketalouden opinnot Rovaniemellä – rakenna oma polkusi Työelämässä tarvitaan liiketalouden osaajia, jotka ymmärtävät yrityksen toimintaa kokonaisuutena, osaavat ratkaista ongelmia, tehdä yhteistyötä ja hyödyntää tietoa päätöksenteossa. Talouden ja johtamisen rinnalla asiakasymmärrys, kaupallinen toiminta, data, liiketoiminnan järjestelmät ja tekoäly ovat yhä tärkeämpi osa asiantuntijan työtä. Lapin AMKin liiketalouden tutkinto on rakennettu näi
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003407>)
+
+### 60/100 — REVIEW — Tietojohtaminen, Teknis-taloudellinen koulutus, Tekniikan kandidaatti ja diplomi-insinööri (3 v + 2 v), syksy 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Opi kehittämään toimintaa tiedon ja digitalisaation avulla Tietojohtamisen koulutuksessa opit, kuinka tietoa voidaan hankkia, jalostaa, analysoida ja käyttää. Opit hyödyntämään data-analytiikkaa, tekoälyä ja ohjelmistotekniikkaa sekä ymmärtämään liiketaloutta ja johtamista, inhimillistä toimintaa. Tietojohtamisen diplomi-insinöörinä osaat luoda vastuullisia ja kestäviä ratkaisuja sekä liiketoiminnan kehittämiseen että ihmisten johtamiseen. Tekoäl
+Koulutustyyppi: UNIVERSITY DEGREE
+Laajuus: 300.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038816>)
+
+### 60/100 — REVIEW — Tietojohtamisen DI-ohjelma, Diplomi-insinööri (2 v), syksy 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Opi kehittämään toimintaa tiedon ja digitalisaation avulla Miten yritykset käyttävät tekoälyä tai keräämäänsä dataa parantaakseen toimintaansa? Miten voit johtaa ja kehittää tiimejä, kun työ muuttuu jatkuvasti? Tietojohtamisen diplomi-insinöörinä sinulla on avaimet ymmärtää näitä haasteita ja luoda ratkaisuja data-analytiikan, ihmisten johtamisen, ohjelmistotekniikan sekä vuorovaikutustaitojen avulla. Sinulla on mahdollisuus olla edelläkävijä ja 
+Koulutustyyppi: UNIVERSITY DEGREE
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038906>)
+
+### 60/100 — REVIEW — Bachelor of Business Administration, Business in Finland
+
+Tampereen ammattikorkeakoulu
+Tampere
+Yhteenveto: Business in Finland is a broad-based Finland-focused BBA program with an applied professional orientation, featuring an unique integration of Finnish language learning. The main language of instruction is English, Finnish is systematically integrated into the curriculum through compulsory Finnish language studies and program specific courses. This new degree programme combines a broad foundation in business with Finland-specific professional stud
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Tuition fee / year. Do I have to pay tuition fees?
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-01-21T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039440>)
+
+### 60/100 — REVIEW — Vocational Qualification in Business, Tredu Tampere 2027
+
+Tampereen seudun ammattiopisto Tredu
+Tampere
+Yhteenveto: Tampere, Santalahdentie REQUIREMENTS FOR STUDENT SELECTION Qualification equivalent to Finnish basic education (grades 1-9), qualification equivalent to Finnish general upper secondary education (high school diploma) or a vocational degree / university degree. Citizenship or residence permit in Finland or in EU/ETA/Schengen countries, valid until 30 June 2027 or longer. Fluent in English language. Basic level of Finnish language is required. If t
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton ; If you are a citizen of a country outside the EU or EEA, you may be required to pay an annual tuition fee for vocational education. For individuals already living in Finland, the determining factor is the grounds on which their residence permit has been granted. More on tuition fees
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ulkomainen toisen asteen tutkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-16T12:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043389>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto
+
+Keski-Pohjanmaan ammattiopisto
+Kokkola
+Yhteenveto: Liiketoiminnan perustutkinnon laajuus on 180 osaamispistettä (osp). Tutkinto muodostuu ammatillisista tutkinnon osista (145 osp) ja yhteisistä tutkinnon osista (35 osp). Tutkintoon sisältyy kolme pakollista tutkinnon osaa: Asiakaspalvelu, Tuloksellinen toiminta ja Työyhteisössä toimiminen. Valinnaisuus mahdollistaa erilaiset opintopolut, joissa voi painottua esimerkiksi asiakaspalvelu- ja myyntiosaaminen, taloushallinto-osaaminen tai kirjastopalv
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 12100.0 (lähteen summa; tarkista ehdot) ; Toisen asteen koulutuksen lukuvuosimaksut Jos aloitat opinnot 1.8.2026 jälkeen ja olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.kpedu.fi/hakijalle/hakeutuminen-koulutukseen/lukuvuo
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-16T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034860>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Leppävaara, yhteishaku 
+
+Omnia
+Espoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034749>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Kirkkonummi, jatkuva haku (08/2026 alkaen)
+
+Omnia
+Kirkkonummi
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037295>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Leppävaara, jatkuva haku (08/2026 alkaen)
+
+Omnia
+Espoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037308>)
+
+### 60/100 — REVIEW — Grundexamen i affärsverksamhet, Merkonom, Kontinuerliga ansökan
+
+Yrkesinstitutet Prakticum
+Helsinki
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038359>)
+
+### 60/100 — REVIEW — Grundexamen i affärsverksamhet, GA
+
+Yrkesinstitutet Prakticum
+Helsinki
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033690>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, jatkuva haku
+
+Ammattiopisto Live
+Espoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040056>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, yhteishaku
+
+Ammattiopisto Live
+Espoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034261>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, KAO Vuokatti, yhteishaku
+
+Kainuun ammattiopisto
+Sotkamo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042610>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, KAO Kajaani, jatkuva haku
+
+Kainuun ammattiopisto
+Kajaani
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040968>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, KAO Kajaani, yhteishaku
+
+Kainuun ammattiopisto
+Kajaani
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033631>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, KAO Kuusamo, yhteishaku 
+
+Kainuun ammattiopisto
+Kajaani, Kuusamo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033786>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Yhteishaku
+
+Etelä-Savon ammattiopisto
+Pieksämäki, Mikkeli
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034230>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto (Yhteishaku 2027)
+
+Järviseudun ammatti-instituutti
+Alavus, Alajärvi, Kauhava
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042825>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Orivesi - YHTEISHAKU 2027
+
+Tampereen seudun ammattiopisto Tredu
+Orivesi
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042002>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Virrat - JATKUVA HAKU 
+
+Tampereen seudun ammattiopisto Tredu
+Virrat
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037834>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, taloushallinto, jatkuva haku
+
+Rasekon ammattiopisto
+Raisio
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037712>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto - Janakkala 
+
+Kiipulan ammattiopisto
+Janakkala
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033761>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto - Lahti 
+
+Kiipulan ammattiopisto
+Lahti
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033781>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto - Kouvola 
+
+Kiipulan ammattiopisto
+Kouvola
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033904>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto - Tampere 
+
+Kiipulan ammattiopisto
+Tampere
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033901>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto - Hämeenlinna 
+
+Kiipulan ammattiopisto
+Hämeenlinna
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033762>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, jatkuva haku, Lahti
+
+Koulutuskeskus Salpaus
+Lahti
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043319>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, oppisopimus (voimaantulo 1.8.2026)
+
+Koulutuskeskus Salpaus
+Lahti
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035459>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, verkkototeutus, jatkuva haku (vt 010826)
+
+Koulutuskeskus Salpaus
+Lahti
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035406>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Heinola
+
+Koulutuskeskus Salpaus
+Heinola
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034159>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, jatkuva haku, Heinola
+
+Koulutuskeskus Salpaus
+Heinola
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035394>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Lahti
+
+Koulutuskeskus Salpaus
+Lahti
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034160>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto
+
+Haapaveden Opisto
+Haapavesi
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040678>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto,  Loimaa-jatkuva haku 2026-2027
+
+Novida - Ammattiopisto ja lukio
+Loimaa
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038200>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto (Yhteishaku 2027)
+
+Sedu
+Lapua, Kurikka, Seinäjoki
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042939>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, merkonomi, yhteishaku
+
+Pohjoisen Keski-Suomen ammattiopisto
+Äänekoski
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042450>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, merkonomi, jatkuvahaku
+
+Pohjoisen Keski-Suomen ammattiopisto
+Äänekoski
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037062>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Pori (yhteishaku)
+
+WinNova
+Pori, Rauma
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034377>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Rauma (yhteishaku)
+
+WinNova
+Rauma
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034381>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Pori (jatkuva haku)
+
+WinNova
+Pori
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037819>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, Rauma (jatkuva haku)
+
+WinNova
+Rauma
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037496>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto (8478)
+
+Careeria
+Helsinki
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043994>)
+
+### 60/100 — REVIEW — Grundexamen i affärsverksamhet, löpande ansökan
+
+Careeria
+Porvoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040419>)
+
+### 60/100 — REVIEW — Grundexamen i affärsverksamhet
+
+Careeria
+Porvoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034005>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto (8300)
+
+Careeria
+Helsinki, Porvoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038544>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto (8285)
+
+Careeria
+Helsinki, Porvoo
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038563>)
+
+### 60/100 — REVIEW — eMerkonomi
+
+Ammattiopisto Gradia
+Jyväskylä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041260>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, yhteishaku
+
+Ammattiopisto Gradia
+Jyväskylä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042408>)
+
+### 60/100 — REVIEW — Merkonomi 
+
+Ammattiopisto Gradia
+Jyväskylä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039774>)
+
+### 60/100 — REVIEW — Merkonomi
+
+Ammattiopisto Gradia
+Jämsä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039326>)
+
+### 60/100 — REVIEW — Merkonomi
+
+Ammattiopisto Gradia
+Jyväskylä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037719>)
+
+### 60/100 — REVIEW — Liiketoiminnan perustutkinto, yhteishaku
+
+Ammattiopisto Gradia
+Jämsä
+Yhteenveto: Liiketoiminnan perustutkinnon suorittanut työskentelee valintojensa mukaisesti joko asiakaspalvelu-, myynti-, markkinointi-, projekti- tai taloushallintotehtävissä tai tapahtumajärjestelyissä. Hän voi sijoittua myös liiketoiminnan varastotoimintojen työtehtäviin, finanssialalle tai toimia kirjaston opastamis- ja tietopalveluissa. Hänellä on valmiudet toimia myös itsenäisenä yrittäjänä. Alan työpaikkoja ovat yritykset, järjestöt ja julkisen sektor
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034134>)
+
+### 60/100 — REVIEW — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: What competence does the graduate have? BBA’s degree in Business Information Technology offers core competences in Information Technology, Business, and Project Management. During the studies, students achieve knowledge and abilities in ICT environments, service development, programming, databases, networks, communication technologies and information security. Additionally, the degree provides skills for project work, communication, business oper
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
+
+### 60/100 — REVIEW — Bachelor of Business Administration, Business Information Technology, full-time studies, Lahti
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: What competence does the graduate have? BBA’s degree in Business Information Technology offers core competences in Information Technology, Business, and Project Management. During the studies, students achieve knowledge and abilities in ICT environments, service development, programming, databases, networks, communication technologies and information security. Additionally, the degree provides skills for project work, communication, business oper
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008363>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, ulkomaiset kk-opinnot suorittaneille, Loimaa
+
+Turun ammattikorkeakoulu
+Loimaa
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000021846>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, päivätoteutus, kevään 2027 haku
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041823>)
+
+### 60/100 — REVIEW — Erillishaku syksy 2026: Tradenomi (AMK), liiketalous, päivätoteutus
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038238>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, päivätoteutus, kevään 2026 haku
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000031798>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002585>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), hevosalan liiketoiminta
+
+Hämeen ammattikorkeakoulu
+Forssa
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002230>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, muuntokoulutus 90 -120 op
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000375>)
+
+### 60/100 — REVIEW — Tradenomi AMK, liiketalous, päivätoteutus
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002608>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), Liiketalous, päiväopinnot
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, oikeustradenomin koulutus, erillisvalinnat
+
+Laurea-ammattikorkeakoulu
+Espoo, Hyvinkää
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001722>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, oikeustradenomin koulutus, monimuotototeutus
+
+Laurea-ammattikorkeakoulu
+Espoo, Hyvinkää
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000449>)
+
+### 60/100 — REVIEW — Erillishaut Lapin AMK, Tradenomi (AMK), liiketalous, Siirtohaku ja Avoimen AMKin ja/tai muilla opinnoilla tutkinto-opiskelijaksi
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005542>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkko-opinnot, Rovaniemi, suuntautumisena Taloushallinto ja tilintarkastus tai Riskienhallinta ja yritysjuridiikka, syksyn 2026 yhteishaku
+
+Lapin ammattikorkeakoulu
+Rovaniemi
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000506>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, esihenkilötyö ja johtaminen, verkko-opetus, syksyn 2026 yhteishaku
+
+Lapin ammattikorkeakoulu
+Tornio
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000502>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, digitaalinen markkinointi, verkko-opetus
+
+Lapin ammattikorkeakoulu
+Tornio
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003554>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkkopainotteinen monimuotototeutus / Ylivieska
+
+Centria-ammattikorkeakoulu
+Ylivieska
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000401>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkkopainotteinen monimuotototeutus / Pietarsaari
+
+Centria-ammattikorkeakoulu
+Pietarsaari
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000362>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), Liiketalous, Yrittäjän tutkinto-ohjelma, verkkototeutus, Pori
+
+Satakunnan ammattikorkeakoulu
+Pori
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003324>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, erillishaut
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003767>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkkototeutus
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000024851>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), Pk-yrittäjyys, verkkopainotteinen monimuotototeutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008374>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkkototeutus, kevään 2027 haku
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041822>)
+
+### 60/100 — REVIEW — Erillishaku syksy 2026: Tradenomi (AMK), liiketalous, monimuotototeutus
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038286>)
+
+### 60/100 — REVIEW — Erillishaku kevät 2026: Tradenomi (AMK), liiketalous, monimuotototeutus
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035885>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkkototeutus, kevään 2026 haku
+
+Jyväskylän ammattikorkeakoulu
+Jyväskylä
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000032285>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, monimuotototeutus 
+
+Turun ammattikorkeakoulu
+Turku
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000030320>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), Liiketalouden tutkinto-ohjelma, digitaalinen liiketoiminta, monimuototeutus
+
+Tampereen ammattikorkeakoulu
+Tampere
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005287>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, päiväopinnot
+
+Metropolia Ammattikorkeakoulu
+Helsinki, Vantaa
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002867>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, verkko-opinnot
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002856>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous ja logistiikka, verkko-opinnot
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002685>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, lähiopinnot, Lahti
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003268>)
+
+### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, lähiopinnot, Lappeenranta
+
+LAB-ammattikorkeakoulu
+Lappeenranta
+Yhteenveto: Mitä tutkinnon suorittanut osaa? Liiketalouden tradenomikoulutus tarjoaa vahvan osaamisperustan asiantuntijatehtäviin yrityselämässä ja organisaatioissa. Tradenomilla on laaja-alainen ammatillinen perusosaaminen liiketaloudesta, hyvät viestintätaidot ja kyky työskennellä sekä itsenäisesti että yhdessä muiden kanssa. Tradenomi osaa toimia digitaalisessa ympäristössä, analysoida yritystoimintaa sekä ideoida ja kehittää uusia toimintatapoja. Liike t
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002595>)
+
+### 60/100 — REVIEW — Bachelor of Hospitality Management, Tourism and Hospitality Business, full-time studies, Mikkeli
+
+Kaakkois-Suomen ammattikorkeakoulu
+Mikkeli
+Yhteenveto: Restonomi – elämyksellisen ja kannattavan liiketoiminnan asiantuntija Mitä tutkinnon suorittanut osaa? Restonomi on palveluliiketoiminnan asiantuntija, joka luo elämyksellisiä asiakaskokemuksia ja johtaa vastuullista sekä kannattavaa toimintaa. Hän kehittää ja uudistaa palveluprosesseja, tunnistaa alan trendit ja vie työyhteisön hyvinvointia eteenpäin. Restonomilla on laaja näkemys alan kehityksestä ja vahva osaaminen palveluiden suunnittelussa j
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: UNKNOWN — tarkista koulutuksen sivulta
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UNKNOWN
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042618>)
+
 ### 55/100 — REVIEW — Tietojenkäsittelytieteen maisteriohjelma, filosofian maisteri (2 v), kevät 2027
 
 Jyväskylän yliopisto
@@ -16829,7 +20236,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038487>)
 
-### 55/100 — REVIEW — Juomien myynti ja tarjoilu, Santalahdentie Tampere JATKUVA HAKU
+### 55/100 — REVIEW — Juomien myynti ja tarjoilu, Santalahdentie Tampere - JATKUVA HAKU
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -16852,7 +20259,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037777>)
 
-### 55/100 — REVIEW — Kosmetiikkaneuvojapolun kosmetiikan myynti ja neuvonta-tutkinnon osa, Tampere Santalahdentie JATKUVA HAKU
+### 55/100 — REVIEW — Kosmetiikkaneuvojapolun kosmetiikan myynti ja neuvonta-tutkinnon osa, Santalahdentie Tampere - JATKUVA HAKU
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -16921,7 +20328,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039973>)
 
-### 55/100 — REVIEW — Digitaalinen markkinointi ja myynti yrittäjille, Tampere
+### 55/100 — REVIEW — Digitaalinen markkinointi ja myynti yrittäjille, Sammonkatu Tampere
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -17272,7 +20679,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000031875>)
 
-### 55/100 — REVIEW — Liiketoiminnan ammattitutkinto, Tampere 
+### 55/100 — REVIEW — Liiketoiminnan ammattitutkinto, Sammonkatu Tampere 
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -17548,6 +20955,76 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044473>)
+
+### 55/100 — REVIEW — Bachelor of Business Administration, International Business, erillishaut
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Oulun ammattikorkeakouluun voi hakea yhteishaun lisäksi erillishauissa. Seuraavat erillishaut on tarkoitettu hakijoille, joilla on korkeakouluopintoja suoritettuna. Lue alta hakujen tarkemmat kuvaukset. Avoimen väylä: Voit hakea avoimen väylän haussa tutkinto-opiskelijaksi, jos olet suorittanut vaadittavat avoimen ammattikorkeakoulun opinnot. Ammattikorkeakoulututkintoa varten tarvitset soveltuvia avoimen ammattikorkeakoulun opintoja vähintään 30
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Oulun ammattikorkeakoulu perii lukuvuosimaksun englanninkielisiin koulutuksiin hyväksytyiltä opiskelijoilta. Lukuvuosimaksu ei koske EU/ETA -alueen eikä Sveitsin kansalaisia. Lisätietoa lukuvuosimaksuista ja apurahoista täältä .
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Haku: CLOSED
+Hakuaika päättyy: 2026-11-16T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003766>)
+
+### 55/100 — REVIEW — Double Degree, Bachelor of Business Administration, International Business
+
+Oulun ammattikorkeakoulu
+Oulu
+Yhteenveto: Voit hakea tähän Double Degree koulutukseen vain, jos sinut on jo hyväksytty jossakin seuraavista Oulun ammattikorkeakoulun yhteistyöoppilaitoksissa suorittamaan kyseistä koulutusta: Technological University Dublin Hochschule Neu-Ulm. Voit ottaa vastaan samana lukukautena alkavasta koulutuksesta vain yhden korkeakoulututkintoon johtavan opiskelupaikan Suomessa.
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Oulun ammattikorkeakoulu perii lukuvuosimaksun englanninkielisiin koulutuksiin hyväksytyiltä opiskelijoilta. Lukuvuosimaksu ei koske EU/ETA -alueen eikä Sveitsin kansalaisia. Lisätietoa lukuvuosimaksuista ja apurahoista täältä .
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029922>)
+
+### 55/100 — REVIEW — Liiketoiminnan perustutkinto - merkonomi, erikoiskaupanala
+
+Rastor
+Espoo
+Yhteenveto: Lue koulutuksesta ja hakeudu Rastorin verkkosivulta: Merkonomi – liiketoiminnan perustutkinto – erikoiskaupanala Vahva pohja työelämälle ja jatko-opinnoille Merkonomi, liiketoiminnan perustutkinto on työelämässä arvostettu tutkinto, jossa kehität kaupallista osaamistasi sekä myynti- ja asiakaspalvelutaitojasi. Tässä erikoiskaupan alalle suunnatussa koulutuksessa keskitytään toimialan ajankohtaisiin teemoihin. Ymmärrät kestävän kehityksen merkityk
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040072>)
 
 ### 50/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, polkuopinnot
 
@@ -18105,6 +21582,31 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045565>)
+
+### 45/100 — REVIEW — Avoin yo: Kasvatus- ja koulutusyhteisöjen pedagoginen johtaminen 2026, UEF
+
+Samiedun kesäyliopisto
+Savonlinna
+Yhteenveto: Opintojakso kuuluu pakollisena opintojaksona Kasvatus- ja koulutusalan johtaminen 25 op -kokonaisuuteen. Sisältö: Pedagoginen johtaminen, jaettu pedagoginen johtajuus, opettajajohtajuus, laadunhallinnan elementit, laatutekijät. Suoritustapa: Oppimateriaalien itsenäinen opiskelu ja oppimistehtävän tekeminen materiaaleja hyödyntäen.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Verkkomaksu suoritetaan ilmoittautumisen yhteydessä.
+Toteutus: UNKNOWN
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-10-11T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041214>)
 
 ### 40/100 — REVIEW — Tradenomi (AMK), Tietojenkäsittelyn tutkinto-ohjelma, päivätoteutus
 
@@ -19030,7 +22532,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041886>)
 
-### 40/100 — REVIEW — Yrittäjyyden ammattitutkinto, Tampere
+### 40/100 — REVIEW — Yrittäjyyden ammattitutkinto, Sammonkatu Tampere
 
 Tampereen seudun ammattiopisto Tredu
 Tampere
@@ -19142,6 +22644,118 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037439>)
+
+### 40/100 — REVIEW — Bachelor of Business Administration (BBA), Business Management, Enterprise Resource Planning, daytime studies / Kokkola
+
+Centria-ammattikorkeakoulu
+Kokkola
+Yhteenveto: Check this degree programme on our website ! Centria University of Applied Sciences offers a bachelor’s degree programme that focuses on enterprise resource planning, especially SAP software solutions. This programme is perfect for you, who want to study business management but also get specialised ERP expertise on top of that. The demand for ERP skilled employees is rising all the time, so now is a great time to get an education that meets the n
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; Tuition fee (9500€) is required. Tuition fees are charged from Bachelor’s or Master’s level students studying in languages other than Finnish or Swedish. Tuition fees will be charged from citizens of a country outside the European Union (EU) and the European Economic Area (EEA) or Switzerland. Read 
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003845>)
+
+### 40/100 — REVIEW — DOUBLE DEGREE_Bachelor of Business Administration, International Business, Lappeenranta, (students of partner universities)
+
+LAB-ammattikorkeakoulu
+Lappeenranta
+Yhteenveto: Double Degree application is only for the nominated degree students at  the partner universities of LAB University of Applied Sciences. You must  be nominated as a DD -student by your home university. Your study  progress at the home university and during the exchange period at LAB  will be checked. The Bachelor’s Degree Programme in International Business introduces you to the world of contemporary business in a modern, international learning en
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2026
+Hinta: lukuvuosimaksu: 8000.0 (lähteen summa; tarkista ehdot) ; Non-EU/EEA students are subject to tuition fees. The annual tuition fee  for students in Bachelor´s degree programmes is € 8 000 per year.  The Double Degree students can be granted a scholarship of 100% for the estimated studying time . This grant is based on the agreement between LAB and the stude
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-06-12T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000004340>)
+
+### 40/100 — REVIEW — DOUBLE DEGREE_Bachelor of Business Administration, International Business, Lahti (students of partner universities)
+
+LAB-ammattikorkeakoulu
+Lahti
+Yhteenveto: Double Degree application is only for the nominated degree students at  the partner universities of LAB University of Applied Sciences. You must  be nominated as a DD -student by your home university. Your study  progress at the home university and during the exchange period at LAB  will be checked. The Bachelor’s Degree Programme in International Business introduces you to the world of contemporary business in a modern, international learning en
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 8000.0 (lähteen summa; tarkista ehdot) ; Non-EU/EEA students are subject to tuition fees. The annual tuition fee  for students in Bachelor´s degree programmes is € 8 000 per year.  The Double Degree students can be granted a scholarship of 100% for the estimated studying time . This grant is based on the agreement between LAB and the stude
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000004344>)
+
+### 40/100 — REVIEW — Vocational Qualification in Business for youth
+
+Business College Helsinki
+Helsinki
+Yhteenveto: Vocational Qualification in Business for Youth A Business Studies graduate (Merkonomi) is a professional in the field of business. Our English-language programme provides students with insights not only into the domestic market but also into understanding international business. As a Business Studies graduate, your future career path could include roles in sales, international business, or office administration — or you may choose to become an en
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Syksy 2026
+Hinta: Maksuton ; The education is free of charge for those subject to compulsory education. The tuition fee is not charged to citizens of EU member states, Iceland, Liechtenstein, Norway or Switzerland. As of 1 August 2026, education is subject to a tuition fee for non-nationals of EU Member States, Iceland, Liechte
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: CLOSED
+Hakuaika päättyy: 2026-03-17T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036009>)
+
+### 40/100 — REVIEW — Liiketoiminnan perustutkinto, Urhea-linja 
+
+Perho Liiketalousopisto
+Helsinki
+Yhteenveto: Urheilijan ammatillinen koulutus Urheilijan ammatillinen koulutus on tarkoitettu sinulle, joka harjoittelet tavoitteellisesti ja haluat kehittyä urheilijana kansalliselle tai kansainväliselle huipputasolle. Saat meiltä vahvan pohjan jatko-opintoihin ja ammatillista osaamista liiketoimintaan – tai urallesi ammattiurheilijana. Meillä saat opiskella eri lajien urheilijoiden kanssa samassa ryhmässä ja pääset kuulemaan ja oppimaan huippu-urheilijataus
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: lukuvuosimaksu: 8200.0 (lähteen summa; tarkista ehdot) ; Lukuvuosimaksu on vuosittainen ja maksetaan ennen opintojen alkua. Lukuvuosimaksu koskeen vain EU ja ETA-maiden ulkopuolisia kansalaisia. Hakijan velvollisuus suorittaa lukuvuosimaksu arvioidaan tapauskohtaisesti oleskelulupastatuksen ja oppivelvollisuutta koskevien seikkojen perusteella tai tarvitt
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034824>)
 
 ### 35/100 — LOW — Open university: Introduction to Social and Public Policy, autumn 2026
 
