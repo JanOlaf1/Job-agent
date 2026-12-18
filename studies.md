@@ -8848,6 +8848,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000010189>)
 
+### 75/100 — STRONG — Tradenomi (AMK), Oikeustradenomi, verkkototeutus, Huittinen
+
+Satakunnan ammattikorkeakoulu
+Pori, Huittinen
+Yhteenveto: Tradenomiksi joustavasti verkossa: oikeustradenomi Oikeustradenomin verkkototeutuksessa voit kehittää ammatillista osaamistasi ja hyödyntää oppimaasi käytännön työelämässä. Opiskelu tapahtuu 100-prosenttisesti verkko-opiskeluna, joten se on mahdollista työssäkäynnin ohella. Oikeustradenomin opinnoissa perehdyt useisiin eri oikeudenaloihin sekä julkisoikeuden että yksityisoikeuden puolelta. Opinnot antavat valmiuksia työskennellä oikeudellista tie
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035384>)
+
 ### 70/100 — STRONG — Liiketalouden ylempi AMK-tutkinto, tietojenkäsittely, erillishaku aiemmin YAMK-opintoja suorittaneille
 
 Laurea-ammattikorkeakoulu
@@ -11552,6 +11575,53 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037959>)
 
+### 70/100 — STRONG — Tradenom (YH), företagsekonomi, Vasa
+
+Yrkeshögskolan Novia
+Vaasa
+Yhteenveto: Du kombinerar grundstudier och yrkesstudier för att få en bred förståelse för företagsekonomi. Samtidigt utvecklar du både teoretiska kunskaper och praktiska färdigheter inom bland annat: Affärskunnande Finansiella färdigheter Juridik Leadership Tools Kommunikation Ekonomiförvaltning Internationell handel Logistik Justitieförvaltning Under studierna bygger du en stark teoretisk bas som du får möjlighet att omsätta i praktiska projekt och samarbet
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027 ; Syksy 2026
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002742>)
+
+### 70/100 — STRONG — Liiketoiminnan ammattitutkinto
+
+Sasky oppisopimus- ja työelämäpalvelut
+Sastamala
+Yhteenveto: Liiketoiminta muuttuu nopeasti ja päiväntasaiselle osaamiselle on kysyntää. Liiketoiminnan ammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa liiketoiminnan tehtävissä. Opiskelija kehittää erityisesti asiakaslähtöistä liiketoimintaosaamista, viestintä- ja vuorovaikutusosaamista, kielitaitoa sekä talouteen liittyvää osaamista. Opiskelijalla karttuu myös taito käyttää tieto- ja viestintätekniikkaa t
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-04-19T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042733>)
+
 ### 65/100 — STRONG — Avoin yo: Tietojenkäsittelytieteen aineopintoja, lv. 2026-2027
 
 Itä-Suomen yliopisto
@@ -12833,6 +12903,31 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015750>)
+
+### 65/100 — STRONG — Mikroyrittäjyyden opintokokonaisuus 25 op
+
+Helsingin seudun kesäyliopisto
+Helsinki
+Yhteenveto: Tämä verkkokoulutuskokonaisuus tarjoaa mahdollisuuden ratkoa mikroyritysten käytännön haasteita, kehittää oman tai case-yritysten liiketoimintaa sekä kehittää omaa osaamispääomaa. Kokonaisuus antaa tietoa mikroyrittäjyydestä joustavasti, uusimman tutkimustiedon pohjalta. Opinnot suoritetaan verkko-opintoina. Kaikki kurssitehtävät ovat käytännöllisiä harjoituksia tai kehittämisprojekteja. Kursseilla saa ymmärryksen mikroyritysten menestyksen estei
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 25.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 210.0 (lähteen summa; tarkista ehdot)
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2025-09-01T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000023711>)
 
 ### 60/100 — REVIEW — Avoin yo: Johdatus tietojenkäsittelytieteisiin, syksy 2026
 
@@ -18465,6 +18560,52 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034827>)
 
+### 60/100 — REVIEW — Tradenomi (AMK), Ostot ja hankinnat, päivätoteutus, Rauma
+
+Satakunnan ammattikorkeakoulu
+Rauma
+Yhteenveto: Aloita urasi hankintatoimen maailmassa – löydä oma polkusi asiantuntijaksi Haluatko opiskella alaa, jossa yhdistyvät liiketoiminta, yhteistyötaidot ja vaikuttavat päätökset? Ostot ja hankinnat tutkinto-ohjelma tarjoaa modernin ja joustavan tavan kasvaa yritysten ja organisaatioiden tulevaisuuden osaajaksi. Menestyvä liiketoiminta perustuu harkittuun ostamiseen, tehokkaaseen toimitusketjun hallintaan ja vahvoihin kumppanuuksiin. Ostot ja hankinta 
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035202>)
+
+### 60/100 — REVIEW — Avoin yo, Johtamisen ja johtajuuden perusteet
+
+Jyväskylän yliopisto
+Jyväskylä
+Yhteenveto: Tarkat tiedot opintojaksosta, sen suoritustavoista ja aikataulusta löydät JYU avoimen yliopiston verkkosivuilta . Sisältö johtamisen ja johtajuuden peruskäsitteet johtamisajattelu, johtajuus- ja organisaatioteoriat strateginen johtaminen organisaatiorakenteet henkilöstöjohtaminen arvot ja organisaatiokulttuuri vastuullinen liiketoiminta ja eettinen johtaminen johtamistyö johtamisen ajankohtaisia teemoja Opintojaksolla käsitellään vastuullista joh
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Opintojen hinta on pääsääntöisesti 20 euroa/opintopiste.
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015684>)
+
 ### 55/100 — REVIEW — Tietojenkäsittelytieteen maisteriohjelma, filosofian maisteri (2 v), kevät 2027
 
 Jyväskylän yliopisto
@@ -20241,6 +20382,30 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002353>)
 
+### 55/100 — REVIEW — Tradenomi (AMK), Liiketalouden tutkinto-ohjelma, oikeustradenomi, monimuotototeutus
+
+Tampereen ammattikorkeakoulu
+Tampere
+Yhteenveto: Matkalla juridiikan ja liiketalouden osaajaksi Haluatko uran, jossa laki ja liiketoiminta kohtaavat? Oikeustradenomina opit soveltamaan lainsäädäntöä käytännössä ja ratkaisemaan oikeudellisia kysymyksiä. Tule rakentamaan osaamista, jolla on merkitystä. Oikeustradenomikoulutus tarjoaa vahvan ja monipuolisen osaamisen työelämän kannalta keskeisillä oikeudenaloilla sekä harjaannuttaa tiedon hakemiseen ja kriittiseen tarkasteluun. Oikeustradenomi osa
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-10-30T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017071>)
+
 ### 50/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, polkuopinnot
 
 Turun ammattikorkeakoulu
@@ -20607,6 +20772,28 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041384>)
+
+### 50/100 — REVIEW — Maantieteen kandiohjelma, syksy 2027
+
+Helsingin yliopisto
+Helsinki
+Yhteenveto: Maantieteessä yhdistyvät luonnontieteet, yhteiskuntatieteet ja menetelmäosaaminen. Tutkit, miten ilmastonmuutos vaikuttaa ekosysteemeihin, miten kaupungit kasvavat ja eriytyvät sekä miten paikkatieto auttaa ratkomaan ympäristökysymyksiä. Opit keräämään, analysoimaan ja visualisoimaan alueellista tietoa kenttätyössä ja digitaalisissa työvälineissä. Geoinformatiikka, kaukokartoitus ja kartografia ovat osa arkea heti ensimmäisestä vuodesta lähtien. 
+Koulutustyyppi: UNIVERSITY DEGREE
+Laajuus: 300.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041376>)
 
 ### 45/100 — REVIEW — Kauppatieteet: Tietojärjestelmätiede (avoin yliopisto-opetus)
 

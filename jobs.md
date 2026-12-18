@@ -1,44 +1,83 @@
 # JOB AGENT
 
-Haku: 2026-12-17T21:43+02:00
+Haku: 2026-12-18T14:04+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 2 uutta sopivaa työpaikkaa.
+Sinulle on 6 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 2
-Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 89
-Vahvat: 2 | Harkitse: 0
+Uusia sopivia työpaikkoja: 6
+Tällä ajolla luettuja hakutuloksia: 205 | Lähetysrajan täyttäviä työpaikkoja: 90
+Vahvat: 5 | Harkitse: 1
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 75/100 — STRONG — Trustworthy AI Specialist
+### 90/100 — STRONG — Ratkaisuarkkitehtejä finanssitoimialan uudistushankkeisiin
 
-CSC - Tieteen tietotekniikan keskus Oy
-Espoo, FI
-Julkaistu: 2026-12-17
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Advise on AI and data risk assessments, compliance, and complex customer cases. Develop AI governance guidance, knowledge resources, and training with expert teams. Collaborate with European and national stakeholders on trustworthy and sustainable AI. Bring expertise in AI regulation, such as the EU AI Act and GDPR, and strong communication skills. Tämä tiivistelmä on luotu tekoälyn avulla. Are you interested i
-Hakuaika päättyy: 2027-02-15
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haemme kokeneita ratkaisuarkkitehtejä uudistamaan finanssialan asiakkaiden teknologiaa ja palveluita. Suunnittelet liiketoimintatarpeisiin sopivia ratkaisuja ja johdat niiden käytännön toteutusta. Tehtävässä tarvitaan kokemusta ratkaisuarkkitehtuurista, tekoälystä, pilvipalveluista ja sovelluskehityksestä. Työpaikka sijaitsee Helsingissä, ja työskentely tapahtuu joustavasti hybridimallilla. Tämä tiivistelmä on 
+Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/trustworthy-ai-specialist-2820087>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ratkaisuarkkitehteja-finanssitoimialan-uudistushankkeisiin-2820669>)
 
-### 75/100 — STRONG — Ratkaisumyyntipäällikkö (Solution Sales Manager), Eltel | Vantaa, Espoo tai Tampere
+### 80/100 — STRONG — Data Engineer, Energy
 
-Eltel
-Vantaa, FI, Espoo, Tampere, Uusimaa, Pirkanmaa
-Julkaistu: 2026-12-17
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Ratkaisumyyntipäällikkö kasvattaa Eltelin sähköautojen latausratkaisujen ja energiavarastojen liiketoimintaa. Vastaat uusien B2B-asiakkaiden hankinnasta, teknisten ratkaisujen myynnistä ja sopimusneuvotteluista. Tehtävä edellyttää B2B-ratkaisumyynnin ja uusasiakashankinnan kokemusta sekä sujuvaa suomen ja englannin taitoa. Työ sijaitsee Vantaalla, Espoossa tai Tampereella, ja palkka huomioi osaamisesi sekä myyn
-Hakuaika päättyy: 2027-02-15
+UPM
+Helsinki, Uusimaa, FI, Tampere
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Develop and maintain data pipelines, integrations, and models for UPM Energy’s market operations and analytics. Build reliable data solutions using dbt, Snowflake, Databricks, Python, and SQL. Bring data engineering experience, dbt skills, and knowledge of cloud platforms and modern development practices. Join UPM Energy’s Digital Solutions team in Helsinki or Tampere, Finland. Tämä tiivistelmä on luotu tekoäly
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +10 teknologia: python
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-engineer-energy-2820671>)
+
+### 75/100 — STRONG — Account Manager, Paulig (Pääkaupunkiseutu & Itä-Suomi)
+
+Scoutria Oy
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Pauligilla uskomme, että jokaisen aterian, kupin ja hetken tulisi olla täynnä makua ja että rohkeat ideat voivat tehdä maailmasta maukkaamman ja kestävämmän paikan. Ikonisten brändien talona voimme vaikuttaa laajasti ja luoda uramahdollisuuksia, joissa työllä on todellista merkitystä. Etsimme nyt Account Manageria liittymään ammattitaitoiseen Retail-myyntitiimiimme ja auttamaan meitä rakentamaan ruokien ja juomien tulevaisuutta. Työskentelet kent
+Hakuaika päättyy: 2026-12-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- ? pyytää 2 vuotta kokemusta; tarkista vaadittu ala
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/account-manager-paulig-paakaupunkiseutu-ita-suomi-2820260>)
+
+### 75/100 — STRONG — Kaksikielinen (suomi–ruotsi) turvapalvelumyyjä PK-seudulle
+
+Sector Alarm
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Haluaisitko hyödyntää sosiaalista luonnettasi tapaamalla päivittäin uusia ihmisiä? Oletko sinnikäs ja motivoitunut kehittämään itseäsi jatkuvasti? Sytytkö siitä, että voit itse vaikuttaa palkkatasoosi ja innostut erilaisista kilpailuista? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! Merkityksellistä myyntityötä tarjolla Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen työsuhteeseen osaksi kannu
+Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -47,276 +86,53 @@ Miksi / huomioitavaa:
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ratkaisumyyntipaallikko-solution-sales-manager-eltel-vantaa-espoo-tai-tampere-2820080>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kaksikielinen-suomi-ruotsi-turvapalvelumyyja-pk-seudulle-2820564>)
 
-## KOULUTUKSET — 20 UUTTA / MUUTTUNUTTA
+### 75/100 — STRONG — Automation Specialist, Uusimaa
 
-### 85/100 — STRONG — Tradenomi (AMK), liiketalous, oikeustradenomin koulutus, erillisvalinnat
-
-Laurea-ammattikorkeakoulu
-Espoo, Hyvinkää
-Yhteenveto: Onko sinulla jo suoritettuja AMK-opintoja? Erillisvalinnat on suunnattu hakijoille, jotka ovat suorittaneet avoimessa AMK:ssa 60 opintopistettä, hakevat siirtohaussa tai joiden tutkintoon johtavat korkeakouluopinnot ovat keskeytyneet 160 opintopisteen jälkeen. Laurea-ammattikorkeakoulun yhteistyösopimuksella toisen asteen oppilaitoksen kanssa sovitut väyläopiskelijat hakevat tutkinto-opiskelijoiksi Laureaan avoimen AMK:n opintoja suorittaneiden e
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-04-18T23:59
-Lähteet: Opintopolku
+Organisaatio tuntematon
+Uusimaa
+Yhteenveto: About the role You will be responsible for the on-site testing and commissioning of building automation systems. You won’t be working alone—each site has an established team of automation professionals, and you will receive a structured onboarding period at the start to get up to speed. Please note that this is an active, hands-on field role rather than a desk job. Sites are located in Espoo, Kirkkonummi and Vihti. We are looking for Relevant Exp
+Lähteet: Academic Work
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? pyytää 2 vuotta kokemusta; tarkista vaadittu ala
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001722>)
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/automation-specialist-uusimaa/MLPNXX>)
 
-### 85/100 — STRONG — Tradenomi (AMK), hevosalan liiketoiminta
+### 60/100 — REVIEW — Lead arkkitehti finanssitoimialan uudistushankkeisiin
 
-Hämeen ammattikorkeakoulu
-Forssa
-Yhteenveto: Laukkaa liiketalouden ammattilaiseksi! Yhdistä liiketoiminnan osaaminen hevosalaan. Ainutlaatuisessa hevosalan liiketoiminnan koulutuksessa voit opiskella liiketaloutta hevosalan toimintaympäristössä. Meillä opiskelu on yhteistyötä työelämän kanssa – aidot, yrityksiltä ja organisaatioilta saadut projektit tarjoavat sinulle mahdollisuuden oppia käytännössä esimerkiksi liiketoiminnan kehittämistä. Hevosala on suuri työllistäjä, joka tarjoaa paljon 
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T15:00
-Lähteet: Opintopolku
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat finanssialan asiakkaiden vaativia muutos- ja kehityshankkeita ratkaisuarkkitehtina. Muunnat liiketoiminnan tarpeet teknisiksi kokonaisratkaisuiksi ja ohjaat arkkitehtuurivalintoja. Tehtävä edellyttää vahvaa kokemusta finanssialasta, pilviratkaisuista, tekoälystä ja konsultoinnista. Työ sijaitsee Helsingissä hybridimallilla, ja haku päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn avulla. Lead arkkite
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+- ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002230>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/lead-arkkitehti-finanssitoimialan-uudistushankkeisiin-2820670>)
 
-### 85/100 — STRONG — Tradenomi (AMK), liiketalous
+## KOULUTUKSET — 3 UUTTA / MUUTTUNUTTA
 
-Hämeen ammattikorkeakoulu
-Hämeenlinna
-Yhteenveto: Tradenomille bisnesmaailma on täynnä mahdollisuuksia. Liiketalouden koulutus avaa ovia tulevaan! Liike-elämä tarvitsee dynaamisia tekijöitä, me koulutamme heitä. Meillä opiskelet käytännönläheisesti yhteistyössä oikeiden yritysten ja organisaatioiden kanssa. Opit liiketalouden keskeisiä asioita, kuten esimerkiksi markkinointia, taloushallintoa ja liiketoiminnan suunnittelua. Erilaisissa projekteissa pääset hiomaan yhteistyötaitojasi ja samalla si
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002585>)
-
-### 85/100 — STRONG — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko opinnot, jotka antavat sinulle vapauden rakentaa omaa tulevaisuuttasi ja urapolkuasi joustavasti? Liiketalouden monimuoto-opinnoissa voit opiskella etänä tai työn ohessa – ja silti hankkia vahvan osaamispohjan talouden, markkinoinnin ja johtamisen aloilta. Liiketalous on ala, joka kulkee mukana kaikkialla. Se on jokaisen toimialan olemassaolon ja kehityksen mahdollistava peruskivi, jonka merkityksellisyys korostuu entisestään alati muutt
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
-
-### 85/100 — STRONG — Erillishaut Lapin AMK, Tradenomi (AMK), liiketalous, Siirtohaku ja Avoimen AMKin ja/tai muilla opinnoilla tutkinto-opiskelijaksi
-
-Lapin ammattikorkeakoulu
-Rovaniemi
-Yhteenveto: Avoimen AMKin ja/tai muilla opinnoilla Hakuaika on 1.6. - 30.11., kun aloittaa opiskelun syyslukukaudella. Hakuaika on 1.12. - 31.5., kun aloittaa opiskelun kevätlukukaudella. Siirtohaku Hakuajat 1.-15.5. ja 1.-15.11. Lisää tietoa löytyy täältä .
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005542>)
-
-### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Datasta tekoälyyn, verkko-opinnot, Helsinki
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko sinä olla mukana kehittämässä tulevaisuuden teknologiaa, tuotteita, palveluita tai liiketoimintaa tekoälyn ympärille? Kenties sinua kiinnostaa, miten parannamme ihmisten elämää parempien palvelujen kautta? Tekoälyllä tarkoitetaan ohjelmistoja ja järjestelmiä, jotka kykenevät oppimaan, toimimaan ja tekemään päätöksiä ihmisälyä mukaillen. Tekoälyn avulla laitteet, ohjelmat ja järjestelmät voivat toimia tilanteen mukaisesti järkevällä taval
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005689>)
-
-### 85/100 — STRONG — Tradenomi (AMK), Pk-yrittäjyys, verkkopainotteinen monimuotototeutus
-
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: SEAMKin Pk-yrittäjyyden tutkinto-ohjelma antaa valmiudet yritystoiminnan johtamiseen ja kehittämiseen. Opiskelija perehtyy liiketoiminnan eri osa-alueisiin, kuten liiketoimintasuunnitteluun, johtamiseen, markkinointiin, tuotantotalouteen, taloushallintoon, yritysjuridiikkaan ja kansainväliseen liiketoimintaan. Liiketoimintaosaamisen soveltamisen käytäntöön liittyy myös viestinnän, tietojenkäsittelyn, projektisuunnittelun ja kielten osaamista, joi
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto, Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-18T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008374>)
-
-### 85/100 — STRONG — Insinööri (AMK), tieto- ja viestintätekniikka, kiertotalous
-
-Hämeen ammattikorkeakoulu
-Forssa
-Yhteenveto: Laita hyvä kiertämään! Luo kestävä huominen teknologian avulla. ICT-alan insinöörikoulutuksessa opit data-analytiikkaa, esineiden internetiä ja älykästä teknologiaa, joilla luot kestävän kehityksen tuotteita ja palveluita. Kestävällä teknologialla voit vaikuttaa ratkaisevasti ilmastonmuutoksen torjuntaan parantamalla ihmisten hyvinvointia ja hyödyntämällä luonnonvaroja vastuullisesti.
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000020521>)
-
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous, oikeustradenomin koulutus, monimuotototeutus
-
-Laurea-ammattikorkeakoulu
-Espoo, Hyvinkää
-Yhteenveto: Oikeustradenomin koulutus sopii sinulle, joka haluat yhdistää liiketalouden osaamisen ja oikeudellisen asiantuntijuuden. Koulutus on suunniteltu yhteistyössä oikeusministeriön kanssa. Valmistuttuasi uramahdollisuudet ovat monipuoliset uramahdollisuudet niin yksityisellä kuin julkisellakin sektorilla: mm. yritykset ja oikeuslaitos tarvitsevat osaajia, jotka ymmärtävät toimialaa sääntelevää lainsäädäntöä sekä liiketaloutta. Mitä oikeustradenomi tek
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000449>)
-
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous ja logistiikka, verkko-opinnot
-
-LAB-ammattikorkeakoulu
-Lahti
-Yhteenveto: LAB-ammattikorkeakoulun liiketalouden ja logistiikan opinnoissa valmistut ammattilaiseksi, jolle ongelmien ratkaiseminen, haasteisiin vastaaminen ja työelämän uudistaminen ovat innostavaa arkea. Liiketalouden ja logistiikan koulutus sopii sinulle, mikäli työskentelet jo alalla ja haluat kehittää osaamistasi ja uramahdollisuuksiasi opiskellen joustavasti ja käytännönläheisesti, yhdistäen opiskelun ja työnteon. Kevään yhteishaussa koulutukseen hake
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002685>)
-
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous, verkko-opinnot
-
-LAB-ammattikorkeakoulu
-Lahti
-Yhteenveto: LAB-ammattikorkeakoulun liiketalouden opinnoissa valmistut ammattilaiseksi, jolle ongelmien ratkaiseminen, haasteisiin vastaaminen ja työelämän uudistaminen ovat innostavaa arkea. Monipuolista osaamista Tradenomin opinnot antavat sinulle kattavan kuvan liiketoimintaosaamisesta käytännössä. Täydentävän osaamisen opinnot antavat sinulle mahdollisuuden rakentaa juuri sinulle sopivan osaamispaletin. Joustavasti juuri sinun näköiseksesi osaajaksi Jous
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002856>)
-
-### 75/100 — STRONG — Tradenomi (AMK), Liiketalous, Yrittäjän tutkinto-ohjelma, verkkototeutus, Pori
+### 75/100 — STRONG — Tradenomi (AMK), Oikeustradenomi, verkkototeutus, Huittinen
 
 Satakunnan ammattikorkeakoulu
-Pori
-Yhteenveto: Yrittäjyysosaamista joustavasti tulevaisuuden työelämää varten Video: O piskelijamme Maijun ajatuksia opiskelusta yrittäjän tutkinto-ohjelmassa Yrittäjän tutkinto-ohjelmassa opiskelee yrittäjiä, yrittäjiksi aikovia ja tulevaisuuden työelämän osaajia. Yrittäjän tutkinto on erinomainen yleistutkinto liiketoimintaosaamisen hankkimiseen. Tutkinto-ohjelman opiskelu tapahtuu kokonaan verkossa. Osaan opintojaksototeutuksista sisältyy verkossa pidettäviä
+Pori, Huittinen
+Yhteenveto: Tradenomiksi joustavasti verkossa: oikeustradenomi Oikeustradenomin verkkototeutuksessa voit kehittää ammatillista osaamistasi ja hyödyntää oppimaasi käytännön työelämässä. Opiskelu tapahtuu 100-prosenttisesti verkko-opiskeluna, joten se on mahdollista työssäkäynnin ohella. Oikeustradenomin opinnoissa perehdyt useisiin eri oikeudenaloihin sekä julkisoikeuden että yksityisoikeuden puolelta. Opinnot antavat valmiuksia työskennellä oikeudellista tie
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027 ; Kevät 2027
@@ -333,113 +149,21 @@ Miksi / huomioitavaa:
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003324>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035384>)
 
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous, digitaalinen markkinointi, verkko-opetus
+### 70/100 — STRONG — Tradenom (YH), företagsekonomi, Vasa
 
-Lapin ammattikorkeakoulu
-Tornio
-Yhteenveto: Tule opiskelemaan luovaa ja data-ohjautuvaa digitaalista markkinointia opiskelijoiden arvostamassa koulutuksessa! Haluatko kehittyä monipuoliseksi digitaalisen markkinoinnin asiantuntijaksi, joka hallitsee sekä luovan sisällöntuotannon että dataohjautuvan markkinoinnin työkalut? Tule opiskelemaan alalle, jossa yhdistyvät strateginen ajattelu, teknologia ja asiakasymmärrys – ja jossa osaamiselle on kysyntää! Lapin AMKin liiketalouden koulutuksessa
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003554>)
-
-### 75/100 — STRONG — Tradenomi AMK, kansainvälinen kauppa, verkkototeutus
-
-Vaasan ammattikorkeakoulu
+Yrkeshögskolan Novia
 Vaasa
-Yhteenveto: Liiketalouden koulutus antaa tietoja ja taitoja erilaisiin vaativiin yksityisen ja julkisen sektorin asiantuntija- ja esimiestehtäviin sekä yrittäjyyteen. Yhteistyö työelämän kanssa on tiivistä: yrityksiltä saatuja käytännön toimeksiantoja ratkotaan tehtävien ja projektitöiden avulla. Opiskelussa painotetaan myös kokonaisvaltaista ajattelutapaa ja itsenäistä työskentelyä. Monimuotototeutuksessa opintoja suoritetaan sekä itsenäisesti että ryhmässä
+Yhteenveto: Du kombinerar grundstudier och yrkesstudier för att få en bred förståelse för företagsekonomi. Samtidigt utvecklar du både teoretiska kunskaper och praktiska färdigheter inom bland annat: Affärskunnande Finansiella färdigheter Juridik Leadership Tools Kommunikation Ekonomiförvaltning Internationell handel Logistik Justitieförvaltning Under studierna bygger du en stark teoretisk bas som du får möjlighet att omsätta i praktiska projekt och samarbet
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000010189>)
-
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous, verkkototeutus
-
-Oulun ammattikorkeakoulu
-Oulu
-Yhteenveto: Oamkin, Savonian ja Jamkin yhdessä rakentama liiketalouden ammattikorkeakoulututkinto mahdollistaa sinulle ajantasaisen ja monipuolisen koulutuksessa. Koulutuksessa pääset hyödyntämään kolmen korkeakoulun laajaa verkostoa, saat enemmän valinnan vaihtoehtoja opiskeluun sekä rakennat suhteita valtakunnallisesti. Koulutus suoritetaan verkossa modernein pedagogisin ratkaisuin. Koulutuksemme antaa sinulle kattavat tiedot ja hyvät valmiudet urallesi mo
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000024851>)
-
-### 75/100 — STRONG — Tradenomi (AMK), liiketalous, verkkototeutus, kevään 2027 haku
-
-Jyväskylän ammattikorkeakoulu
-Jyväskylä
-Yhteenveto: Liiketalouden monipuolinen toimintakenttä haltuun – verkossa opiskellen Tradenomiopinnot ovat monipuoliset ja käytännönläheiset. Koulutuksesta saat laajan osaamisen liiketalouden alalle. Verkkototeutuksessa voit suuntautua esihenkilötyöhön , digitaaliseen liiketoimintaan tai talousosaamiseen . Opinnot toteutetaan kokonaan verkossa. Opiskelu onnistuu mainiosti asuinpaikasta riippumatta, ja opinnot voi suorittaa työn ohessa. Tutkinto-ohjelman toteu
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041822>)
-
-### 70/100 — STRONG — Tradenomi (AMK), liiketalous, päiväopinnot
-
-Metropolia Ammattikorkeakoulu
-Helsinki, Vantaa
-Yhteenveto: Liiketalouden tutkinto-ohjelmasta voi valmistua tradenomiksi joko päivätoteutuksesta, monimuotototeutuksesta tai verkkototeutuksesta. Liiketalouden tradenomin tutkinnon laajuus on 210 op. Liiketalouden tradenomin opinnot päivätoteutuksena ovat kokopäiväopiskelua klo 8-17 välisenä aikana. Opiskelu edellyttää usein läsnäoloa opiskelijaryhmässä ja sisältää yhdessä oppimisen ja ryhmätyöskentelyn lisäksi myös itsenäistä työskentelyä ja digitaalisten o
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
+Ajankohta: Kevät 2027 ; Syksy 2027 ; Syksy 2026
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
-Hakuaika päättyy: 2027-04-30T15:00
+Hakuaika päättyy: 2027-02-28T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -448,21 +172,21 @@ Miksi / huomioitavaa:
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002867>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002742>)
 
-### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
+### 70/100 — STRONG — Liiketoiminnan ammattitutkinto
 
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haaveiletko merkityksellisestä ja monipuolisesta urasta Suomessa tai kansainvälisillä työmarkkinoilla? Tarvitsetko tulevassa työssäsi tiimien ja työryhmien johtamistaitoja? Haluatko oppia luovimaan jatkuvasti muuttuvissa talouden virtauksissa tai saada aikaan liiketoiminnan kasvua vaikuttavalla markkinoinnilla ja viestinnällä? Liiketalous ei ole vain yksi ala. Se on jokaisen alan olemassaolon ja kehityksen mahdollistavan talouden päätyökalu, jonk
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta
+Sasky oppisopimus- ja työelämäpalvelut
+Sastamala
+Yhteenveto: Liiketoiminta muuttuu nopeasti ja päiväntasaiselle osaamiselle on kysyntää. Liiketoiminnan ammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa liiketoiminnan tehtävissä. Opiskelija kehittää erityisesti asiakaslähtöistä liiketoimintaosaamista, viestintä- ja vuorovaikutusosaamista, kielitaitoa sekä talouteen liittyvää osaamista. Opiskelijalla karttuu myös taito käyttää tieto- ja viestintätekniikkaa t
+Koulutustyyppi: VOCATIONAL
+Laajuus: 150 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-04-19T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -470,54 +194,9 @@ Miksi / huomioitavaa:
 - +20 rakentaa IT/liiketalous-taustalle
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
-
-### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
-
-### 70/100 — STRONG — Bachelor of Engineering, Information and Communication Technology, Circular Economy, full-time studies
-
-Hämeen ammattikorkeakoulu
-Forssa
-Yhteenveto: What goes around, comes around! Create a sustainable tomorrow with technology. Combine ICT engineering and circular economy in our degree programme, where you will learn about data-analytics, the Internet of Things and smart technologies that you can use to create sustainable products and services of the future. With sustainable technology, you can have a critical impact on preventing climate change by utilising natural resources responsibly for 
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026 ; Syksy 2027
-Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship o
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Harkinnanvaraisuus tai erivapaus
-Haku: OPEN
-Hakuaika päättyy: 2027-05-14T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000020520>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042733>)
 
 
 Lähteiden ongelmat:
@@ -528,9 +207,9 @@ Lähteiden ongelmat:
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
 
 Työmarkkinan havainnot:
-- Power BI mainittiin 7 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
 - Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
-- SQL mainittiin 4 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -4058,6 +3737,28 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 90/100 — STRONG — Ratkaisuarkkitehtejä finanssitoimialan uudistushankkeisiin
+
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haemme kokeneita ratkaisuarkkitehtejä uudistamaan finanssialan asiakkaiden teknologiaa ja palveluita. Suunnittelet liiketoimintatarpeisiin sopivia ratkaisuja ja johdat niiden käytännön toteutusta. Tehtävässä tarvitaan kokemusta ratkaisuarkkitehtuurista, tekoälystä, pilvipalveluista ja sovelluskehityksestä. Työpaikka sijaitsee Helsingissä, ja työskentely tapahtuu joustavasti hybridimallilla. Tämä tiivistelmä on 
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ratkaisuarkkitehteja-finanssitoimialan-uudistushankkeisiin-2820669>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 85/100 — STRONG — Junior Software Test Engineer, Vaisala, Vantaa
 
 Vaisala Oyj
@@ -5010,6 +4711,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-team-leader-trainee-myynnin-esihenkiloharjoittelija-l-harjoittelu-l-oppisopimus-1>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Data Engineer, Energy
+
+UPM
+Helsinki, Uusimaa, FI, Tampere
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Develop and maintain data pipelines, integrations, and models for UPM Energy’s market operations and analytics. Build reliable data solutions using dbt, Snowflake, Databricks, Python, and SQL. Bring data engineering experience, dbt skills, and knowledge of cloud platforms and modern development practices. Join UPM Energy’s Digital Solutions team in Helsinki or Tampere, Finland. Tämä tiivistelmä on luotu tekoäly
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +10 teknologia: python
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-engineer-energy-2820671>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9008,7 +8730,7 @@ Muistiinpanot:
 
 Airwave Oy
 Vantaa, FI
-Julkaistu: 2026-12-11
+Julkaistu: 2026-12-18
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Airwave etsii myynti-insinööriä Midean kaupallisten lämmitys- ja jäähdytysratkaisujen projektimyyntiin Suomessa. Vastaat uusasiakashankinnasta, asiakassuhteista ja myyntiprosessista alusta kaupan päättämiseen. Tehtävässä tarvitaan B2B- tai teknisen myynnin kokemusta, LVI-ymmärrystä sekä sujuvaa suomen ja englannin taitoa. Työ on vakituinen ja kokoaikainen, sisältää joustavan hybridityömallin ja tarjoaa kilpailu
 Hakuaika päättyy: 2027-01-26
 Lähteet: Jobly
@@ -10103,6 +9825,64 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ratkaisumyyntipaallikko-solution-sales-manager-eltel-vantaa-espoo-tai-tampere-2820080>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Kaksikielinen (suomi–ruotsi) turvapalvelumyyjä PK-seudulle
+
+Sector Alarm
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Haluaisitko hyödyntää sosiaalista luonnettasi tapaamalla päivittäin uusia ihmisiä? Oletko sinnikäs ja motivoitunut kehittämään itseäsi jatkuvasti? Sytytkö siitä, että voit itse vaikuttaa palkkatasoosi ja innostut erilaisista kilpailuista? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! Merkityksellistä myyntityötä tarjolla Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen työsuhteeseen osaksi kannu
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kaksikielinen-suomi-ruotsi-turvapalvelumyyja-pk-seudulle-2820564>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Account Manager, Paulig (Pääkaupunkiseutu & Itä-Suomi)
+
+Scoutria Oy
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Pauligilla uskomme, että jokaisen aterian, kupin ja hetken tulisi olla täynnä makua ja että rohkeat ideat voivat tehdä maailmasta maukkaamman ja kestävämmän paikan. Ikonisten brändien talona voimme vaikuttaa laajasti ja luoda uramahdollisuuksia, joissa työllä on todellista merkitystä. Etsimme nyt Account Manageria liittymään ammattitaitoiseen Retail-myyntitiimiimme ja auttamaan meitä rakentamaan ruokien ja juomien tulevaisuutta. Työskentelet kent
+Hakuaika päättyy: 2026-12-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- ? pyytää 2 vuotta kokemusta; tarkista vaadittu ala
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/account-manager-paulig-paakaupunkiseutu-ita-suomi-2820260>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Automation Specialist, Uusimaa
+
+Organisaatio tuntematon
+Uusimaa
+Yhteenveto: About the role You will be responsible for the on-site testing and commissioning of building automation systems. You won’t be working alone—each site has an established team of automation professionals, and you will receive a structured onboarding period at the start to get up to speed. Please note that this is an active, hands-on field role rather than a desk job. Sites are located in Espoo, Kirkkonummi and Vihti. We are looking for Relevant Exp
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? pyytää 2 vuotta kokemusta; tarkista vaadittu ala
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/automation-specialist-uusimaa/MLPNXX>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11507,7 +11287,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-11
+Julkaistu: 2026-12-18
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support Bluefors’ core business applications, especially the Windchill PLM system, and help meet service-level agreements. Manage user access and licenses, resolve support tickets, perform routine maintenance, and assist with integration testing. Applicants should have relevant IT studies, basic service or access management knowledge, and strong English communication skills. This flexible hybrid part-time role 
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -12083,7 +11863,7 @@ Muistiinpanot:
 
 UPM
 Tampere, FI, Helsinki, Uusimaa
-Julkaistu: 2026-12-11
+Julkaistu: 2026-12-18
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead UPM’s global IAM services, including workforce IAM, PAM, CIAM, and access management. Own service lifecycle, costs, business value, stakeholder demand, and development priorities. Advance secure, user-focused access management, leveraging SailPoint, automation, and AI. Bring senior IAM service-management experience and apply by January 10, 2027, for the Tampere or Helsinki office. Tämä tiivistelmä on luotu
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -12144,6 +11924,29 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/senior-consultant-business-central-2818489>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 60/100 — REVIEW — Lead arkkitehti finanssitoimialan uudistushankkeisiin
+
+CGI Suomi Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat finanssialan asiakkaiden vaativia muutos- ja kehityshankkeita ratkaisuarkkitehtina. Muunnat liiketoiminnan tarpeet teknisiksi kokonaisratkaisuiksi ja ohjaat arkkitehtuurivalintoja. Tehtävä edellyttää vahvaa kokemusta finanssialasta, pilviratkaisuista, tekoälystä ja konsultoinnista. Työ sijaitsee Helsingissä hybridimallilla, ja haku päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn avulla. Lead arkkite
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+- ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/lead-arkkitehti-finanssitoimialan-uudistushankkeisiin-2820670>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -15412,6 +15215,26 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 50/100 — REVIEW — Pilviarkkitehti Tietohallinto
+
+HUS
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: HUS hakee vakituiseen työsuhteeseen pilviarkkitehtiä Data, AI ja digipalvelut -vastuualueelle rakentamaan Azure-pohjaisia ratkaisuja hoidon, tutkimuksen ja tiedolla johtamisen tueksi. Tehtäviisi kuuluu pilviarkkitehtuurin suunnittelu ja kehittäminen (ensisijaisesti Azure), pilvipalveluiden käyttöönoton tuki, tietoturva- ja regulaation huomioiminen sekä DevOps- ja automaatiokäytäntöjen edistäminen. Tehtävä edell
+Hakuaika päättyy: 2027-02-16
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/pilviarkkitehti-tietohallinto-2719789>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 48/100 —  — Software Engineer, Aiven Context
 
 Organisaatio tuntematon
@@ -16303,10 +16126,10 @@ Muistiinpanot:
 ### 45/100 — REVIEW — Global Head of AI, Data and Martech
 
 Nokia
-Espoo, FI, Dallas, Texas, US, Noida, Uttar Pradesh, IN
-Julkaistu: 2026-12-11
+Espoo, FI, Dallas, Texas, US, Budapest, HU, Noida, Uttar Pradesh, IN
+Julkaistu: 2026-12-18
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead Nokia GMC’s global transformation through an integrated martech platform estate and AI-enabled operations. Set technology and AI strategies, roadmaps, governance, investments, and platform lifecycle decisions. Drive responsible AI, data protection, adoption, and measurable business value across global teams. Bring senior global transformation leadership, deep martech expertise, and experience taking genera
-Hakuaika päättyy: 2027-02-09
+Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -17754,7 +17577,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-11
+Julkaistu: 2026-12-18
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: You will maintain, support, and develop web applications, e-learning systems, and content-authoring platforms built on Microsoft Azure. The role requires working across the stack including frontend (TypeScript/JavaScript), backend (C#/.NET), databases, Linux VMs, Azure services, and CI/CD pipelines. You will join a small, low-hierarchy agile team in Helsinki with learning opportunities, diverse client projects,
 Hakuaika päättyy: 2027-01-19
 Lähteet: Jobly
@@ -18478,6 +18301,27 @@ Miksi / huomioitavaa:
 - -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ai-developer-2819459>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 35/100 — LOW — Osa-aikainen myyjä Helsinkiin
+
+Sector Alarm
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Haluaisitko työskennellä yrityksessä, jossa parhaimmat myyjät lennätetään kaksi kertaa vuodessa ulkomaanmatkalle? Sytytkö ihmisten kohtaamisesta ja itsesi haastamisesta? Haluatko vaikuttaa suoraan omaan palkkaasi? Mahtavaa, tervetuloa myyjäksi meidän jengiin! Tarjolla osa-aikaista myyntityötä Etsimme nyt myyjiä vakituiseen työsuhteeseen. Työ on liikkuvaa myyntityötä, ja pääset samalla nautiskelemaan raittiista ulkoilmasta. Työ sopii mainiosti myö
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/osa-aikainen-myyja-helsinkiin-2820576>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -19576,6 +19420,26 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-kevat-kesa-paakaupunkiseutu-2816771>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä kodinturvapalveluihin Helsinkiin
+
+Sector Alarm
+Helsinki, FI
+Julkaistu: 2026-12-18
+Yhteenveto: Haluaisitko saada työkokemusta, josta on aidosti hyötyä tulevaisuuden urallasi? Entä kuulostaako työ, jossa kohtaat uusia ihmisiä, kehität taitojasi ja pääset vaikuttamaan omiin ansioihisi juuri siltä mitä etsit? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! 😎 Merkityksellistä myyntityötä tarjolla ⭐ Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen kokoaikaiseen työsuhteeseen osaksi kannustavaa t
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-kodinturvapalveluihin-helsinkiin-2820544>)
 Tila: UUSI
 Muistiinpanot: 
 
