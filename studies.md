@@ -8825,7 +8825,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002685>)
 
-### 75/100 — STRONG — Tradenomi AMK, kansainvälinen kauppa, verkkototeutus
+### 75/100 — STRONG — Kansainvälinen kauppa, tradenomi (AMK), verkkototeutus
 
 Vaasan ammattikorkeakoulu
 Vaasa
@@ -15942,9 +15942,9 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
+Hakuaika päättyy: 2027-03-23T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
