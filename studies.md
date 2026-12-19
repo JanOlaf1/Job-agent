@@ -778,10 +778,10 @@ Helsinki
 Yhteenveto: Oletko kiinnostunut työskentelemään digitaalisten teknologioiden ja liiketoiminnan rajapinnassa? Liiketoiminnan teknologiat -koulutus antaa sinulle erinomaiset valmiudet ja työvälineet toimia vaativissa asiantuntija- ja johtotehtävissä teknologioiden ja liiketoiminnan rajapinnassa. Opinnot vahvistavat kykyäsi soveltaa uutta tutkimustietoa omaan toimintaympäristöösi. Kehität myös asiantuntemusta digitaalisen muutoksen johtamisessa sekä syvennät va
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 90.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Lisensiaatin tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ei pohjakoulutusvaatimusta, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Tohtorin tutkinto, Lisensiaatin tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Avoimen yliopiston opinnot
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
@@ -3523,6 +3523,150 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033632>)
 
+### 85/100 — STRONG — Embedded Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: What proficiency will you gain? Embedded systems is a multidisciplinary field that combines electronics and software engineering to design intelligent devices and systems that are resource-aware, dependable, and sustainable. As an embedded systems designer, you are a key player in industrial electronics projects. You are proficient in digital electronics, and often skilled in mixed-mode design, as well as embedded software design. One of your mai
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041479>)
+
+### 85/100 — STRONG — Communication Systems and Networks, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Digitalisation is here to stay. The ongoing digitalisation builds on an efficient communications infrastThe ongoing and all-encompassing digitalisation process, which will eventually penetrate all industries and the whole society, builds largely on efficient communications infrastructures. The associated Internet-of-Things (IoT) and Industrial Internet paradigms refer to the future connected and programmable world, where not only people but also 
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041477>)
+
+### 85/100 — STRONG — Wireless Communications and RF Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Shaping the future of connectivity We live in a world where not only people but also machines, vehicles and infrastructure communicate wirelessly. The Internet of Things, the Industrial Internet, and 5G/6G mobile networks are the forerunners of a connected and programmable world having an impact on a wide range of industries, such as energy, transportation, defence, healthcare, logistics and manufacturing. Seamless communication and energy-effici
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041489>)
+
+### 85/100 — STRONG — System-on-Chip Design, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: System-on-Chips runs the world everywhere as the heart of phones, computers, datacenters, buildings, factories, and anywhere data is processed, and there are not enough of advanced chips in the world. Tampere region has very strong industrial cluster in intelligent machines, embedded systems, and telecommunications demanding state-of-the art chips and the need for experts in the field of SoC is vast. What Makes System-on-Chip Design Unique? In th
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041488>)
+
+### 85/100 — STRONG — Information and Service Management, Master of Science (Economics and Business Administration) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Yritysjohtajien työ on muuttunut perusteellisesti, kun digitalisaatio ja tekoäly ovat tulleet osaksi liiketoimintaa ja päätöksentekoa. Information and Service Management (ISM) -maisteriohjelman tarkoituksena on kouluttaa seuraavan sukupolven yritysjohtajia teknologiavetoisten yritysten vuosisadalla. Ohjelmassa on kolme erikoistumisvaihtoehtoa: liiketoiminta-analytiikka, tietojärjestelmät sekä logistiikka ja palvelujohtaminen. ISM-maisteriohjelmas
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008022>)
+
+### 85/100 — STRONG — Software Engineering, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Ohjelmistot ovat kriittisen tärkeitä lähes kaikilla teollisuuden ja liiketoiminnan aloilla ja kaikissa toiminnoissa aina terveydenhuollosta ja tietotekniikasta tutkimukseen ja kehitykseen tai julkisen sektorin organisaatioihin. Laajat ohjelmistojärjestelmät muodostavat jo yhteiskunnan ja talouden selkärangan, ja ohjelmistoihin kohdistuvat vaatimukset sekä ohjelmistojen monimutkaisuus ja vaikutukset kasvavat jatkuvasti. Software Engineering -pääai
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008129>)
+
 ### 85/100 — STRONG — Software Engineering, Master of Science in Technology
 
 Lappeenrannan-Lahden teknillinen yliopisto LUT
@@ -3546,6 +3690,30 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000033628>)
+
+### 85/100 — STRONG — AI-native Software, Computing Sciences and Electrical Engineering, Master of Science (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Strong and versatile foundation for your future career AI-Native Software (MSc) provides students with a solid understanding of computer science and software engineering in a paradigm where AI systems act as collaborators in software development and as integral components of software systems. It covers the analysis, design, implementation, and continuous evolution of complex software systems, with AI, generative models, and autonomous agents supp
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042113>)
 
 ### 85/100 — STRONG — Digital Systems and Service Development, Master of Science in Technology
 
@@ -3618,6 +3786,102 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008171>)
+
+### 85/100 — STRONG — Signal Processing and Data Science, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Dataa on runsaasti saatavilla, mutta heitä, jotka osaavat käyttää dataa uuden tiedon tuottamiseen on liian vähän. Siksi lahjakkaille asiantuntijoille, joilla on työkalut ja osaamista  louhia tietoa ja ymmärrystä datasta, on kysyntää enemmäin kuin koskaan. Signal Processing and Data Science -pääaine sijaitsee monen ajankohtaisen haasteen risteyskohdassa. Haasteet yltävät pörssikurssien ennustamisesta lääketieteellisen teknologian kehitystyöhön. Ku
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Ohjelman lukuvuosimaksu on 17 000 euroa. Euroopan unionin (EU) jäsenmaiden, Euroopan talousalueen (ETA) tai Sveitsin kansalaisilta ei peritä lukuvuosimaksua. Kaikkien muiden maiden kansalaisilta peritään lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008729>)
+
+### 85/100 — STRONG — Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Mitä on älykkyys ja miten se kehittyy? Mitä oppiminen on ja miksi ”oppimisen oppimisesta” on tullut ratkaiseva taito nykymaailmassa? Halu vastata näinkin yksinkertaisiin ja suoriin kysymyksiin voi olla riittävä syy opiskella koneoppimista, datatiedettä ja tekoälyä. Näillä aloilla käsitellään kuitenkin myös 2000-luvun haastavimpia ongelmia. Tämä tekee Aalto-yliopiston Machine Learning, Data Science and Artificial Intelligence -pääaineesta (”Macada
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008126>)
+
+### 85/100 — STRONG — Business Analytics, Master of Science (Economics and Business Administration) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Opiskelu Business Analytics -maisteriohjelmassa antaa opiskelijoille ainutlaatuisen yhdistelmän sellaista liiketoiminta- ja teknologiaosaamista, joka on olennaista dataan pohjautuvassa päätöksenteossa ja ongelmanratkaisussa. Näille taidoille on suurta kysyntää, sillä niiden avulla innovatiiviset tulevaisuuden johtajat voivat vastata tulevaisuuden tarpeisiin digitalisaation, tekoälyn ja kestävyyshaasteiden aikakaudella. Ohjelma antaa opiskelijoill
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008030>)
+
+### 85/100 — STRONG — Computer Science, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Pääaineessa saat syväluotaavia taitoja ja vankan tietopohjan, joita kumpaakin tarvitaan nopeatempoisessa tietotekniikan maailmassa menestymiseen. Saat erinomaiset käytännön ja teoreettiset taidot kehittyneeseen laskentaan monenlaisissa järjestelmissä: internet-mittakaavan hajautetuista alustoista kehittyviin kvanttilaskentainfrastruktuureihin. Pääaineesta valmistuneilla on: Laaja metodologinen perusta. Sinusta tulee ovat edistyneiden ohjelmistoje
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008123>)
 
 ### 85/100 — STRONG — Cybersecurity and Assurance (CYBERSURE, Erasmus Mundus), Master of Science (Technology) (2 yrs)
 
@@ -6400,98 +6664,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043053>)
 
-### 75/100 — STRONG — Embedded Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: What proficiency will you gain? Embedded systems is a multidisciplinary field that combines electronics and software engineering to design intelligent devices and systems that are resource-aware, dependable, and sustainable. As an embedded systems designer, you are a key player in industrial electronics projects. You are proficient in digital electronics, and often skilled in mixed-mode design, as well as embedded software design. One of your mai
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041479>)
-
-### 75/100 — STRONG — Communication Systems and Networks, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: Digitalisation is here to stay. The ongoing digitalisation builds on an efficient communications infrastThe ongoing and all-encompassing digitalisation process, which will eventually penetrate all industries and the whole society, builds largely on efficient communications infrastructures. The associated Internet-of-Things (IoT) and Industrial Internet paradigms refer to the future connected and programmable world, where not only people but also 
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041477>)
-
-### 75/100 — STRONG — Wireless Communications and RF Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: Shaping the future of connectivity We live in a world where not only people but also machines, vehicles and infrastructure communicate wirelessly. The Internet of Things, the Industrial Internet, and 5G/6G mobile networks are the forerunners of a connected and programmable world having an impact on a wide range of industries, such as energy, transportation, defence, healthcare, logistics and manufacturing. Seamless communication and energy-effici
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041489>)
-
-### 75/100 — STRONG — System-on-Chip Design, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: System-on-Chips runs the world everywhere as the heart of phones, computers, datacenters, buildings, factories, and anywhere data is processed, and there are not enough of advanced chips in the world. Tampere region has very strong industrial cluster in intelligent machines, embedded systems, and telecommunications demanding state-of-the art chips and the need for experts in the field of SoC is vast. What Makes System-on-Chip Design Unique? In th
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041488>)
-
 ### 75/100 — STRONG — Master's Degree Programme in Information Technology, Master of Science and Master of Science (Technology) (2 years), autumn 2027
 
 Åbo Akademi
@@ -6538,29 +6710,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001581>)
 
-### 75/100 — STRONG — Information and Service Management, Master of Science (Economics and Business Administration) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Yritysjohtajien työ on muuttunut perusteellisesti, kun digitalisaatio ja tekoäly ovat tulleet osaksi liiketoimintaa ja päätöksentekoa. Information and Service Management (ISM) -maisteriohjelman tarkoituksena on kouluttaa seuraavan sukupolven yritysjohtajia teknologiavetoisten yritysten vuosisadalla. Ohjelmassa on kolme erikoistumisvaihtoehtoa: liiketoiminta-analytiikka, tietojärjestelmät sekä logistiikka ja palvelujohtaminen. ISM-maisteriohjelmas
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008022>)
-
 ### 75/100 — STRONG — Artificial Intelligence, Master of Science (2 yrs), autumn 2027
 
 Jyväskylän yliopisto
@@ -6583,52 +6732,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043044>)
-
-### 75/100 — STRONG — Software Engineering, Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Ohjelmistot ovat kriittisen tärkeitä lähes kaikilla teollisuuden ja liiketoiminnan aloilla ja kaikissa toiminnoissa aina terveydenhuollosta ja tietotekniikasta tutkimukseen ja kehitykseen tai julkisen sektorin organisaatioihin. Laajat ohjelmistojärjestelmät muodostavat jo yhteiskunnan ja talouden selkärangan, ja ohjelmistoihin kohdistuvat vaatimukset sekä ohjelmistojen monimutkaisuus ja vaikutukset kasvavat jatkuvasti. Software Engineering -pääai
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008129>)
-
-### 75/100 — STRONG — AI-native Software, Computing Sciences and Electrical Engineering, Master of Science (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: Strong and versatile foundation for your future career AI-Native Software (MSc) provides students with a solid understanding of computer science and software engineering in a paradigm where AI systems act as collaborators in software development and as integral components of software systems. It covers the analysis, design, implementation, and continuous evolution of complex software systems, with AI, generative models, and autonomous agents supp
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042113>)
 
 ### 75/100 — STRONG — Information Technology, Joensuu, Master of Science (Computer Science) (2 years)
 
@@ -6676,19 +6779,19 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038882>)
 
-### 75/100 — STRONG — Signal Processing and Data Science, Master of Science (Technology) (2 yrs)
+### 75/100 — STRONG — Machine Learning, Data Science and Artificial Intelligence, Double degree application for partner university students, Master of Science (Technology) (2 yrs)
 
 Aalto-yliopisto
 Espoo
-Yhteenveto: Dataa on runsaasti saatavilla, mutta heitä, jotka osaavat käyttää dataa uuden tiedon tuottamiseen on liian vähän. Siksi lahjakkaille asiantuntijoille, joilla on työkalut ja osaamista  louhia tietoa ja ymmärrystä datasta, on kysyntää enemmäin kuin koskaan. Signal Processing and Data Science -pääaine sijaitsee monen ajankohtaisen haasteen risteyskohdassa. Haasteet yltävät pörssikurssien ennustamisesta lääketieteellisen teknologian kehitystyöhön. Ku
+Yhteenveto: “Machine Learning, Data Science and Artifical Intelligence - Computer, Communication and Information Sciences, Double Degree” on kaksivuotinen maisteriohjelma, jonka kumppaniyliopistoina ovat Grenoble INP Ranskasta ja Aalto-yliopisto Suomesta. Vain kumppaniyliopistojen opiskelijat voivat hakea ohjelmaan.
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Ohjelman lukuvuosimaksu on 17 000 euroa. Euroopan unionin (EU) jäsenmaiden, Euroopan talousalueen (ETA) tai Sveitsin kansalaisilta ei peritä lukuvuosimaksua. Kaikkien muiden maiden kansalaisilta peritään lukuvuosimaksu.
+Ajankohta: Syksy 2027
+Hinta: Maksuton ; -
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
 Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
+Hakuaika päättyy: 2027-04-15T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -6697,76 +6800,7 @@ Miksi / huomioitavaa:
 - +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008729>)
-
-### 75/100 — STRONG — Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Mitä on älykkyys ja miten se kehittyy? Mitä oppiminen on ja miksi ”oppimisen oppimisesta” on tullut ratkaiseva taito nykymaailmassa? Halu vastata näinkin yksinkertaisiin ja suoriin kysymyksiin voi olla riittävä syy opiskella koneoppimista, datatiedettä ja tekoälyä. Näillä aloilla käsitellään kuitenkin myös 2000-luvun haastavimpia ongelmia. Tämä tekee Aalto-yliopiston Machine Learning, Data Science and Artificial Intelligence -pääaineesta (”Macada
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008126>)
-
-### 75/100 — STRONG — Business Analytics, Master of Science (Economics and Business Administration) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Opiskelu Business Analytics -maisteriohjelmassa antaa opiskelijoille ainutlaatuisen yhdistelmän sellaista liiketoiminta- ja teknologiaosaamista, joka on olennaista dataan pohjautuvassa päätöksenteossa ja ongelmanratkaisussa. Näille taidoille on suurta kysyntää, sillä niiden avulla innovatiiviset tulevaisuuden johtajat voivat vastata tulevaisuuden tarpeisiin digitalisaation, tekoälyn ja kestävyyshaasteiden aikakaudella. Ohjelma antaa opiskelijoill
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008030>)
-
-### 75/100 — STRONG — Computer Science, Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: Pääaineessa saat syväluotaavia taitoja ja vankan tietopohjan, joita kumpaakin tarvitaan nopeatempoisessa tietotekniikan maailmassa menestymiseen. Saat erinomaiset käytännön ja teoreettiset taidot kehittyneeseen laskentaan monenlaisissa järjestelmissä: internet-mittakaavan hajautetuista alustoista kehittyviin kvanttilaskentainfrastruktuureihin. Pääaineesta valmistuneilla on: Laaja metodologinen perusta. Sinusta tulee ovat edistyneiden ohjelmistoje
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-05T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008123>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008176>)
 
 ### 75/100 — STRONG — Master of Business Administration, Data Engineering and AI
 
@@ -18722,29 +18756,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008728>)
-
-### 55/100 — REVIEW — Machine Learning, Data Science and Artificial Intelligence, Double degree application for partner university students, Master of Science (Technology) (2 yrs)
-
-Aalto-yliopisto
-Espoo
-Yhteenveto: “Machine Learning, Data Science and Artifical Intelligence - Computer, Communication and Information Sciences, Double Degree” on kaksivuotinen maisteriohjelma, jonka kumppaniyliopistoina ovat Grenoble INP Ranskasta ja Aalto-yliopisto Suomesta. Vain kumppaniyliopistojen opiskelijat voivat hakea ohjelmaan.
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton ; -
-Toteutus: ON_SITE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: CLOSED
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008176>)
 
 ### 55/100 — REVIEW — Security and Cloud Computing (SECCLO, Erasmus Mundus), Master of Science (Technology) (2 yrs)
 

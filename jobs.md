@@ -1,160 +1,332 @@
 # JOB AGENT
 
-Haku: 2026-12-18T21:38+02:00
+Haku: 2026-12-19T13:29+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 8 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 8
-Tällä ajolla luettuja hakutuloksia: 206 | Lähetysrajan täyttäviä työpaikkoja: 82
-Vahvat: 8 | Harkitse: 0
+Uusia sopivia työpaikkoja: 0
+Tällä ajolla luettuja hakutuloksia: 206 | Lähetysrajan täyttäviä työpaikkoja: 85
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 80/100 — STRONG — Your first job in Finland while studying – no experience needed!
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 13 UUTTA / MUUTTUNUTTA
 
-Löydämme Oy
-Turku, FI, Jyväskylä, Helsinki, Tampere
-Julkaistu: 2026-12-18
-Yhteenveto: Want a part-time job that makes the world a better place—and pays fairly for your efforts? Join our amazing team of door-to-door fundraisers! Enjoy a flexible schedule, a competetive salary, and a meaningful mission. As a fundraiser, your goal is to acquire new donors for our non-profit clients. The donors you bring in help to change lives — from protecting children’s wellbeing to advancing women’s rights. You go from door to door with your team 
-Hakuaika päättyy: 2026-12-31
-Lähteet: Jobly
+### 90/100 — STRONG — Tradenomi (ylempi AMK), liiketoiminnan teknologiat
 
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/your-first-job-finland-while-studying-no-experience-needed-2821174>)
-
-### 80/100 — STRONG — Automation & AI engineer, Espoo / Tampere
-
-Academic Work
-Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-18
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Bridge business stakeholders, IT teams, and delivery partners to implement automation and AI initiatives. Guide solution architecture, governance, security, testing, deployment, and technical documentation. Identify AI and automation opportunities, define success metrics, and measure business value. Bring experience with automation and AI platforms such as UiPath, Microsoft tools, Azure, and Python; work regula
-Hakuaika päättyy: 2027-02-16
-Lähteet: Jobly
+Haaga-Helia ammattikorkeakoulu
+Helsinki
+Yhteenveto: Oletko kiinnostunut työskentelemään digitaalisten teknologioiden ja liiketoiminnan rajapinnassa? Liiketoiminnan teknologiat -koulutus antaa sinulle erinomaiset valmiudet ja työvälineet toimia vaativissa asiantuntija- ja johtotehtävissä teknologioiden ja liiketoiminnan rajapinnassa. Opinnot vahvistavat kykyäsi soveltaa uutta tutkimustietoa omaan toimintaympäristöösi. Kehität myös asiantuntemusta digitaalisen muutoksen johtamisessa sekä syvennät va
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ei pohjakoulutusvaatimusta, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Tohtorin tutkinto, Lisensiaatin tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Avoimen yliopiston opinnot
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +10 teknologia: python
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-- ? ilmoituksessa mainitaan Azure; osaamista ei ole vahvistettu profiilissa
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/automation-ai-engineer-espoo-tampere-2820975>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008588>)
 
-### 80/100 — STRONG — Your first job in Finland while studying – no experience needed!
+### 85/100 — STRONG — Information and Service Management, Master of Science (Economics and Business Administration) (2 yrs)
 
-Löydämme Oy
-Helsinki, FI, Tampere, Turku, Jyväskylä
-Julkaistu: 2026-12-18
-Yhteenveto: Want a part-time job that makes the world a better place—and pays fairly for your efforts? Join our amazing team of door-to-door fundraisers! Enjoy a flexible schedule, a competetive salary, and a meaningful mission. As a fundraiser, your goal is to acquire new donors for our non-profit clients. The donors you bring in help to change lives — from protecting children’s wellbeing to advancing women’s rights. You go from door to door with your team 
-Hakuaika päättyy: 2026-12-31
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/your-first-job-finland-while-studying-no-experience-needed-2821167>)
-
-### 80/100 — STRONG — Your first job in Finland while studying – no experience needed!
-
-Löydämme Oy
-Jyväskylä, FI, Helsinki, Tampere, Turku
-Julkaistu: 2026-12-18
-Yhteenveto: Want a part-time job that makes the world a better place—and pays fairly for your efforts? Join our amazing team of door-to-door fundraisers! Enjoy a flexible schedule, a competetive salary, and a meaningful mission. As a fundraiser, your goal is to acquire new donors for our non-profit clients. The donors you bring in help to change lives — from protecting children’s wellbeing to advancing women’s rights. You go from door to door with your team 
-Hakuaika päättyy: 2026-12-31
-Lähteet: Jobly
+Aalto-yliopisto
+Espoo
+Yhteenveto: Yritysjohtajien työ on muuttunut perusteellisesti, kun digitalisaatio ja tekoäly ovat tulleet osaksi liiketoimintaa ja päätöksentekoa. Information and Service Management (ISM) -maisteriohjelman tarkoituksena on kouluttaa seuraavan sukupolven yritysjohtajia teknologiavetoisten yritysten vuosisadalla. Ohjelmassa on kolme erikoistumisvaihtoehtoa: liiketoiminta-analytiikka, tietojärjestelmät sekä logistiikka ja palvelujohtaminen. ISM-maisteriohjelmas
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/your-first-job-finland-while-studying-no-experience-needed-2821175>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008022>)
 
-### 80/100 — STRONG — Your first job in Finland while studying – no experience needed!
+### 85/100 — STRONG — Business Analytics, Master of Science (Economics and Business Administration) (2 yrs)
 
-Löydämme Oy
-Tampere, FI, Turku, Jyväskylä, Helsinki
-Julkaistu: 2026-12-18
-Yhteenveto: Want a part-time job that makes the world a better place—and pays fairly for your efforts? Join our amazing team of door-to-door fundraisers! Enjoy a flexible schedule, a competetive salary, and a meaningful mission. As a fundraiser, your goal is to acquire new donors for our non-profit clients. The donors you bring in help to change lives — from protecting children’s wellbeing to advancing women’s rights. You go from door to door with your team 
-Hakuaika päättyy: 2026-12-31
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/your-first-job-finland-while-studying-no-experience-needed-2821173>)
-
-### 75/100 — STRONG — IT Planning Coordinator (3-month assignment)
-
-Adecco
-Espoo, FI
-Julkaistu: 2026-12-18
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Coordinate planning, milestones, dependencies, risks, and follow-up across a complex IT program. Prepare status reports and governance materials, and support meetings and stakeholder actions. Bring PMO experience in large IT transformations, M&A integration, and senior stakeholder coordination. This full-time, hybrid assignment in Espoo starts in January 2027 for three months, with possible extension. Tämä tiiv
-Hakuaika päättyy: 2027-02-16
-Lähteet: Jobly
+Aalto-yliopisto
+Espoo
+Yhteenveto: Opiskelu Business Analytics -maisteriohjelmassa antaa opiskelijoille ainutlaatuisen yhdistelmän sellaista liiketoiminta- ja teknologiaosaamista, joka on olennaista dataan pohjautuvassa päätöksenteossa ja ongelmanratkaisussa. Näille taidoille on suurta kysyntää, sillä niiden avulla innovatiiviset tulevaisuuden johtajat voivat vastata tulevaisuuden tarpeisiin digitalisaation, tekoälyn ja kestävyyshaasteiden aikakaudella. Ohjelma antaa opiskelijoill
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: lukuvuosimaksu: 15000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 15 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/it-planning-coordinator-3-month-assignment-2820976>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008030>)
 
-### 75/100 — STRONG — IT Planning Coordinator (3-month assignment)
+### 85/100 — STRONG — Computer Science, Master of Science (Technology) (2 yrs)
 
-Adecco
-Espoo, FI
-Julkaistu: 2026-12-18
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Coordinate planning and follow-up across workstreams in a complex IT program. Track milestones, dependencies, risks, actions, and prepare management reports. Requires large-scale IT program coordination experience, M&A integration expertise, and fluent English. Full-time hybrid assignment in Espoo starts January 2027 for three months, with possible extension. Tämä tiivistelmä on luotu tekoälyn avulla. IT Planni
-Hakuaika päättyy: 2027-02-16
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/it-planning-coordinator-3-month-assignment-2820980>)
-
-### 75/100 — STRONG — Toimistokoordinaattori, Porvoo
-
-Organisaatio tuntematon
-Porvoo
-Yhteenveto: Tehtävänkuvaus Toimistokoordinaattorina pääset työskentelemään erilaisten toimistotehtävien parissa. Vastaat siitä, että toimiston arki, raportointi ja laskutusprosessi rullaavat sujuvasti: toimit siis konkreettisena linkkinä kenttätyön ja hallinnon välillä. Työpöytäsi ei ole pelkkää rutiininomaista tietojen syöttämistä, vaan roolissa korostuu myös kriittinen tarkastelu ja kokonaisuuksien hallinta. Vastaat laskutusmateriaalin kokoamisesta, oikeel
-Lähteet: Academic Work
+Aalto-yliopisto
+Espoo
+Yhteenveto: Pääaineessa saat syväluotaavia taitoja ja vankan tietopohjan, joita kumpaakin tarvitaan nopeatempoisessa tietotekniikan maailmassa menestymiseen. Saat erinomaiset käytännön ja teoreettiset taidot kehittyneeseen laskentaan monenlaisissa järjestelmissä: internet-mittakaavan hajautetuista alustoista kehittyviin kvanttilaskentainfrastruktuureihin. Pääaineesta valmistuneilla on: Laaja metodologinen perusta. Sinusta tulee ovat edistyneiden ohjelmistoje
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/toimistokoordinaattori-porvoo/SDV136>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008123>)
+
+### 85/100 — STRONG — Machine Learning, Data Science and Artificial Intelligence, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Mitä on älykkyys ja miten se kehittyy? Mitä oppiminen on ja miksi ”oppimisen oppimisesta” on tullut ratkaiseva taito nykymaailmassa? Halu vastata näinkin yksinkertaisiin ja suoriin kysymyksiin voi olla riittävä syy opiskella koneoppimista, datatiedettä ja tekoälyä. Näillä aloilla käsitellään kuitenkin myös 2000-luvun haastavimpia ongelmia. Tämä tekee Aalto-yliopiston Machine Learning, Data Science and Artificial Intelligence -pääaineesta (”Macada
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008126>)
+
+### 85/100 — STRONG — Software Engineering, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Ohjelmistot ovat kriittisen tärkeitä lähes kaikilla teollisuuden ja liiketoiminnan aloilla ja kaikissa toiminnoissa aina terveydenhuollosta ja tietotekniikasta tutkimukseen ja kehitykseen tai julkisen sektorin organisaatioihin. Laajat ohjelmistojärjestelmät muodostavat jo yhteiskunnan ja talouden selkärangan, ja ohjelmistoihin kohdistuvat vaatimukset sekä ohjelmistojen monimutkaisuus ja vaikutukset kasvavat jatkuvasti. Software Engineering -pääai
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Tämän ohjelman lukuvuosimaksu on 17 000 euroa lukuvuodessa. Lukuvuosimaksua eivät maksa Euroopan unionin (EU) tai Euroopan talousalueen (ETA) jäsenmaiden kansalaiset eivätkä Sveitsin kansalaiset. Muiden maiden kansalaisten on maksettava lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008129>)
+
+### 85/100 — STRONG — Signal Processing and Data Science, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: Dataa on runsaasti saatavilla, mutta heitä, jotka osaavat käyttää dataa uuden tiedon tuottamiseen on liian vähän. Siksi lahjakkaille asiantuntijoille, joilla on työkalut ja osaamista  louhia tietoa ja ymmärrystä datasta, on kysyntää enemmäin kuin koskaan. Signal Processing and Data Science -pääaine sijaitsee monen ajankohtaisen haasteen risteyskohdassa. Haasteet yltävät pörssikurssien ennustamisesta lääketieteellisen teknologian kehitystyöhön. Ku
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 17000.0 (lähteen summa; tarkista ehdot) ; Ohjelman lukuvuosimaksu on 17 000 euroa. Euroopan unionin (EU) jäsenmaiden, Euroopan talousalueen (ETA) tai Sveitsin kansalaisilta ei peritä lukuvuosimaksua. Kaikkien muiden maiden kansalaisilta peritään lukuvuosimaksu.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-05T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008729>)
+
+### 85/100 — STRONG — Communication Systems and Networks, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Digitalisation is here to stay. The ongoing digitalisation builds on an efficient communications infrastThe ongoing and all-encompassing digitalisation process, which will eventually penetrate all industries and the whole society, builds largely on efficient communications infrastructures. The associated Internet-of-Things (IoT) and Industrial Internet paradigms refer to the future connected and programmable world, where not only people but also 
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041477>)
+
+### 85/100 — STRONG — Embedded Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: What proficiency will you gain? Embedded systems is a multidisciplinary field that combines electronics and software engineering to design intelligent devices and systems that are resource-aware, dependable, and sustainable. As an embedded systems designer, you are a key player in industrial electronics projects. You are proficient in digital electronics, and often skilled in mixed-mode design, as well as embedded software design. One of your mai
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041479>)
+
+### 85/100 — STRONG — System-on-Chip Design, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: System-on-Chips runs the world everywhere as the heart of phones, computers, datacenters, buildings, factories, and anywhere data is processed, and there are not enough of advanced chips in the world. Tampere region has very strong industrial cluster in intelligent machines, embedded systems, and telecommunications demanding state-of-the art chips and the need for experts in the field of SoC is vast. What Makes System-on-Chip Design Unique? In th
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041488>)
+
+### 85/100 — STRONG — Wireless Communications and RF Systems, Computing Sciences and Electrical Engineering, Master of Science (Technology) (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Shaping the future of connectivity We live in a world where not only people but also machines, vehicles and infrastructure communicate wirelessly. The Internet of Things, the Industrial Internet, and 5G/6G mobile networks are the forerunners of a connected and programmable world having an impact on a wide range of industries, such as energy, transportation, defence, healthcare, logistics and manufacturing. Seamless communication and energy-effici
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041489>)
+
+### 85/100 — STRONG — AI-native Software, Computing Sciences and Electrical Engineering, Master of Science (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Strong and versatile foundation for your future career AI-Native Software (MSc) provides students with a solid understanding of computer science and software engineering in a paradigm where AI systems act as collaborators in software development and as integral components of software systems. It covers the analysis, design, implementation, and continuous evolution of complex software systems, with AI, generative models, and autonomous agents supp
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042113>)
+
+### 75/100 — STRONG — Machine Learning, Data Science and Artificial Intelligence, Double degree application for partner university students, Master of Science (Technology) (2 yrs)
+
+Aalto-yliopisto
+Espoo
+Yhteenveto: “Machine Learning, Data Science and Artifical Intelligence - Computer, Communication and Information Sciences, Double Degree” on kaksivuotinen maisteriohjelma, jonka kumppaniyliopistoina ovat Grenoble INP Ranskasta ja Aalto-yliopisto Suomesta. Vain kumppaniyliopistojen opiskelijat voivat hakea ohjelmaan.
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton ; -
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: UPCOMING
+Hakuaika päättyy: 2027-04-15T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008176>)
 
 
 Lähteiden ongelmat:
@@ -166,8 +338,8 @@ Lähteiden ongelmat:
 
 Työmarkkinan havainnot:
 - Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 4 tämän haun relevantissa ilmoituksessa.
-- Python mainittiin 4 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 5 tämän haun relevantissa ilmoituksessa.
+- Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
