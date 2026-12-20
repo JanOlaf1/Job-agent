@@ -4439,7 +4439,7 @@ Kuopio
 Yhteenveto: Yhdistä tietojenkäsittely ja liiketoiminta – verkossa opiskellen Tietojenkäsittelyn tradenomina olet tietojenkäsittelyn asiantuntija ja sinulla on myös hyvä liiketoimintaosaaminen. Opinnot ovatkin yhdistelmä tietojenkäsittelyä ja liiketoimintaa. Tietojenkäsittelyn tradenomin työllistymismahdollisuudet ovat laajat ja tietojenkäsittelyn osaamista tarvitaan kaikilla toimialoilla. Koulutuksessa painotetaan erityisesti datan käsittelyä ja sen jalostam
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
+Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
 Hinta: Maksuton
 Toteutus: ONLINE
 Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
@@ -4468,7 +4468,7 @@ Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
-Hakuaika päättyy: 2026-12-13T15:00
+Hakuaika päättyy: 2027-05-31T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -4503,30 +4503,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000000787>)
-
-### 85/100 — STRONG — Tradenomi (AMK), tietojenkäsittely
-
-Haaga-Helia ammattikorkeakoulu
-Helsinki
-Yhteenveto: Haaga-Helian tietojenkäsittelyn tradenomina olet työnantajien arvostama IT-asiantuntija, joka työskentelee eri kehittämistehtävissä erilaisissa yrityksissä ja organisaatioissa. Haaga-Heliassa voit yhdistää teknologian ja liiketoiminnan osaamiset oppimispolullasi. Tietojenkäsittelyn tradenomikoulutus vastaa kehittyviin työelämän tarpeisiin ja tarjoaa sinulle mahdollisuuden muotoilla omia opintojasi joustavasti. Voit suunnitella henkilökohtaisen op
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2026-12-17T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009237>)
 
 ### 85/100 — STRONG — Tradenomi (AMK), Tietojenkäsittely, verkkototeutus
 
@@ -4631,10 +4607,10 @@ Turku
 Yhteenveto: As artificial intelligence transforms the field and automates routine tasks, the industry needs professionals who can think critically, understand the big picture, and build high-quality digital systems. In the Software Engineering programme , you develop the skills to design, implement, test, and evolve reliable software solutions – and to become a creator of next-generation technology. Your studies take place in an inspiring setting where long-
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2027-04-15T23:59
 Lähteet: Opintopolku
@@ -4655,10 +4631,10 @@ Kajaani
 Yhteenveto: Software Development in the Age of AI is a cutting-edge, part-time engineering program designed to equip students with the skills and knowledge to excel in the rapidly evolving field of software development. This program merges traditional software engineering principles with modern AI techniques, providing a comprehensive education that prepares students to design, develop, and deploy intelligent software systems. The program is designed as a bl
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fee and scholarship system.
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -7533,6 +7509,102 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014970>)
 
+### 75/100 — STRONG — International Security, Security Management and Politics, Master of Social Sciences (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041491>)
+
+### 75/100 — STRONG — Security Governance, Security Management and Politics , Master of Administrative Sciences (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041492>)
+
+### 75/100 — STRONG — Transformative Urban and Regional Governance, Master of Administrative Sciences (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: There is an increasing global demand for academic experts and highly qualified professionals capable of understanding and steering transformative change in cities and regions. Climate and sustainability transitions, socio-spatial inequalities, economic restructuring, and demographic challenges are fundamentally reshaping urban and regional development across the world. This need has been recognised by public authorities, international organisatio
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042118>)
+
+### 75/100 — STRONG — Transforming Societies, Social Science Research, Master of Social Sciences (2 yrs), autumn 2027
+
+Tampereen yliopisto
+Tampere
+Yhteenveto: Transforming Societies offers an interdisciplinary approach to understanding contemporary societal challenges in a rapidly changing world. The programme focuses on the relationships between citizens, institutions, and environmental and public policies and equips students with the knowledge and skills needed to analyse and guide societal transformations toward socially just and environmentally sustainable futures. The programme builds on Tampere U
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
+Haku: OPEN
+Hakuaika päättyy: 2027-01-07T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042123>)
+
 ### 75/100 — STRONG — Tradenomi AMK, tietojenkäsittely, verkkototeutus
 
 Vaasan ammattikorkeakoulu
@@ -7543,9 +7615,9 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton
 Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-15T23:59
+Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -7601,6 +7673,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002958>)
+
+### 75/100 — STRONG — Tradenomi (AMK), tietojenkäsittely
+
+Haaga-Helia ammattikorkeakoulu
+Helsinki
+Yhteenveto: Haaga-Helian tietojenkäsittelyn tradenomina olet työnantajien arvostama IT-asiantuntija, joka työskentelee eri kehittämistehtävissä erilaisissa yrityksissä ja organisaatioissa. Haaga-Heliassa voit yhdistää teknologian ja liiketoiminnan osaamiset oppimispolullasi. Tietojenkäsittelyn tradenomikoulutus vastaa kehittyviin työelämän tarpeisiin ja tarjoaa sinulle mahdollisuuden muotoilla omia opintojasi joustavasti. Voit suunnitella henkilökohtaisen op
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009237>)
 
 ### 75/100 — STRONG — Tradenomi (AMK), tietojenkäsittely, päivätoteutus
 
@@ -9785,7 +9880,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -9797,6 +9892,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000004516>)
+
+### 70/100 — STRONG — Data-analytiikka päätöksenteossa, tuotantotalouden diplomi-insinööri (2 v), Lappeenranta
+
+Lappeenrannan-Lahden teknillinen yliopisto LUT
+Lappeenranta
+Yhteenveto: Yritykset tarvitsevat yhä enemmän osaajia, jotka osaavat hyödyntää dataa päätöksenteossa ja strategiatyössä. Data-analyytikoiden tarve on kasvanut liike-elämässä merkittävästi viime vuosien aikana. Yhä useampi yritys pyrkii luomaan datalla arvoa ja on matkalla kohti dataohjautuvaa yrityskulttuuria. Data mahdollistaa kilpailuedun yritykselle vain, jos erilaiset datalähteet saadaan hyötykäyttöön ja jos analytiikan työkaluja ja tekniikoita osataan s
+Koulutustyyppi: UNIVERSITY DEGREE
+Laajuus: 120.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-01-21T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008790>)
 
 ### 70/100 — STRONG — Bachelor of Business Administration, Business Information Systems, on-campus studies, Lahti
 
@@ -9831,9 +9949,9 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
 Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ei pohjakoulutusvaatimusta, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto
 Haku: OPEN
-Hakuaika päättyy: 2026-12-17T15:00
+Hakuaika päättyy: 2027-05-12T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -12202,98 +12320,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000025888>)
 
-### 65/100 — STRONG — International Security, Security Management and Politics, Master of Social Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041491>)
-
-### 65/100 — STRONG — Security Governance, Security Management and Politics , Master of Administrative Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041492>)
-
-### 65/100 — STRONG — Transformative Urban and Regional Governance, Master of Administrative Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: There is an increasing global demand for academic experts and highly qualified professionals capable of understanding and steering transformative change in cities and regions. Climate and sustainability transitions, socio-spatial inequalities, economic restructuring, and demographic challenges are fundamentally reshaping urban and regional development across the world. This need has been recognised by public authorities, international organisatio
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042118>)
-
-### 65/100 — STRONG — Transforming Societies, Social Science Research, Master of Social Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: Transforming Societies offers an interdisciplinary approach to understanding contemporary societal challenges in a rapidly changing world. The programme focuses on the relationships between citizens, institutions, and environmental and public policies and equips students with the knowledge and skills needed to analyse and guide societal transformations toward socially just and environmentally sustainable futures. The programme builds on Tampere U
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042123>)
-
 ### 65/100 — STRONG — Master's Programme in One Health, Autumn 2027
 
 Helsingin yliopisto
@@ -13930,10 +13956,10 @@ Espoo
 Yhteenveto: Tietotekniikan hakukohde on vuodesta toiseen yksi Aalto-yliopiston Perustieteiden korkeakoulun suosituimmista kohteista. Alalle hakeutuu monenlaisia ihmisiä: tietokoneisiin keskittyviä ammattilaisia, luovia taiteilijasieluja ja laaja-alaisia, ihmisten tarpeista, tiimityöstä ja liiketoiminnasta kiinnostuneita tekijöitä. Tietotekniikan opiskelijana pääset luovimaan muuttuvan maailman haasteissa – tutkimaan esimerkiksi ihmisen ja koneen välistä vuor
 Koulutustyyppi: UNIVERSITY DEGREE
 Laajuus: 300.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
+Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen yliopiston opinnot
+Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus, Ei pohjakoulutusvaatimusta
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
@@ -14065,7 +14091,7 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen yliopiston opinnot, Yleinen yliopistokelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-23T23:59
 Lähteet: Opintopolku
@@ -14098,28 +14124,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000043610>)
-
-### 60/100 — REVIEW — Data-analytiikka päätöksenteossa, tuotantotalouden diplomi-insinööri (2 v), Lappeenranta
-
-Lappeenrannan-Lahden teknillinen yliopisto LUT
-Lappeenranta
-Yhteenveto: Yritykset tarvitsevat yhä enemmän osaajia, jotka osaavat hyödyntää dataa päätöksenteossa ja strategiatyössä. Data-analyytikoiden tarve on kasvanut liike-elämässä merkittävästi viime vuosien aikana. Yhä useampi yritys pyrkii luomaan datalla arvoa ja on matkalla kohti dataohjautuvaa yrityskulttuuria. Data mahdollistaa kilpailuedun yritykselle vain, jos erilaiset datalähteet saadaan hyötykäyttöön ja jos analytiikan työkaluja ja tekniikoita osataan s
-Koulutustyyppi: UNIVERSITY DEGREE
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-01-21T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008790>)
 
 ### 60/100 — REVIEW — Tradenomi (AMK), Business Information Technology, Game Production, englanninkielinen päivätoteutus, elokuussa 2027 alkava koulutus
 
@@ -14283,7 +14287,7 @@ Yhteenveto: Our ICT programme provides you with expert and cutting-edge educatio
 Koulutustyyppi: BACHELOR + MASTER
 Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Free for citizens of EU/EEA countries or Switzerland, for citizens of  non-EU/EEA countries €10,000/academic year for Bachelor's and  €12,000/academic year for Master's.
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Free for citizens of EU/EEA countries or Switzerland, for citizens of non-EU/EEA countries €10,000/academic year for Bachelor's and €12,000/academic year for Master's.
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus
 Haku: UPCOMING
@@ -14307,9 +14311,9 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot, Ulkomainen toisen asteen tutkinto, International Baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, European baccalaureate -tutkinto, Suomalainen ylioppilastutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Hakukelpoisuus: TARKISTA: International Baccalaureate -tutkinto, Yleinen yliopistokelpoisuus, Reifeprüfung-tutkinto / DIA-tutkinto, European baccalaureate -tutkinto, Suomalainen ylioppilastutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Avoimen yliopiston opinnot, Ulkomainen toisen asteen tutkinto
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T23:59
+Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
