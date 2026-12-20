@@ -672,31 +672,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000025229>)
 
-### 95/100 — STRONG — Avoin yo: Johtaminen aineopinnot (UEF) lv. 2026-2027
-
-Kymenlaakson kesäyliopisto
-Kouvola
-Yhteenveto: Johtaminen aineopinnot 30 op (UEF) Johtamisen opinnoissa opiskelija perehtyy organisaatioihin, niiden johtamiseen ja johtajuuteen. Ihmisten ja asioiden johtamista opiskellaan mm. esihenkilötyön ja asiantuntijaorganisaation ja osaamisen näkökulmista. Johtamisen opinnot sopivat kaikille yritysten ja erilaisten organisaatioiden johtamisesta kiinnostuneille. Johtamisen aineopintokokonaisuudessa käsitellään organisaation ja asiakaslähtöisen liiketoimi
-Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
-Laajuus: 30.0–36.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 530.0 (lähteen summa; tarkista ehdot) ; Hinta : Kymenlaakson kesäyliopiston maksu 170 € + Itä-Suomen avoimen yliopiston maksu 12€/op
-Toteutus: ONLINE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-15T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 osaamista täydentävä kokonaisuus
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041130>)
-
 ### 95/100 — STRONG — Avoin yo: Johtaminen, aineopinnot, lv. 2026-2027
 
 Päijät-Hämeen kesäyliopisto
@@ -2466,31 +2441,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000014965>)
-
-### 90/100 — STRONG — Englannin kieli ja liikeviestintä: Business Communication I ja II (avoin yliopisto-opetus)
-
-Turun yliopisto
-Turku
-Yhteenveto: Englannin kielen ja liikeviestinnän opintojaksoja järjestetään syyslukukaudella ja kevätlukukaudella. Tarkista jaksojen opetusperiodit. Opetus pidetään Turussa, Porin yksikössä tai verkossa opintojaksosta riippuen. Tarkemmat tiedot ovat opintojen esittelysivulla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/turun-kauppakorkeakoulun-opinnot
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 3.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 18.0 (lähteen summa; tarkista ehdot) ; Opintomaksu on 18 euroa/opintopiste.
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-13T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000019113>)
 
 ### 90/100 — STRONG — Avoin yo: EU Business Law, kevät 2027
 
@@ -6837,6 +6787,30 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041716>)
 
+### 80/100 — STRONG — Liiketoiminta-ajattelu ja kaupallistaminen terveysteknologiassa
+
+Itä-Suomen yliopisto
+Kuopio
+Yhteenveto: Kurssi suoritetaan itsenäisenä opiskeluna verkko-oppimisympäristössä (verkko-opinnot, luentotallenteet ja verkkotehtävät), ja arvostellaan verkkotehtävien hyväksytyn suorituksen mukaan hyväksytty/hylätty. Opiskelijan itsenäisen työn osuus on n. 27 tuntia. Kurssi suoritetaan oman aikataulun mukaan 11.1.–31.7.2027. Kurssin suoritukset tarkistetaan ja merkitään kahden kuukauden välein. Tämä opintojakso oli saatavilla maksuttomina Jotpa-opintoina syk
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 1.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 20.0 (lähteen summa; tarkista ehdot) ; Yksittäisen opintojakson hinta on 20€ / opintopiste. Hinnat ovat voimassa lukuvuoden 2026-2027. Tutustu avoimen yliopisto-opetuksen opintomaksuihin sekä maksu- ja perumisehtoihin: Opinto-oikeus ja maksuehdot . Opiskeluoikeusaika määräytyy opetussuunnitelman mukaisesti kattaen opetuksen ja tentit. Ki
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-06-15T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038686>)
+
 ### 80/100 — STRONG — Kansainvälinen politiikka, Politiikan tutkimuksen maisteriohjelma, Yhteiskuntatieteiden maisteri (2 v), syksy 2027
 
 Tampereen yliopisto
@@ -7460,30 +7434,6 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041062>)
-
-### 75/100 — STRONG — Avoin yo: Ohjelmointi 2, kevät 2027
-
-Oulun yliopisto
-Oulu
-Yhteenveto: Opi ohjelmoimaan Javalla. Kurssilla keskitytään Java-ohjelmoinnin peruskäsitteiden, syntaksin ja rakenteen ymmärtämiseen ja oppimiseen - ohjelmoimalla Javalla.
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 5.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-17T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041066>)
 
 ### 75/100 — STRONG — Avoin yo: European Health Data Space in a Nutshell (Sámi), 2026-2027
 
@@ -11989,6 +11939,31 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000013417>)
 
+### 65/100 — STRONG — Avoin yo: Johtaminen aineopinnot (UEF) lv. 2026-2027
+
+Kymenlaakson kesäyliopisto
+Kouvola
+Yhteenveto: Johtaminen aineopinnot 30 op (UEF) Johtamisen opinnoissa opiskelija perehtyy organisaatioihin, niiden johtamiseen ja johtajuuteen. Ihmisten ja asioiden johtamista opiskellaan mm. esihenkilötyön ja asiantuntijaorganisaation ja osaamisen näkökulmista. Johtamisen opinnot sopivat kaikille yritysten ja erilaisten organisaatioiden johtamisesta kiinnostuneille. Johtamisen aineopintokokonaisuudessa käsitellään organisaation ja asiakaslähtöisen liiketoimi
+Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
+Laajuus: 30.0–36.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 530.0 (lähteen summa; tarkista ehdot) ; Hinta : Kymenlaakson kesäyliopiston maksu 170 € + Itä-Suomen avoimen yliopiston maksu 12€/op
+Toteutus: ONLINE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-15T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 osaamista täydentävä kokonaisuus
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041130>)
+
 ### 65/100 — STRONG — Avoin yo: Johtaminen, aineopinnot, lv. 2026-2027
 
 Itä-Suomen yliopisto
@@ -13525,6 +13500,31 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037103>)
 
+### 60/100 — REVIEW — Englannin kieli ja liikeviestintä: Business Communication I ja II (avoin yliopisto-opetus)
+
+Turun yliopisto
+Turku
+Yhteenveto: Englannin kielen ja liikeviestinnän opintojaksoja järjestetään syyslukukaudella ja kevätlukukaudella. Tarkista jaksojen opetusperiodit. Opetus pidetään Turussa, Porin yksikössä tai verkossa opintojaksosta riippuen. Tarkemmat tiedot ovat opintojen esittelysivulla: https://www.utu.fi/fi/avoin-yliopisto-opetus/opintotarjonta/turun-kauppakorkeakoulun-opinnot
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 3.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 18.0 (lähteen summa; tarkista ehdot) ; Opintomaksu on 18 euroa/opintopiste.
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-13T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000019113>)
+
 ### 60/100 — REVIEW — Avoin yo, Introduction to Sustainable Business
 
 Jyväskylän yliopisto
@@ -13790,31 +13790,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000015565>)
-
-### 60/100 — REVIEW — Liiketoiminta-ajattelu ja kaupallistaminen terveysteknologiassa
-
-Itä-Suomen yliopisto
-Kuopio
-Yhteenveto: Kurssi suoritetaan itsenäisenä opiskeluna verkko-oppimisympäristössä (verkko-opinnot, luentotallenteet ja verkkotehtävät), ja arvostellaan verkkotehtävien hyväksytyn suorituksen mukaan hyväksytty/hylätty. Opiskelijan itsenäisen työn osuus on n. 27 tuntia. Kurssi suoritetaan oman aikataulun mukaan ajalla 5.5.–15.12.2026.
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 1.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton ; Opintojakso on maksuton Jatkuvan oppimisen ja työllisyyden palvelukeskuksen (JOTPA) rahoittaman Terveysteknologian osaamistarpeet-hankkeen ajan (hanke päättyy 31.12.2026).
-Toteutus: ONLINE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: CLOSED
-Hakuaika päättyy: 2026-11-15T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038686>)
 
 ### 60/100 — REVIEW — Tradenomi (AMK), tietojenkäsittely, päivätoteutus, kevään 2027 haku
 
@@ -20819,6 +20794,30 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041376>)
+
+### 45/100 — REVIEW — Avoin yo: Ohjelmointi 2, kevät 2027
+
+Oulun yliopisto
+Oulu
+Yhteenveto: Opi ohjelmoimaan Javalla. Kurssilla keskitytään Java-ohjelmoinnin peruskäsitteiden, syntaksin ja rakenteen ymmärtämiseen ja oppimiseen - ohjelmoimalla Javalla.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-17T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041066>)
 
 ### 45/100 — REVIEW — Kauppatieteet: Tietojärjestelmätiede (avoin yliopisto-opetus)
 
