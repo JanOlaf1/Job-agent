@@ -1,44 +1,25 @@
 # JOB AGENT
 
-Haku: 2026-12-21T15:44+02:00
+Haku: 2026-12-22T00:47+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 3 uutta sopivaa työpaikkaa.
+Sinulle on 1 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 3
-Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 85
-Vahvat: 3 | Harkitse: 0
+Uusia sopivia työpaikkoja: 1
+Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 87
+Vahvat: 1 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Myyntipäällikkö, DOKS
+### 75/100 — STRONG — Data Engineer
 
-Alma Media
-Helsinki, Uusimaa, FI
+Metso
+Espoo, FI, Tampere, Gurgaon, Haryana, IN, Lappeenranta
 Julkaistu: 2026-12-21
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyntipäällikkö vastaa DOKSin uusasiakashankinnasta ja myynnin kasvattamisesta Suomessa. Tehtävään kuuluu koko myyntiprosessin hoitaminen prospektoinnista kaupan päättämiseen sekä myyntiputken ennustaminen. Hakijalla on vähintään kaksi vuotta B2B-myyntikokemusta, näyttöjä uusasiakashankinnasta sekä sujuva suomen ja englannin taito. Tehtävä tarjoaa vastuuta ja myynnin valmennusta kansainvälisesti kasvavassa yrit
-Hakuaika päättyy: 2027-01-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntipaallikko-doks-2821776>)
-
-### 90/100 — STRONG — Asiakkuuspäällikkö, suunnittelijat
-
-Experis
-Espoo, FI
-Julkaistu: 2026-12-21
-Yhteenveto: ACO Nordic Oy on Suomessa toimiva saksalaisen ACO Group :n tytäryhtiö. ACO Groupilla on 80 vuoden historia turvallisten ja tehokkaiden järjestelmien tuotannosta ja myynnistä vesien hallintaan. Olemme erikoistuneet kattaviin vedenhallinnan järjestelmäratkaisuihin. Tarjoamme turvallisia ja tehokkaita ratkaisuja huleveden ja jäteveden käsittelyyn. ACO Group toimii maailmanlaajuisesti 50 maassa ja tuotantolaitoksia on 20 maassa. Konserni työllistää y
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Design and maintain data pipelines, transformations, and models integrating enterprise systems. Partner with stakeholders to deliver reliable reporting and data solutions for business needs. Bring hands-on data engineering experience, SQL knowledge, and strong communication and problem-solving skills. Join Metso’s Data Engineering team in Finland, India, Poland, or Brazil, with hybrid work options. Tämä tiivist
 Hakuaika päättyy: 2027-02-19
 Lähteet: Jobly
 
@@ -46,43 +27,123 @@ Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
+- ? ilmoituksessa mainitaan Power BI, SQL; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-suunnittelijat-2821866>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-engineer-2821875>)
 
-### 75/100 — STRONG — Tender Specialist, Hyvinkää
+## KOULUTUKSET — 6 UUTTA / MUUTTUNUTTA
 
-Organisaatio tuntematon
-Hyvinkää
-Yhteenveto: About the role As our client's Tender Specialist, you will be responsible for various tasks throughout the tender process and work with complex project portfolios, aiming to exceed customer expectations. The team receives bids globally, so we are looking for someone eager to work in an international environment and to grow as a tender expert – you can be either in the beginning of your career or already gained some experience in the field. The te
-Lähteet: Academic Work
+### 85/100 — STRONG — Bachelor of Business Administration, Computer Applications, full-time studies
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Study Computer Applications and become an international ICT talent! With us, you will combine technology with business. Are you fascinated by the possibilities of programming and artificial intelligence? Do you want to master big data and business analytics? Then you are at right place! In our Computer Applications degree programme, you will get a strong base for your future career. Learning by doing and working in teams are key elements in our s
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship o
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
+Haku: OPEN
+Hakuaika päättyy: 2027-05-14T15:00
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/tender-specialist-hyvinkaa/LGZ0KP>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001459>)
 
-## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+### 85/100 — STRONG — Bachelor of Business Administration, International Business, päivätoteutus
 
-### 70/100 — STRONG — Liiketoiminnan erikoisammattitutkinto
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin International Business -koulutus antaa opiskelijalle kansainvälisessä liiketoiminnassa tarvittavat teoreettiset tiedot käytännön taitoja unohtamatta. Opiskelija saa kokonaiskäsityksen liiketoimintaosaamisesta ja perehtyy yritysten ja organisaatioiden kansainvälisiin toimintoihin. Opiskelija perehtyy myös erilaisten kulttuurien kohtaamiseen, yrittäjyyteen, digitalisiin liiketoimintamalleihin ja -prosesseihin. Opiskelija tutustuu yritystoim
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees in the academic year 2027-2028 For Non-EU/EEA citizens the Tuition fee at SEAMK in Bachelor degree programmes conducted in English is 9500 € per academic year. More information about tuition fees and scholarships at SEAMK webpage .
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
 
-Sasky oppisopimus- ja työelämäpalvelut
-Sastamala
-Yhteenveto: Liiketoiminta muuttuu nopeasti ja alalla on hyvin moninaisia ja nopeasti muuntuvia työtehtäviä. Liiketoiminnan erikoisammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa vaativissa  liiketoiminnan asiantuntija- tai esimiestehtävissä. Opiskelija kehittää taitojaan erityisesti asiakaslähtöisen liiketoimintaosaamisen johtamisen ja kehittämisen näkökulmasta. Opiskelija vahvistaa taitojaan toimia erilai
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001553>)
+
+### 85/100 — STRONG — Bachelor of Business Administration, International Business, full- and part-time studies
+
+Hämeen ammattikorkeakoulu
+Valkeakoski
+Yhteenveto: Empower Your Future with Sustainable and Data-Driven Decision Making! Are you ready to become a bettermaker? Join HAMK’s International Business degree and turn your ideas into action! Learn by doing with students from many cultures, working together on real business projects that make a difference. Build practical skills in data, marketing, and business development to create a better, more sustainable future. At HAMK, you don’t just study, you sh
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; There is a tuition fee applicable to students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland. You are exempted from paying tuition fees if you have one of the documents mentioned below: Passport or identity card to indicate the citizenship o
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master)
+Haku: OPEN
+Hakuaika päättyy: 2027-05-14T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001574>)
+
+### 85/100 — STRONG — Liiketoiminnan perustutkinto | Iisalmi | jatkuva haku
+
+Savon ammattiopisto
+Iisalmi
+Yhteenveto: Iisalmessa voit opiskella liiketoiminnan perustutkinnon tai osatutkinnon. Liiketoiminnan perustutkinnon suoritettuasi sinulla kattavat tiedot ja taidot toimia alan monipuolisissa tehtävissä. Liiketoiminnan perustutkinnossa sinulla on valittavana kolme eri toteutusvaihtoehtoa: päivä- , työelämäpainotteinen toteutus ja oppisopimus. Osatutkinnot tarjoavat mahdollisuuden täydentää tai päivittää osaamistasi. Osatutkinto koulutusten toteutusvaihtoehdot
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
-Toteutus: UNKNOWN
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
+Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027
+Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; • 1. elokuuta 2026 alkaen Suomessa otettiin käyttöön lukuvuosimaksut toisen asteen opiskelijoille, jotka tulevat EU- ja ETA-alueen ulkopuolelta. • Lukuvuosimaksu koskee opiskelijoita, joiden oleskeluluvan tyyppi tai peruste ei vapauta heitä maksusta. • Katso lisätietoja: Lukuvuosimaksut .
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ammattikorkeakoulututkinto
 Haku: OPEN
-Hakuaika päättyy: 2027-01-12T00:00
+Hakuaika päättyy: 2027-12-31T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038077>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, International Business, KAMK
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: The Bachelor’s Degree in International Business at Kajaani University of Applied Sciences is a comprehensive program is designed to equip you with the theoretical and practical knowledge needed to thrive in the complex global marketplace. By combining strong core business fundamentals with specialized knowledge in international operations, marketing, and leadership, we help you launch your professional career as an international business expert. 
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees and scholarships
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -90,9 +151,31 @@ Miksi / huomioitavaa:
 - +20 rakentaa IT/liiketalous-taustalle
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
-- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044118>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001604>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, Digital Business Innovations
+
+Haaga-Helia ammattikorkeakoulu
+Porvoo
+Yhteenveto: This degree in digital business innovations is an excellent investment for your future career. Businesses around the world constantly experience and undergo digitalization, global networking and demand for sustainability. As digitalization has allowed companies to develop and move into new markets, career opportunities in the field of digital business have also increased rapidly. Haaga-Helia’s BBA degree in Digital Business Innovations combines i
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-05-12T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009874>)
 
 
 Lähteiden ongelmat:
@@ -104,7 +187,7 @@ Lähteiden ongelmat:
 
 Työmarkkinan havainnot:
 - Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 5 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
 - Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
@@ -3448,7 +3531,7 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt Valokuitusen valokuitu- ja ICT-ratkaisuja yrityksille, yhdistyksille ja kiinteistöyhtiöille Uudellamaalla. Työhön kuuluu asiakkaiden kontaktointi, tapaamisten sopiminen ja tarpeisiin sopivien ratkaisujen myynti. Tehtävä on vakituinen ja kokoaikainen, ja palkka on 2 800 €/kk sekä provisio. Odotamme vähintään noin kahden vuoden myyntikokemusta, teknistä kiinnostusta, oma-aloitteisuutta ja B-ajokorttia. Tämä 
 Hakuaika päättyy: 2027-01-01
 Lähteet: Jobly
@@ -4127,7 +4210,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Oulu
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Forward Deployment Engineer role in Oulu embeds in client development programs to troubleshoot deep 4G/5G protocol issues and integrate custom software into live production systems. The engineer will lead large-scale deployment initiatives, take end-to-end ownership of complex defects, design automation and diagnostics, and deliver controlled patches and releases alongside client teams. The position require
 Hakuaika päättyy: 2027-01-15
 Lähteet: Jobly
@@ -9359,9 +9442,9 @@ Muistiinpanot:
 
 Verisure Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-11
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työskentelet myyntineuvottelijana Verisuren nykyasiakkaiden kanssa Pasilan toimistolta ja tarjoat heille päivitys- ja lisämyyntiratkaisuja. Tehtävä on vakituinen ja kokoaikainen (37,5 h/vko), pääsääntöinen työaika on arkisin 9:00–17:00 ja osittainen etätyö on mahdollista perehdytyksen jälkeen. Saat 1750 €/kk pohjapalkan ja kannustavan provisiomallin, jolloin realistinen tavoiteansio on noin 3500–4000 €/kk ja pa
-Hakuaika päättyy: 2027-02-02
+Hakuaika päättyy: 2027-02-19
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -9997,6 +10080,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/tender-specialist-hyvinkaa/LGZ0KP>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Data Engineer
+
+Metso
+Espoo, FI, Tampere, Gurgaon, Haryana, IN, Lappeenranta
+Julkaistu: 2026-12-21
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Design and maintain data pipelines, transformations, and models integrating enterprise systems. Partner with stakeholders to deliver reliable reporting and data solutions for business needs. Bring hands-on data engineering experience, SQL knowledge, and strong communication and problem-solving skills. Join Metso’s Data Engineering team in Finland, India, Poland, or Brazil, with hybrid work options. Tämä tiivist
+Hakuaika päättyy: 2027-02-19
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Power BI, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-engineer-2821875>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -17941,7 +18045,7 @@ Muistiinpanot:
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Mipro Oy etsii kokenutta Java-ohjelmistosuunnittelijaa kehittämään taustapalveluita. Tehtäviin kuuluvat suunnittelu, koodikatselmoinnit, testaus, virheiden korjaaminen ja suorituskyvyn parantaminen. Edellytyksenä ovat vähintään kolme vuotta Java-kehityskokemusta sekä QA-osaamista; Quarkus, Kafka, PostgreSQL ja REST ovat keskeisiä teknologioita. Tarjolla on koulutusta, urakehityksen tukea ja kattavat työsuhde-ed
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
@@ -17962,7 +18066,7 @@ Muistiinpanot:
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, kehität ja ylläpidät Java-pohjaisia käyttöliittymäsovelluksia Mipron tuotteisiin. Tehtävä edellyttää vähintään kahden vuoden Java-kehityskokemusta ja vuoden käyttöliittymäkehityskokemusta. Tarvitset REST API -osaamista, ketterän kehityksen tuntemusta sekä sujuvaa englannin taitoa. Työskentelet tiimissä, jossa ratkot ongelmia, kehität koodia ja dokumentaatiota sekä kasvat osaajana. Tämä tiivistelmä
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
