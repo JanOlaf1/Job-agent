@@ -10084,10 +10084,10 @@ Mikkeli
 Yhteenveto: Xamk’s Degree Programme in Information Technology (IT) gives you a solid foundation in IT and allows you to specialize in the field of your own interest with a flexible study plan. This way, you can find and use your personal strengths as a future IT engineer. The IT programme focuses on computer networking and the implementation of services in modern data center environments. You learn to build secure Internet-connected, wired and wireless local
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
 Hinta: lukuvuosimaksu: 10700.0 (lähteen summa; tarkista ehdot) ; Tuition fees for students from outside the EU/EEA countries and Switzerland is 10 700 euros/academic year Read more about the tuition fees at Xamk.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
 Hakuaika päättyy: 2027-01-31T15:00
 Lähteet: Opintopolku
@@ -11236,12 +11236,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Asiakastarve
-- Arvolupaus 
-- Liiketoimintamalli 
-- Liiketoimintakokeilu
-
-Opintojakso on YAMK-tasoinen.
+Yhteenveto: Asiakastarve Arvolupaus Liiketoimintamalli Liiketoimintakokeilu Opintojakso on YAMK-tasoinen.
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -11265,11 +11260,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen
-- Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen
-- Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen
-
-Opintokokonaisuus on YAMK-tasoinen.
+Yhteenveto: Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen Opintokokonaisuus on YAMK-tasoinen.
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 15.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -11293,11 +11284,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Organisaation kyberturvallisuusriskit
-- Riskienhallintametodit
-- Kyberturvallisuusriskien analysointi ja kehittämissuunnitelmat
-
-Opintojakso on YAMK-tasoinen.
+Yhteenveto: Organisaation kyberturvallisuusriskit Riskienhallintametodit Kyberturvallisuusriskien analysointi ja kehittämissuunnitelmat Opintojakso on YAMK-tasoinen.
 Koulutustyyppi: MASTER / YAMK
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -11329,7 +11316,7 @@ Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-al
 Toteutus: UNKNOWN
 Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
 Haku: OPEN
-Hakuaika päättyy: 2027-01-06T00:00
+Hakuaika päättyy: 2027-01-12T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -12731,9 +12718,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tekoälyn käyttö tarjoaa mahdollisuuksia tuottavuuden parantamiseen, uusien ratkaisujen löytämiseen, nopeaan suorittamiseen ja automatisointiin. Tekoälyä voidaan oikein käytettynä hyödyntää ideoinnin tukena, tiedonhaussa, apuna opetuksessa ja arvioinnissa. Tekoälyn käyttöön liittyy mahdollisuuksien lisäksi vastuuta ja rajoitteita.
-
-Tekoälyn kriittinen ja vastuullinen käyttö on välttämätöntä. Sen tuottama tieto ei ole aina täysin luotettavaa tai ee
+Yhteenveto: Tekoälyn käyttö tarjoaa mahdollisuuksia tuottavuuden parantamiseen, uusien ratkaisujen löytämiseen, nopeaan suorittamiseen ja automatisointiin. Tekoälyä voidaan oikein käytettynä hyödyntää ideoinnin tukena, tiedonhaussa, apuna opetuksessa ja arvioinnissa. Tekoälyn käyttöön liittyy mahdollisuuksien lisäksi vastuuta ja rajoitteita. Tekoälyn kriittinen ja vastuullinen käyttö on välttämätöntä. Sen tuottama tieto ei ole aina täysin luotettavaa tai eet
 Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
 Laajuus: 6.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -12757,11 +12742,7 @@ Miksi / huomioitavaa:
 
 Vaasan ammattikorkeakoulu
 Vaasa
-Yhteenveto: Kokonaisuus muodostuu kolmesta toisiaan tukevasta opintojaksosta, joissa perehdyt markkinoinnin ja myynnin keskeisiin osa-alueisiin.
-
-Markkinoinnin perusteet: opit analysoimaan markkinoiden toimintaympäristöä (mm. PESTE), ymmärtämään kuluttajakäyttäytymistä ja määrittelemään asiakassegmenttejä. Perehdyt 4P-malliin (tuote, hinta, saatavuus, viestintä) ja opit soveltamaan kilpailukeinoja käytännössä.
-
-Markkinointisuunnitelman laatiminen: syvennät o
+Yhteenveto: Kokonaisuus muodostuu kolmesta toisiaan tukevasta opintojaksosta, joissa perehdyt markkinoinnin ja myynnin keskeisiin osa-alueisiin. Markkinoinnin perusteet: opit analysoimaan markkinoiden toimintaympäristöä (mm. PESTE), ymmärtämään kuluttajakäyttäytymistä ja määrittelemään asiakassegmenttejä. Perehdyt 4P-malliin (tuote, hinta, saatavuus, viestintä) ja opit soveltamaan kilpailukeinoja käytännössä. Markkinointisuunnitelman laatiminen: syvennät osa
 Koulutustyyppi: OPEN HIGHER EDUCATION / MODULE
 Laajuus: 15.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16241,15 +16222,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojakson keskeinen sisältö:
-• tekoälyn perusteet ja johtamisen osa-alueet
-• datavetoisen johtamisen mallit
-• tekoälyn rooli päätöksenteossa, henkilöstöjohtamisessa ja strategiatyössä
-• tekoälyn eettiset ja juridiset näkökulmat
-• tekoälyn ja ihmisen yhteistyö
-• tekoälyratkaisujen käyttöönotto organisaatiossa
-• tekoälyn SWOT-analyysi johtamisessa
-• tekoälyn vaikutus työhyvinvointiin ja organisaatiokulttuuriin
+Yhteenveto: Opintojakson keskeinen sisältö: • tekoälyn perusteet ja johtamisen osa-alueet • datavetoisen johtamisen mallit • tekoälyn rooli päätöksenteossa, henkilöstöjohtamisessa ja strategiatyössä • tekoälyn eettiset ja juridiset näkökulmat • tekoälyn ja ihmisen yhteistyö • tekoälyratkaisujen käyttöönotto organisaatiossa • tekoälyn SWOT-analyysi johtamisessa • tekoälyn vaikutus työhyvinvointiin ja organisaatiokulttuuriin
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16345,15 +16318,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa.
-
-Opintojakson aiheita ovat:
-
-1.	Johdatus tekoälyyn
-2.	Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet
-3.	Tekoälytyökalut markkinoinnissa
-4.	Käytännön harjoitukset
-5.	Eettiset näkökulm
+Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa. Opintojakson aiheita ovat: Johdatus tekoälyyn Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet Tekoälytyökalut markkinoinnissa Käytännön harjoitukset Eettiset näkökulmat ja tulevaisuud
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 1.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16377,15 +16342,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa.
-
-Opintojakson aiheita ovat:
-
-1.	Johdatus tekoälyyn
-2.	Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet
-3.	Tekoälytyökalut markkinoinnissa
-4.	Käytännön harjoitukset
-5.	Eettiset näkökulm
+Yhteenveto: Haluatko ymmärtää, miten tekoälyä voidaan hyödyntää markkinoinnissa? Opintojaksolla käydään läpi tekoälyn perusteet, sen sovellukset markkinoinnissa sekä käytännön esimerkkejä ja työkaluja, jotka auttavat yrittäjää markkinoinnin suunnittelussa ja toteutuksessa. Opintojakson aiheita ovat: Johdatus tekoälyyn Tekoälyn käyttö markkinoinnissa – hyödyt ja haasteet Tekoälytyökalut markkinoinnissa Käytännön harjoitukset Eettiset näkökulmat ja tulevaisuud
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 1.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16433,14 +16390,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojaksolla perehdyt tekoälyn perusteisiin, sen toimintaperiaatteisiin ja käyttömahdollisuuksiin opiskelussa, työelämässä ja arjessa. Tutustut generatiiviseen tekoälyyn sekä opit hyödyntämään tekoälytyökaluja vastuullisesti ja tarkoituksenmukaisesti.
-
-Opintojakson aihealueet:
-- tekoälyn peruskäsitteet ja kehitys
-- tekoälyn toimintaperiaatteet ja eri muodot
-- generatiivinen tekoäly ja suuret kielimallit
-- tekoälyn hyödyntäminen arjessa
-- tehokk
+Yhteenveto: Opintojaksolla perehdyt tekoälyn perusteisiin, sen toimintaperiaatteisiin ja käyttömahdollisuuksiin opiskelussa, työelämässä ja arjessa. Tutustut generatiiviseen tekoälyyn sekä opit hyödyntämään tekoälytyökaluja vastuullisesti ja tarkoituksenmukaisesti. Opintojakson aihealueet: tekoälyn peruskäsitteet ja kehitys tekoälyn toimintaperiaatteet ja eri muodot generatiivinen tekoäly ja suuret kielimallit tekoälyn hyödyntäminen arjessa tehokkaiden kehot
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 1.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16488,21 +16438,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: Opintojaksolla syvennät tekoälyosaamistasi kehittämisprojektin kautta. Projektin tuotos voi olla esimerkiksi
-
-- koulutusmateriaali 
-- tekoälyohjeistus 
-- tekoälyavustaja 
-
-Opintojakson sisältö koostuu seuraavista osa-alueista: 
-
-Tekoäly opetuksen kehittämisessä 
-- tekoälyn strateginen käyttö opetuksessa 
-- tekoälyn rooli tiimissä ja organisaatiossa 
-
-Kehittämisprojektin suunnittelu 
-- tavoitteiden määrittely 
-- kohderyhmän ja toteut
+Yhteenveto: Opintojaksolla syvennät tekoälyosaamistasi kehittämisprojektin kautta. Projektin tuotos voi olla esimerkiksi koulutusmateriaali tekoälyohjeistus tekoälyavustaja Opintojakson sisältö koostuu seuraavista osa-alueista: Tekoäly opetuksen kehittämisessä tekoälyn strateginen käyttö opetuksessa tekoälyn rooli tiimissä ja organisaatiossa Kehittämisprojektin suunnittelu tavoitteiden määrittely kohderyhmän ja toteutustason valinta (oma työ/tiimi/organisaat
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16550,15 +16486,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: Itsenäinen verkko-opintojakso koostuu neljästä osa-alueesta:
-
-- oman oppimisen tukeminen tekoälyn avulla: tiedon selkeyttäminen, keskustelun harjoittelu vieraalla kielellä, tiedon paloittelu, aikatauluttaminen
-
-- tekstin generointi tekoälyn avulla
-
-- tekoälyavusteinen tiedonhaku
-
-- tekoälytyökaluja hyödyntävä audiovisuaalinen esittäminen
+Yhteenveto: Itsenäinen verkko-opintojakso koostuu neljästä osa-alueesta: oman oppimisen tukeminen tekoälyn avulla: tiedon selkeyttäminen, keskustelun harjoittelu vieraalla kielellä, tiedon paloittelu, aikatauluttaminen tekstin generointi tekoälyn avulla tekoälyavusteinen tiedonhaku tekoälytyökaluja hyödyntävä audiovisuaalinen esittäminen
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16582,9 +16510,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Asiakaslähtöinen myyntiprosessi vaiheittain 
-- Asiakkaan tunnistaminen, määrittäminen ja asiakaskokemuksen kehittäminen 
-- Asiakashallinta sekä myyntityö kannattavasti ja strategisesti
+Yhteenveto: Asiakaslähtöinen myyntiprosessi vaiheittain Asiakkaan tunnistaminen, määrittäminen ja asiakaskokemuksen kehittäminen Asiakashallinta sekä myyntityö kannattavasti ja strategisesti
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16680,9 +16606,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Liiketoimintamuotoilun työkalut
-- Liiketoimintamuotoilun facilitointi
-- Prototyypit ja liiketoiminnan kokeilut
+Yhteenveto: Liiketoimintamuotoilun työkalut Liiketoimintamuotoilun facilitointi Prototyypit ja liiketoiminnan kokeilut
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16730,9 +16654,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Creating customer relationships and searching, finding or creating business opportunities
-- Creating solutions and creating service and product concepts
-- Creating a business model and creating the conditions for profitability
+Yhteenveto: Creating customer relationships and searching, finding or creating business opportunities Creating solutions and creating service and product concepts Creating a business model and creating the conditions for profitability
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 15.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16756,9 +16678,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen
-- Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen
-- Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen
+Yhteenveto: Asiakkuuksien luominen ja liiketoimintamahdollisuuden etsiminen, löytäminen tai luominen Ratkaisujen luominen ja palvelu ja tuotekonseptin luominen Liiketoimintamallin luominen ja kannattavuuden edellytysten luominen
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 15.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16806,9 +16726,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Are you interested in developing expertise required in global business? Do you like to learn in cross-cultural teams and close cooperation with companies?
-
-The Degree Programme in International Business enables students to develop expertise required in global business. The main focus of the studies is on international marketing as a part of successful business. Throughout the studies, students work in cross-cultural teams and develop their profes
+Yhteenveto: Are you interested in developing expertise required in global business? Do you like to learn in cross-cultural teams and close cooperation with companies? The Degree Programme in International Business enables students to develop expertise required in global business. The main focus of the studies is on international marketing as a part of successful business. Throughout the studies, students work in cross-cultural teams and develop their profess
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16854,16 +16772,35 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045274>)
 
+### 60/100 — REVIEW — VAASA: Lähiopetus, Managing Sustainable Business Development
+
+Svenska handelshögskolan
+Helsinki
+Yhteenveto: Bekanta dig noggrant med anmälningsvillkoren och informationen om studierna före du anmäler dig. Anmälan är bindande.
+Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
+Laajuus: 5.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: CLOSED
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +5 yksittäinen kurssi, ei kokonainen tutkinto
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045565>)
+
 ### 60/100 — REVIEW — Energiapalvelujen johtaminen
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Professional tasks:
-• Management of the energy services to meet customer needs
-• Leading a professional team
-• Improving energy and service efficiency and carrying out continuous development processes
-Product:
-• A portfolio based on case study assignments on energy service management, energy efficiency solutions and professional team leadership.
+Yhteenveto: Professional tasks: • Management of the energy services to meet customer needs • Leading a professional team • Improving energy and service efficiency and carrying out continuous development processes Product: • A portfolio based on case study assignments on energy service management, energy efficiency solutions and professional team leadership.
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16887,11 +16824,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tällä opintojaksolla pureudutaan henkilöstöresurssien johtamiseen strategisena kokonaisuutena, jossa päätökset näkyvät sekä tuloksellisuudessa että ihmisten sitoutumisessa. Opintojakso tarkastelee henkilöstöjohtamista koko elinkaaren näkökulmasta: ennakoivasta henkilöstösuunnittelusta rekrytointiin, osaamisen kehittämiseen, motivointiin ja muutostilanteiden johtamiseen.
-
-Opintojakson sisältöjä ovat:
-
--       Strateginen henkilöstöjohtaminen ja he
+Yhteenveto: Tällä opintojaksolla pureudutaan henkilöstöresurssien johtamiseen strategisena kokonaisuutena, jossa päätökset näkyvät sekä tuloksellisuudessa että ihmisten sitoutumisessa. Opintojakso tarkastelee henkilöstöjohtamista koko elinkaaren näkökulmasta: ennakoivasta henkilöstösuunnittelusta rekrytointiin, osaamisen kehittämiseen, motivointiin ja muutostilanteiden johtamiseen. Opintojakson sisältöjä ovat: Strateginen henkilöstöjohtaminen ja henkilöstösu
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16939,14 +16872,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojakson aihealueet:
-- Moniaisuuden käsitteen määrittäminen,
-- moninaisuuden johtamisen viitekehys,
-- moninaisuuden johtaminen osana organisaation strategista suunnittelua ja johtamista,
-- moninaisuuden johtaminen henkilöstöstrategian ja henkilöstöjohtamisen näkökulmasta,
-- moninaisuuden johtamisen rajapinnat organisaation ulkoisiin ja sisäisiin sidosryhmiin,
-- moninaisuuden johtaminen osana ennakoivaa johtamistyöskentelyä
-- moninaisuuden joh
+Yhteenveto: Opintojakson aihealueet: Moniaisuuden käsitteen määrittäminen, moninaisuuden johtamisen viitekehys, moninaisuuden johtaminen osana organisaation strategista suunnittelua ja johtamista, moninaisuuden johtaminen henkilöstöstrategian ja henkilöstöjohtamisen näkökulmasta, moninaisuuden johtamisen rajapinnat organisaation ulkoisiin ja sisäisiin sidosryhmiin, moninaisuuden johtaminen osana ennakoivaa johtamistyöskentelyä moninaisuuden johtamisen käytän
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -16994,9 +16920,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tapahtuman johtamiseen liittyy monia eri tehtäviä ja vastuita. Näitä ovat muun muassa tapahtuman suunnittelu, tarvittavien resurssien hankkiminen, markkinointi, ohjelmien järjestäminen, kustannusten hallinta, turvallisuuden varmistaminen ja palautteen kerääminen.
-
-Tapahtumassa on oltava riittävästi henkilökuntaa, joka vastaa tapahtuman sujuvuudesta ja turvallisuudesta. Tapahtuman johtaminen on moninainen prosessi, joka vaatii huolellista suunnitt
+Yhteenveto: Tapahtuman johtamiseen liittyy monia eri tehtäviä ja vastuita. Näitä ovat muun muassa tapahtuman suunnittelu, tarvittavien resurssien hankkiminen, markkinointi, ohjelmien järjestäminen, kustannusten hallinta, turvallisuuden varmistaminen ja palautteen kerääminen. Tapahtumassa on oltava riittävästi henkilökuntaa, joka vastaa tapahtuman sujuvuudesta ja turvallisuudesta. Tapahtuman johtaminen on moninainen prosessi, joka vaatii huolellista suunnitte
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17020,11 +16944,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tiedolla johtaminen sisältää monia erilaisia ulottuvuuksia tiedon hyödyntämisestä organisaatiossa. Paljon puhutaan tilastollisen informaation hyödyntämisestä, mutta se on vain yksi tiedon muoto. Tällä kurssilla käsittelemme erilaisia tiedon muotoja ja niiden hyödyntämistä.
-
-Kurssilla tutustumme tiedolla johtamisen teoriaan sekä teemme jokainen oman BI alustan.
-
-Opinto on YAMK-tasoinen.
+Yhteenveto: Tiedolla johtaminen sisältää monia erilaisia ulottuvuuksia tiedon hyödyntämisestä organisaatiossa. Paljon puhutaan tilastollisen informaation hyödyntämisestä, mutta se on vain yksi tiedon muoto. Tällä kurssilla käsittelemme erilaisia tiedon muotoja ja niiden hyödyntämistä. Kurssilla tutustumme tiedolla johtamisen teoriaan sekä teemme jokainen oman BI alustan. Opinto on YAMK-tasoinen.
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17144,11 +17064,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tällä opintojaksolla syvennyt strategiatyön ytimeen ja opit rakentamaan, johtamaan ja uudistamaan organisaation strategiaa asiakaslähtöisesti ja eettisesti kestävästi. Saat käytännölliset valmiudet strategiseen suunnitteluun, asiakkuuksien johtamiseen ja hallitustyöskentelyyn sekä strategian vaikuttavuuden seurantaan ja kehittämiseen muuttuvassa toimintaympäristössä.
-
-Opintojakson sisältöjä ovat:
-- Strategian suunnitteluprosessi
-- Strateginen suu
+Yhteenveto: Tällä opintojaksolla syvennyt strategiatyön ytimeen ja opit rakentamaan, johtamaan ja uudistamaan organisaation strategiaa asiakaslähtöisesti ja eettisesti kestävästi. Saat käytännölliset valmiudet strategiseen suunnitteluun, asiakkuuksien johtamiseen ja hallitustyöskentelyyn sekä strategian vaikuttavuuden seurantaan ja kehittämiseen muuttuvassa toimintaympäristössä. Opintojakson sisältöjä ovat: Strategian suunnitteluprosessi Strateginen suunnitt
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17196,12 +17112,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojakson keskeiset aihealueet:
-- Tiedolla johtamisen perusteet
-- Hiljainen tieto tapahtumatuotannossa
-- Seurantamittareiden tekeminen
-- Mittareiden analyysi
-- Teknologisia ratkaisuja tiedolla johtamiseen
+Yhteenveto: Opintojakson keskeiset aihealueet: Tiedolla johtamisen perusteet Hiljainen tieto tapahtumatuotannossa Seurantamittareiden tekeminen Mittareiden analyysi Teknologisia ratkaisuja tiedolla johtamiseen
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17225,9 +17136,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Tiedolla johtamisen perusteet -opintojaksolla poraudumme tiedolla johtamisen eri osa-alueisiin ja sinulle muodostuu kokonaiskuva sen mahdollisuuksista, hyödyistä sekä myös onnistumisen avaimista. Tietojohtamista lähestytään organisaatioiden käytännön toiminnan kautta ja eritellään organisaatioiden erilaisia tarpeita datan ja tiedon hyödyntämisessä. Lisäksi luodaan katsaus siihen, minkälaisia teknologioita eri tarpeet vaativat.
-
-Keskeiset sisältöa
+Yhteenveto: Tiedolla johtamisen perusteet -opintojaksolla poraudumme tiedolla johtamisen eri osa-alueisiin ja sinulle muodostuu kokonaiskuva sen mahdollisuuksista, hyödyistä sekä myös onnistumisen avaimista. Tietojohtamista lähestytään organisaatioiden käytännön toiminnan kautta ja eritellään organisaatioiden erilaisia tarpeita datan ja tiedon hyödyntämisessä. Lisäksi luodaan katsaus siihen, minkälaisia teknologioita eri tarpeet vaativat. Keskeiset sisältöal
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 2.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17277,9 +17186,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Oletko miettinyt, mitä oikeastaan tarkoittavat tiedon johtaminen, data management ja data governance? Miksi ne ovat niin tärkeitä tietojohtamisessa? Ja mitä osia niihin liittyy?
-
-Kurssilla käymme läpi tiedon hallintamalleja, dokumenttien hallintaa, tietojärjestelmän (sisältäen ihmisten toiminta/prosessit, data, sovellukset, fyysinen infra) mallintamista, tiedolla johtamisen ekosysteemi ajattelua, tiedon johtamisen kehitysasteita ja kehittämisen m
+Yhteenveto: Oletko miettinyt, mitä oikeastaan tarkoittavat tiedon johtaminen, data management ja data governance? Miksi ne ovat niin tärkeitä tietojohtamisessa? Ja mitä osia niihin liittyy? Kurssilla käymme läpi tiedon hallintamalleja, dokumenttien hallintaa, tietojärjestelmän (sisältäen ihmisten toiminta/prosessit, data, sovellukset, fyysinen infra) mallintamista, tiedolla johtamisen ekosysteemi ajattelua, tiedon johtamisen kehitysasteita ja kehittämisen me
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17329,11 +17236,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Organisaatio ja johtamisen rakenteet 
-- Ihmissuhdetaidot ja tiimityö 
-- Lait ja etiikka
-- Johtamisen työkalut
-- Tuloksellisuus
+Yhteenveto: Organisaatio ja johtamisen rakenteet Ihmissuhdetaidot ja tiimityö Lait ja etiikka Johtamisen työkalut Tuloksellisuus
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 4.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17469,7 +17372,7 @@ Miksi / huomioitavaa:
 
 Svenska handelshögskolan
 Helsinki
-Yhteenveto: Bekanta dig noggrant med [anmälningsvillkoren](https://www.hanken.fi/sv/sok-till-hanken/utbildningar/oppna-universitetsstudier/utbud-anmalan-och-villkor) och informationen om studierna före du anmäler dig. Anmälan är bindande.
+Yhteenveto: Bekanta dig noggrant med anmälningsvillkoren och informationen om studierna före du anmäler dig. Anmälan är bindande.
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 6.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17493,9 +17396,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Digitaalisen markkinoinnin strategiset toimintatavat
-- Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut
-- Markkinoinnilliset menetelmät työelämässä
+Yhteenveto: Digitaalisen markkinoinnin strategiset toimintatavat Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut Markkinoinnilliset menetelmät työelämässä
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 3.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17519,9 +17420,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Digitaalisen markkinoinnin strategiset toimintatavat
-- Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut
-- Markkinoinnilliset menetelmät työelämässä
+Yhteenveto: Digitaalisen markkinoinnin strategiset toimintatavat Digitaalisen markkinoinnin yleisimmät työkalut ja palvelut Markkinoinnilliset menetelmät työelämässä
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 3.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17545,9 +17444,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Vastuullinen kuluttajakäyttäytyminen
-- Maineen hallinta
-- Markkinoijan velvoitteet ja vastuullisuus
+Yhteenveto: Vastuullinen kuluttajakäyttäytyminen Maineen hallinta Markkinoijan velvoitteet ja vastuullisuus
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17571,9 +17468,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Urheilumarkkinoinnin ja brändinhallinnan keskeiset periaatteet 
-- Urheilualan tuotteiden ja palveluiden markkinointi
-- Brändin rakennus ja hallinta
+Yhteenveto: Urheilumarkkinoinnin ja brändinhallinnan keskeiset periaatteet Urheilualan tuotteiden ja palveluiden markkinointi Brändin rakennus ja hallinta
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17597,9 +17492,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Markkinoinnin perusteet
-- Liiketoiminnan kehittämisen perusteet
-- Viestintä ja vuorovaikutus tiimissä
+Yhteenveto: Markkinoinnin perusteet Liiketoiminnan kehittämisen perusteet Viestintä ja vuorovaikutus tiimissä
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 4.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17623,9 +17516,7 @@ Miksi / huomioitavaa:
 
 Hämeen ammattikorkeakoulu
 Hämeenlinna
-Yhteenveto: - Markkinoinnin perusteet
-- Liiketoiminnan kehittämisen perusteet
-- Viestintä ja vuorovaikutus tiimissä
+Yhteenveto: Markkinoinnin perusteet Liiketoiminnan kehittämisen perusteet Viestintä ja vuorovaikutus tiimissä
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 4.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17649,11 +17540,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojaksolla perehdyt digitaalisen markkinoinnin keskeisimpiin menetelmiin ja työkaluihin sekä opit, miten niitä voi soveltaa tapahtuman markkinoinnissa. Opintojaksolla harjoittelet digitaalisen markkinoinnin työkalujen käyttöä sekä opit analysoimaan ja visualisoimaan digitaalisista kanavista saatua dataa tapahtuman markkinoinnissa.
-
-1. Digitaalisen markkinoinnin työkalut ja menetelmät:
-•	Sisältömarkkinointi
-•	Hakukonenäkyvyys Googlessa (ilmain
+Yhteenveto: Opintojaksolla perehdyt digitaalisen markkinoinnin keskeisimpiin menetelmiin ja työkaluihin sekä opit, miten niitä voi soveltaa tapahtuman markkinoinnissa. Opintojaksolla harjoittelet digitaalisen markkinoinnin työkalujen käyttöä sekä opit analysoimaan ja visualisoimaan digitaalisista kanavista saatua dataa tapahtuman markkinoinnissa. Digitaalisen markkinoinnin työkalut ja menetelmät: •	Sisältömarkkinointi •	Hakukonenäkyvyys Googlessa (ilmainen j
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 3.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17677,13 +17564,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Opintojakson aiheita ovat:
-- markkinatestattuun liiketoimintaan perustuva yrittäjyys: omistajanvaihdos, sukupolven vaihdos tai yrityskauppa, franchising-yrittäjyys ja lisenssin ostaminen,
-- kohteen määrittäminen ja arviointi sekä hinnan määrittely,
-- omistajuuden vaihdosprosessi, sopimukset ja oikeudelliset kysymykset,
-- strateginen arviointi ja suunnittelu.
-
-Opintojakso on YAMK-tasoinen.
+Yhteenveto: Opintojakson aiheita ovat: markkinatestattuun liiketoimintaan perustuva yrittäjyys: omistajanvaihdos, sukupolven vaihdos tai yrityskauppa, franchising-yrittäjyys ja lisenssin ostaminen, kohteen määrittäminen ja arviointi sekä hinnan määrittely, omistajuuden vaihdosprosessi, sopimukset ja oikeudelliset kysymykset, strateginen arviointi ja suunnittelu. Opintojakso on YAMK-tasoinen.
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17731,11 +17612,7 @@ Miksi / huomioitavaa:
 
 Vaasan ammattikorkeakoulu
 Vaasa
-Yhteenveto: • Innovatiivisen yrittäjyyden ja innovaation käsitteet
-• Luova ongelmanratkaisuprosessi ja ideointimenetelmät (Työpaja tapahtumat)
-• Asiakaslähtöinen ajattelu ja arvolupaukset
-• Kannattavien liiketoimintamahdollisuuksien tunnistaminen ja arviointi (Business Model Canvas-  malliin pohjautuen)
-• Monialaisen yhteistyön ja tiimityöskentelyn merkitys innovaatioprosessissa (työpajat)
+Yhteenveto: • Innovatiivisen yrittäjyyden ja innovaation käsitteet • Luova ongelmanratkaisuprosessi ja ideointimenetelmät (Työpaja tapahtumat) • Asiakaslähtöinen ajattelu ja arvolupaukset • Kannattavien liiketoimintamahdollisuuksien tunnistaminen ja arviointi (Business Model Canvas-  malliin pohjautuen) • Monialaisen yhteistyön ja tiimityöskentelyn merkitys innovaatioprosessissa (työpajat)
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17783,9 +17660,7 @@ Miksi / huomioitavaa:
 
 Karelia-ammattikorkeakoulu
 Joensuu
-Yhteenveto: Haluatko tehdä työtäsi enemmän omien arvojesi mukaisesti, esimerkiksi huomioiden paremmin omat innovaatiosi, kestävän kehityksen tai megatrendit? Voisitko hyödyntää osaamistasi yrittäjämäisesti ja luoda uusia uramahdollisuuksia? Tämä opintojakso tarjoaa sinulle käytännönläheisen polun sote-alan yrittäjyyteen – ilman, että tarvitset valmista liikeideaa.
-
-Opintojaksolla tutustut sote-alan yrittäjyyden mahdollisuuksiin, voit kehittää oman palvelulii
+Yhteenveto: Haluatko tehdä työtäsi enemmän omien arvojesi mukaisesti, esimerkiksi huomioiden paremmin omat innovaatiosi, kestävän kehityksen tai megatrendit? Voisitko hyödyntää osaamistasi yrittäjämäisesti ja luoda uusia uramahdollisuuksia? Tämä opintojakso tarjoaa sinulle käytännönläheisen polun sote-alan yrittäjyyteen – ilman, että tarvitset valmista liikeideaa. Opintojaksolla tutustut sote-alan yrittäjyyden mahdollisuuksiin, voit kehittää oman palveluliik
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17833,15 +17708,7 @@ Miksi / huomioitavaa:
 
 Vaasan ammattikorkeakoulu
 Vaasa
-Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet
-
-Moduuli 2: Vastuullisuus organisaatioissa
-
-Moduuli 3: Strateginen johtaminen
-
-Moduuli 4: Tiimin lähijohtaminen
-
-Moduuli 5: Tunneäly johtamisessa
+Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet Moduuli 2: Vastuullisuus organisaatioissa Moduuli 3: Strateginen johtaminen Moduuli 4: Tiimin lähijohtaminen Moduuli 5: Tunneäly johtamisessa
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -17865,15 +17732,7 @@ Miksi / huomioitavaa:
 
 Vaasan ammattikorkeakoulu
 Vaasa
-Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet
-
-Moduuli 2: Vastuullisuus organisaatioissa
-
-Moduuli 3: Strateginen johtaminen
-
-Moduuli 4: Tiimin lähijohtaminen
-
-Moduuli 5: Tunneäly johtamisessa
+Yhteenveto: Moduuli 1: Kestävän johtamisen perusteet Moduuli 2: Vastuullisuus organisaatioissa Moduuli 3: Strateginen johtaminen Moduuli 4: Tiimin lähijohtaminen Moduuli 5: Tunneäly johtamisessa
 Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
 Laajuus: 5.0 opintopistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
@@ -20989,29 +20848,6 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000032648>)
-
-### 45/100 — REVIEW — VAASA: Lähiopetus, Managing Sustainable Business Development
-
-Svenska handelshögskolan
-Helsinki
-Yhteenveto: Bekanta dig noggrant med [anmälningsvillkoren](https://www.hanken.fi/sv/sok-till-hanken/utbildningar/oppna-universitetsstudier/utbud-anmalan-och-villkor) och informationen om studierna före du anmäler dig. Anmälan är bindande.
-Koulutustyyppi: OPEN HIGHER EDUCATION / COURSE
-Laajuus: 5.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 100.0 (lähteen summa; tarkista ehdot) ; Tarkista tieto korkeakoulun sivuilta.
-Toteutus: ON_SITE
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: CLOSED
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +5 yksittäinen kurssi, ei kokonainen tutkinto
-- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000045565>)
 
 ### 45/100 — REVIEW — Avoin yo: Kasvatus- ja koulutusyhteisöjen pedagoginen johtaminen 2026, UEF
 

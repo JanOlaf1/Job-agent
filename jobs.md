@@ -1,233 +1,98 @@
 # JOB AGENT
 
-Haku: 2026-12-20T21:08+02:00
+Haku: 2026-12-21T15:44+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+Sinulle on 3 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 206 | Lähetysrajan täyttäviä työpaikkoja: 85
-Vahvat: 0 | Harkitse: 0
+Uusia sopivia työpaikkoja: 3
+Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 85
+Vahvat: 3 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 9 UUTTA / MUUTTUNUTTA
+### 90/100 — STRONG — Myyntipäällikkö, DOKS
 
-### 85/100 — STRONG — Tradenomi (AMK), tietojenkäsittely
+Alma Media
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-21
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyntipäällikkö vastaa DOKSin uusasiakashankinnasta ja myynnin kasvattamisesta Suomessa. Tehtävään kuuluu koko myyntiprosessin hoitaminen prospektoinnista kaupan päättämiseen sekä myyntiputken ennustaminen. Hakijalla on vähintään kaksi vuotta B2B-myyntikokemusta, näyttöjä uusasiakashankinnasta sekä sujuva suomen ja englannin taito. Tehtävä tarjoaa vastuuta ja myynnin valmennusta kansainvälisesti kasvavassa yrit
+Hakuaika päättyy: 2027-01-13
+Lähteet: Jobly
 
-Hämeen ammattikorkeakoulu
-Hämeenlinna
-Yhteenveto: Kasva IT-alan ammattilaiseksi kehittämään tulevaisuuden ratkaisuja liiketoiminnalle! Tietojenkäsittelyn koulutuksessa opit kehittämään, turvaamaan ja ylläpitämään laadukkaita ja kestäviä ohjelmistoratkaisuja sekä saat mahdollisuuden kasvaa osaavaksi työyhteisön jäseneksi ratkomalla todellisia työelämältä tulevia haasteita. Opiskelet tekemällä, yhteistyössä muiden opiskelijoiden ja yritysten kanssa. Tekoälyä hyödynnetään IT-alalla enenevissä määri
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntipaallikko-doks-2821776>)
+
+### 90/100 — STRONG — Asiakkuuspäällikkö, suunnittelijat
+
+Experis
+Espoo, FI
+Julkaistu: 2026-12-21
+Yhteenveto: ACO Nordic Oy on Suomessa toimiva saksalaisen ACO Group :n tytäryhtiö. ACO Groupilla on 80 vuoden historia turvallisten ja tehokkaiden järjestelmien tuotannosta ja myynnistä vesien hallintaan. Olemme erikoistuneet kattaviin vedenhallinnan järjestelmäratkaisuihin. Tarjoamme turvallisia ja tehokkaita ratkaisuja huleveden ja jäteveden käsittelyyn. ACO Group toimii maailmanlaajuisesti 50 maassa ja tuotantolaitoksia on 20 maassa. Konserni työllistää y
+Hakuaika päättyy: 2027-02-19
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-suunnittelijat-2821866>)
+
+### 75/100 — STRONG — Tender Specialist, Hyvinkää
+
+Organisaatio tuntematon
+Hyvinkää
+Yhteenveto: About the role As our client's Tender Specialist, you will be responsible for various tasks throughout the tender process and work with complex project portfolios, aiming to exceed customer expectations. The team receives bids globally, so we are looking for someone eager to work in an international environment and to grow as a tender expert – you can be either in the beginning of your career or already gained some experience in the field. The te
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/tender-specialist-hyvinkaa/LGZ0KP>)
+
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+
+### 70/100 — STRONG — Liiketoiminnan erikoisammattitutkinto
+
+Sasky oppisopimus- ja työelämäpalvelut
+Sastamala
+Yhteenveto: Liiketoiminta muuttuu nopeasti ja alalla on hyvin moninaisia ja nopeasti muuntuvia työtehtäviä. Liiketoiminnan erikoisammattitutkinto antaa laaja-alaiset valmiudet työskennellä erilaissa yrityksissä ja organisaatioissa vaativissa  liiketoiminnan asiantuntija- tai esimiestehtävissä. Opiskelija kehittää taitojaan erityisesti asiakaslähtöisen liiketoimintaosaamisen johtamisen ja kehittämisen näkökulmasta. Opiskelija vahvistaa taitojaan toimia erilai
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton ; Oppisopimuskoulutus on opiskelijalle maksutonta. EU- ja ETA-alueen ulkopuolisten maiden kansalaisilta voidaan periä lukuvuosimaksu.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto
 Haku: OPEN
-Hakuaika päättyy: 2027-05-31T15:00
+Hakuaika päättyy: 2027-01-12T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002276>)
-
-### 75/100 — STRONG — Tradenomi AMK, tietojenkäsittely, verkkototeutus
-
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Tekoälyn ja ohjelmoinnin taitajana luot ratkaisuja Kiinnostaako sinua ohjelmointi ja tekoäly? Tietojenkäsittelyn tutkinto-ohjelmasta valmistut tradenomiksi, joka hallitsee ohjelmistonkehitystehtävät sekä tekoälyä hyödyntävien palveluiden suunnittelun ja toteutuksen. Tutkinto-ohjelman toteuttavat yhteistyössä Tampereen ammattikorkeakoulu (TAMK) ja Vaasan ammattikorkeakoulu (VAMK). Koulutus toteutetaan kokonaan verkossa ja se sisältää aikaan sidott
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003258>)
-
-### 75/100 — STRONG — Tradenomi (AMK), tietojenkäsittely
-
-Haaga-Helia ammattikorkeakoulu
-Helsinki
-Yhteenveto: Haaga-Helian tietojenkäsittelyn tradenomina olet työnantajien arvostama IT-asiantuntija, joka työskentelee eri kehittämistehtävissä erilaisissa yrityksissä ja organisaatioissa. Haaga-Heliassa voit yhdistää teknologian ja liiketoiminnan osaamiset oppimispolullasi. Tietojenkäsittelyn tradenomikoulutus vastaa kehittyviin työelämän tarpeisiin ja tarjoaa sinulle mahdollisuuden muotoilla omia opintojasi joustavasti. Voit suunnitella henkilökohtaisen op
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Yleinen ammattikorkeakoulukelpoisuus, Ylempi ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009237>)
-
-### 75/100 — STRONG — International Security, Security Management and Politics, Master of Social Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: OPEN
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041491>)
-
-### 75/100 — STRONG — Security Governance, Security Management and Politics , Master of Administrative Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: The Master’s Programme in Security Management and Politics (SAFER) is a unique combination of approaches based on administrative science and international politics. The insightful and dynamic programme provides students with a solid understanding in security management and governance, strategic issues and geopolitics as well as cross-boundary, cross-sectoral and hybridised nature of domestic and international security domains. The studies consist
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: OPEN
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041492>)
-
-### 75/100 — STRONG — Transformative Urban and Regional Governance, Master of Administrative Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: There is an increasing global demand for academic experts and highly qualified professionals capable of understanding and steering transformative change in cities and regions. Climate and sustainability transitions, socio-spatial inequalities, economic restructuring, and demographic challenges are fundamentally reshaping urban and regional development across the world. This need has been recognised by public authorities, international organisatio
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: OPEN
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042118>)
-
-### 75/100 — STRONG — Transforming Societies, Social Science Research, Master of Social Sciences (2 yrs), autumn 2027
-
-Tampereen yliopisto
-Tampere
-Yhteenveto: Transforming Societies offers an interdisciplinary approach to understanding contemporary societal challenges in a rapidly changing world. The programme focuses on the relationships between citizens, institutions, and environmental and public policies and equips students with the knowledge and skills needed to analyse and guide societal transformations toward socially just and environmentally sustainable futures. The programme builds on Tampere U
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Students from outside the EU, EEA and Switzerland who study in bachelor’s or master’s programmes taught in English are liable to pay tuition fee. For more information, please see Tuition Fees and Scholarships.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor)
-Haku: OPEN
-Hakuaika päättyy: 2027-01-07T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042123>)
-
-### 70/100 — STRONG — Data-analytiikka päätöksenteossa, tuotantotalouden diplomi-insinööri (2 v), Lappeenranta
-
-Lappeenrannan-Lahden teknillinen yliopisto LUT
-Lappeenranta
-Yhteenveto: Yritykset tarvitsevat yhä enemmän osaajia, jotka osaavat hyödyntää dataa päätöksenteossa ja strategiatyössä. Data-analyytikoiden tarve on kasvanut liike-elämässä merkittävästi viime vuosien aikana. Yhä useampi yritys pyrkii luomaan datalla arvoa ja on matkalla kohti dataohjautuvaa yrityskulttuuria. Data mahdollistaa kilpailuedun yritykselle vain, jos erilaiset datalähteet saadaan hyötykäyttöön ja jos analytiikan työkaluja ja tekniikoita osataan s
-Koulutustyyppi: UNIVERSITY DEGREE
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-01-21T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
+- +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000008790>)
-
-### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology
-
-Haaga-Helia ammattikorkeakoulu
-Helsinki
-Yhteenveto: The Degree Programme in Business Information Technology provides you with practical professional Business IT skills combined with an extensive theoretical base. The programme offers the most interesting areas of current IT education: software development; digital services; ICT Infrastructures, Cloud Services and Cybersecurity; and ICT and Business. In addition, the studies typically include content and practical application arranged in cooperatio
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi ammattikorkeakoulututkinto, Ylempi korkeakoulututkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-05-12T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009206>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000044118>)
 
 
 Lähteiden ongelmat:
@@ -2123,7 +1988,7 @@ Muistiinpanot:
 
 Clevry
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tulisiko sinusta Clevryn seuraava Account Manager? Jos viihdyt monipuolisessa roolissa, jossa yhdistyvät uusasiakashankinta, asiakkuuksien hoito, neuvonta ja pitkäjänteinen asiakassuhteiden rakentaminen - jatka lukemista. Me Clevryllä etsimme joukkoomme kunnianhimoista Account Manageria toimistollemme Helsinkiin. Tehtävä on toistaiseksi voimassa oleva, ja työskentely tapahtuu pääasiallisesti Kampin toimistollamme. Tulet osaksi kansainvälistä tiim
 Hakuaika päättyy: 2026-12-22
 Lähteet: Jobly
@@ -3787,6 +3652,48 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ratkaisuarkkitehteja-finanssitoimialan-uudistushankkeisiin-2820669>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Asiakkuuspäällikkö, suunnittelijat
+
+Experis
+Espoo, FI
+Julkaistu: 2026-12-21
+Yhteenveto: ACO Nordic Oy on Suomessa toimiva saksalaisen ACO Group :n tytäryhtiö. ACO Groupilla on 80 vuoden historia turvallisten ja tehokkaiden järjestelmien tuotannosta ja myynnistä vesien hallintaan. Olemme erikoistuneet kattaviin vedenhallinnan järjestelmäratkaisuihin. Tarjoamme turvallisia ja tehokkaita ratkaisuja huleveden ja jäteveden käsittelyyn. ACO Group toimii maailmanlaajuisesti 50 maassa ja tuotantolaitoksia on 20 maassa. Konserni työllistää y
+Hakuaika päättyy: 2027-02-19
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-suunnittelijat-2821866>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Myyntipäällikkö, DOKS
+
+Alma Media
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-21
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyntipäällikkö vastaa DOKSin uusasiakashankinnasta ja myynnin kasvattamisesta Suomessa. Tehtävään kuuluu koko myyntiprosessin hoitaminen prospektoinnista kaupan päättämiseen sekä myyntiputken ennustaminen. Hakijalla on vähintään kaksi vuotta B2B-myyntikokemusta, näyttöjä uusasiakashankinnasta sekä sujuva suomen ja englannin taito. Tehtävä tarjoaa vastuuta ja myynnin valmennusta kansainvälisesti kasvavassa yrit
+Hakuaika päättyy: 2027-01-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntipaallikko-doks-2821776>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -8612,9 +8519,9 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-08
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: B2B-myyjänä myyt valokuituratkaisuja taloyhtiöille kontaktoimalla niiden edustajia, tapaamalla asiakkaita ja ylläpitämällä asiakassuhteita. Tehtävä on vakituinen ja kokoaikainen (37,5 h/vko) Uudenmaan alueella, ja työ painottuu arkisin iltapäiviin ja iltoihin; aloitus mahdollisimman pian ja työsopimus solmitaan Eezy Henkilöstöpalveluiden kanssa. Pohjapalkka on 13,5 €/h ja käytössä on provisiomalli, jolloin tavo
-Hakuaika päättyy: 2026-12-14
+Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -8995,7 +8902,7 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Buukkaari kontaktoi yrityspäättäjiä ja sopii myyntitapaamisia Helsingin myyntitiimille. Työhön kuuluu asiakkaiden tarpeiden kartoittaminen ja asiakastietojen ylläpito. Tehtävässä arvostetaan aktiivisuutta, hyviä vuorovaikutustaitoja ja sujuvaa suomen kielen taitoa; myyntikokemus ei ole välttämätöntä. Työnantaja tarjoaa kattavan perehdytyksen ja kannustavan tiimin, ja palkka koostuu tuntipalkasta ja provisiosta.
 Hakuaika päättyy: 2026-12-28
 Lähteet: Jobly
@@ -9014,7 +8921,7 @@ Muistiinpanot:
 
 Prescott Oy / co Mercuri Urval
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat Prescottin makeiskategorian strategiaa, kasvua, valikoimaa ja kannattavuutta. Kehität asiakas- ja päämiessuhteita sekä johdat kahden asiantuntijan tiimiä. Tehtävä edellyttää vähintään viiden vuoden kaupallista tai kategoriajohtamisen kokemusta ja soveltuvaa ylempää korkeakoulututkintoa. Toimistosi sijaitsee Helsingissä, ja työssä on joustavat etätyömahdollisuudet. Tämä tiivistelmä on luotu tekoälyn avull
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -10072,6 +9979,24 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/toimistokoordinaattori-porvoo/SDV136>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Tender Specialist, Hyvinkää
+
+Organisaatio tuntematon
+Hyvinkää
+Yhteenveto: About the role As our client's Tender Specialist, you will be responsible for various tasks throughout the tender process and work with complex project portfolios, aiming to exceed customer expectations. The team receives bids globally, so we are looking for someone eager to work in an international environment and to grow as a tender expert – you can be either in the beginning of your career or already gained some experience in the field. The te
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/tender-specialist-hyvinkaa/LGZ0KP>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -12886,7 +12811,7 @@ Muistiinpanot:
 
 Suoramarkkinointi Mega Oy
 Kerava, FI
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Voit työskennellä päivä- tai iltavuorossa joko yritys- tai kuluttajamyynnissä. Myös kotoa käsin tehtävä etätyö on mahdollista. Päivävuoroissamme työskennellään pääosin kokoaikaisesti klo 8.30-16.00. Monet myyjistä ovat kouliintuneita myynnin ammattilaisia, mutta meillä on myös välivuotta pitäviä opiskelijoita, tulevia myyntitykkejä ja lisäansioita hakevia eläkeläisiä. Megalla usea työsuhde on kestänyt pitkään ja monilla jopa yli kymmenenkin 10 vu
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -14815,7 +14740,7 @@ Muistiinpanot:
 
 Academic Work
 Salo, FI, Lohja
-Julkaistu: 2026-12-14
+Julkaistu: 2026-12-21
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat SSO:n hallinnon ja toimipisteiden IT-laitteista, verkoista ja turvallisuusjärjestelmistä. Tehtäviin kuuluvat Windows-verkkojen ylläpito, laitetuki ja kenttäkäynnit. Työskentelet Lohjalla tai Halikossa hybridimallilla, ja tehtävään sisältyy matkustamista. Sinulla on verkkotekniikan osaamista, asiakaspalveluasennetta, sujuva suomen taito ja B-ajokortti. Tämä tiivistelmä on luotu tekoälyn avulla. Etsimme a
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -15421,6 +15346,26 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/pilviarkkitehti-tietohallinto-2719789>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Tietoturvapäällikkö
+
+Helsingin kaupunki
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-21
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tietoturvapäällikkö johtaa ja kehittää toimialan teknistä tietoturvaa ICT- ja OT-ympäristöissä. Tehtäviin kuuluvat riskien, haavoittuvuuksien ja poikkeamien hallinta sekä tietoturvan varmistaminen hankinnoissa ja toimittajayhteistyössä. Tehtävä edellyttää ylempää korkeakoulututkintoa, tietoturvaosaamista sekä sujuvaa suomen ja englannin taitoa. Tehtävä on vakinainen, ja tasopalkka on 4 903,88 euroa kuukaudessa 
+Hakuaika päättyy: 2027-02-19
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tietoturvapaallikko-2821483>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -19707,6 +19652,43 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/administration--sales-assistant-solibri-helsinkihybrid/CKHCCU>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Full Stack -kehittäjä, Helsinki
+
+Academic Work
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-21
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kehität sisäistä ERP-järjestelmää ja asiakkaiden suunnitteluohjelmistoja osana tuotekehitystiimiä. Työhön kuuluu full stack -kehitystä, Dockeria, palvelinylläpitoa, skriptausta ja tekoälyn hyödyntämistä. Tehtävässä edellytetään Docker- ja palvelinylläpitokokemusta sekä sujuvaa suomen ja hyvää englannin taitoa. Palkka on 4 000–6 000 €/kk osaamisen mukaan, ja työskentely tapahtuu Helsingin Herttoniemen toimistoll
+Hakuaika päättyy: 2027-02-19
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Docker; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/full-stack-kehittaja-helsinki-2821476>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Full Stack -kehittäjä, Helsinki
+
+Organisaatio tuntematon
+Herttoniemi, Helsinki
+Yhteenveto: Tehtävänkuvaus Ratkaisukehittäjänä otat haltuun Yhtiön järjestelmäkehityksen ja tuot aiemmin ulkoistetun koodauksen osaksi tuotekehitystiimiämme. Työskentelet kehittäen sekä sisäistä ERP-järjestelmää että asiakkaidemme käyttämiä suunnitteluohjelmia. Tarjoamme Tarjoamme kilpailukykyisen palkan (4 000 - 6 000 €/kk osaamisen mukaan), joustavat työajat Herttoiemen toimistolla osaavien kollegoiden kanssa. Pääset ensimmäisenä talon sisäisenä kehittäjän
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/full-stack-kehittaja-helsinki/755ERO>)
 Tila: UUSI
 Muistiinpanot: 
 
