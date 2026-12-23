@@ -15541,7 +15541,7 @@ Kokkola
 Yhteenveto: Tutkinnon tavoitteena on opiskella laaja-alaiset valmiudet tieto- ja viestintätekniikka-alan työtehtäviin. Suuntautumisopinnoissa syvennät osaamistasi elektroniikka-asentajaksi, hyvinvointiteknologia-asentajaksi, tietoliikenneasentajaksi, IT-tukihenkilöksi tai ohjelmistokehittäjäksi. Tutkinnon suoritettuasi olet tietojenkäsittelyn ammattilainen. Tutkinnossa opiskelet perusteita tietoteknisen ympäristön hallinnasta mm. käyttöjärjestelmistä, lähive
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Syksy 2027 ; Syksy 2026
+Ajankohta: Syksy 2026 ; Syksy 2027
 Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Toisen asteen koulutuksen lukuvuosimaksut Jos aloitat opinnot 1.8.2026 jälkeen ja olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.kpedu.fi/hakijalle/hakeutuminen-koulutukseen/lukuvuo
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
@@ -19455,10 +19455,10 @@ Turku
 Yhteenveto: Information and Communications Technology (ICT) deals with technologies, methods and tools such as software applications and engineering, data networks and cybersecurity, games and embedded IoT devices and systems. This programme offers you versatile opportunities as a future ICT professional. The extent of the Bachelor of Engineering degree programme is 240 ECTS credits and the planned duration of the studies is four years. The degree is placed 
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026
+Ajankohta: Syksy 2026 ; Kevät 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Harkinnanvaraisuus tai erivapaus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
 Haku: CLOSED
 Hakuaika päättyy: 2026-11-13T15:00
 Lähteet: Opintopolku

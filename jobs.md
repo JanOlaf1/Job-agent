@@ -1,46 +1,27 @@
 # JOB AGENT
 
-Haku: 2026-12-22T23:07+02:00
+Haku: 2026-12-23T15:03+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 3 uutta sopivaa työpaikkaa.
+Sinulle on 5 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 3
-Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 80
-Vahvat: 3 | Harkitse: 0
+Uusia sopivia työpaikkoja: 5
+Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 79
+Vahvat: 5 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 100/100 — STRONG — Summer Trainee, Data Engineering
+### 90/100 — STRONG — Aluemyyntipäällikkö K-Auto Audi, Vantaa
 
-UPM
-Tampere, FI, Helsinki, Uusimaa
-Julkaistu: 2026-12-22
-Yhteenveto: During the summer you will gain valuable work experience to support your studies. We offer versatile tasks in an international company that is committed to sustainable development. We are frontrunners in developing renewable alternatives to fossil-based materials. Join us to renew the everyday, for a future beyond fossils! We are now looking for a Summer Trainee, Data Engineering, to join UPM Adhesive Materials' Data Platform team, part of Digita
-Hakuaika päättyy: 2027-02-20
+K Auto Oy
+Vantaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Hakuaika alkaa: 23.12.2026 Hakuaika päättyy: 25.01.2027 Merkkejä tulevaisuudesta – tule osaksi yli tuhannen autoalan ammattilaisen joukkoa Haluatko rakentaa yhtä automarkkinan halutuimmista brändeistä, jossa rohkeimmat pärjäävät ja asenne ratkaisee? Jos asiakkaat sytyttävät ja viihdyt kovassa vauhdissa, tämä tehtävä on sinua varten. Vahva brändi herättää tunteita ja ylittää odotukset. Audilla se tarkoittaa laatua, viimeistelyä ja tyytyväisiä asia
+Hakuaika päättyy: 2027-01-06
 Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +10 teknologia: python
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-- ? ilmoituksessa mainitaan SQL; osaamista ei ole vahvistettu profiilissa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/summer-trainee-data-engineering-2822928>)
-
-### 90/100 — STRONG — Key Account Specialist, KONE, Hyvinkää
-
-KONE Industrial Oy
-Hyvinkää
-Yhteenveto: About the role Working from KONE’s Hyvinkää office, you will be part of KONE Industrial’s Global Spares Supply (GSS) unit, which specializes in elevator and escalator spare parts. You will collaborate closely with colleagues across the organization, including frontline support and external sales teams. Your main focus is ensuring that customer orders, inquiries, and technical cases move forward efficiently from start to finish. This dynamic, hand
-Lähteet: Academic Work
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
@@ -50,15 +31,51 @@ Miksi / huomioitavaa:
 - +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/key-account-specialist-kone-hyvinkaa/WC7H5C>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/aluemyyntipaallikko-k-auto-audi-vantaa-2823346>)
 
-### 75/100 — STRONG — Aluemyyntipäällikkö, Etelä-Suomi
+### 80/100 — STRONG — Energiakonsultoinnin myynnin nuorempi asiantuntija
 
-TECA Oy
-FI, Vantaa
-Julkaistu: 2026-12-22
-Yhteenveto: Haluatko avata uusia asiakkuuksia Etelä-Suomen teollisuudessa ja päästä mukaan tehtaiden tuleviin investointeihin? TECA etsii aluemyyntipäällikköä Etelä-Suomeen. Saat vastuullesi TECAn myynniltään suurimman teollisuusmyynnin alueen. Alueella on jo ostavia asiakkaita, ja yhteistyö urakoitsijoiden kanssa on vakiintunutta. Tärkein tehtäväsi on kasvattaa myyntiä löytämällä uusia teollisuusasiakkaita. Työ on itsenäistä kenttämyyntiä. Tapaat tehtailla 
-Hakuaika päättyy: 2026-12-31
+Granlund
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työskentelet energiakonsultoinnin myynnissä ja hankit asiakkaita sekä sovit tapaamisia. Osallistut energiahankkeisiin, teet laskelmia ja esität tuloksia asiakkaille. Tehtävä sopii energia-, LVI- tai muun soveltuvan alan opiskelijalle tai vastavalmistuneelle, jolla on myyntihenkisyyttä ja suomen sekä englannin taito. Työ on 6 kuukauden määräaikaisuus 2–3 päivänä viikossa, ja palkka on 15–20 €/h. Tämä tiivistelmä
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/energiakonsultoinnin-myynnin-nuorempi-asiantuntija-2823039>)
+
+### 80/100 — STRONG — Energiakonsultoinnin myynnin nuorempi asiantuntija
+
+Granlund
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kontaktoit asiakkaita, sovit tapaamisia ja osallistut energia- ja päästölaskelmiin sekä hankkeiden kannattavuustarkasteluihin. Työ on Helsingissä osa-aikainen, 2–3 päivää viikossa, ja määräaikainen kuudeksi kuukaudeksi. Tehtävä sopii energia-, LVI- tai muun soveltuvan alan korkeakouluopiskelijalle tai vastavalmistuneelle, jolla on myyntihenkisyyttä ja sujuva suomen ja englannin taito. Palkka on 15–20 euroa tunn
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/energiakonsultoinnin-myynnin-nuorempi-asiantuntija-2823044>)
+
+### 75/100 — STRONG — Asiakashankkija
+
+Suoramarkkinointi Mega Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Haemme Pasilan Megatiimiimme vahvistuksia. Tehtävänäsi on myydä ja markkinoida puhelimitse laadukkaita tuotteita ja palveluita niitä tarvitseville asiakkaille. Projektit voivat olla moninaisia ja suuntautua sekä kotitalouksiin että yrityksille. Ajankohdasta ja kyvyistäsi riippuen voit esim. myydä näkyvyyttä, hankkia uusia asiakkaita, tehdä kartoituksia tai buukata tapaamisia asiantuntijoille. Tarjoamme Sinulle hyvät työvälineet, monipuoliset proj
+Hakuaika päättyy: 2027-02-21
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -67,69 +84,38 @@ Miksi / huomioitavaa:
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/aluemyyntipaallikko-etela-suomi-2822756>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakashankkija-2823047>)
 
-## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
+### 75/100 — STRONG — Asiakkuuspäällikkö HUS Työterveys
 
-### 85/100 — STRONG — Yrittäjyys ja yrityksen johtaminen, tuotantotalouden diplomi-insinööri (2 v), Lahti
+HUS
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat HUS Työterveyden asiakkuuksien johtamisesta ja kehittämisestä sekä työterveysyhteistyön ja asiakaskokemuksen vahvistamisesta. Tehtävässä kehität palveluja ja toimintamalleja sekä asetat tavoitteita ja seuraat niiden toteutumista. Edellytyksenä ovat soveltuva tutkinto, kokemus työterveyshuollon suurasiakkuuksista ja hyvä suomen sekä tyydyttävä ruotsin kielen taito. Tehtävä on vakituinen ja kokoaikainen, 
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
 
-Lappeenrannan-Lahden teknillinen yliopisto LUT
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-hus-tyoterveys-2823027>)
+
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+
+### 70/100 — STRONG — Tieto- ja viestintätekniikan perustutkinto, oppisopimus (voimaantulo 1.8.2026)
+
+Koulutuskeskus Salpaus
 Lahti
-Yhteenveto: Yrittäjyys ja yrityksen johtaminen -maisteriohjelma on rakennettu kahden kantavan teeman ympärille: yrittäjyys ilmiönä ja yrittäjyys toimintana. Opintojesi aikana perehdyt yrittäjyyden teoreettiseen taustaan, yrittäjyysilmiön eri osa-alueisiin ja yrittäjyyden edistämiseen. Myös yrityksen perustamista sekä yritystoiminnan kehittämistä, uudistamista ja yrityksen kasvua käsitellään ohjelmassa monipuolisesti. Ohjelma antaa sinulle akateemisten yrittä
-Koulutustyyppi: UNIVERSITY DEGREE
-Laajuus: 120.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-01-21T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009367>)
-
-### 85/100 — STRONG — Bachelor of Business Administration, International Business
-
-Haaga-Helia ammattikorkeakoulu
-Helsinki
-Yhteenveto: Haaga-Helia’s International Business degree offers a holistic business understanding and competencies needed in the changing global and digital business environment. Studies include close co-operation with businesses. In the International Business Degree, you can choose your Major from five specialisation fields: Accounting and Finance People Management Marketing and Sales Supply Chain Management You will study in Haaga-Helia’s truly internationa
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
-Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Haaga-Helia UAS will charge a tuition fee from a student accepted to a degree programme taught in English. EU/EEA area and Swiss citizens are not subject to the charge. See information about Tuition Fees and Scholarships here.
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammattikorkeakoulututkinto, Ylempi ammattikorkeakoulututkinto, Alempi korkeakoulututkinto, Ylempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalainen ylioppilastutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ammatillinen perustutkinto, Lisensiaatin tutkinto, Tohtorin tutkinto, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2027-05-12T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009871>)
-
-### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Ohjelmistokehitys ja kyberturvallisuus, monimuoto-opinnot, Kajaani
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Tämä koulutus on suunnattu sinulle, joka haluat kehittää vahvan osaamisen ohjelmistokehityksestä ja kyberturvallisuudesta. Se sopii sekä alanvaihtajille että jo ICT-alalla työskenteleville, jotka haluavat syventää osaamistaan. Monimuotototeutus mahdollistaa opiskelun työn ohessa. Koulutuksen aikana opit suunnittelemaan ja toteuttamaan moderneja ohjelmistoja sekä varmistamaan niiden tietoturvan. Opinnot kattavat mm.: Ohjelmoinnin ja ohjelmistokehi
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Yhteenveto: Elektroniikka-asentaja Kiinnostavatko sinua elektroniikka, ohjelmointi ja tietokoneet? Elektroniikka-asentajan monipuolisissa opinnoissa pääset perehtymään mm. komponenttien valmistamiseen, testaamiseen ja huoltoon. Elektroniikka ja sen tuomat mahdollisuudet kehittyvät jatkuvasti ja sitä hyödynnetään tulevaisuudessakin monilla aloilla. Hyvinvointiteknologia-asentaja Hyvinvointiteknologia-asentajana osaat asentaa ja ylläpitää turvalaite- ja hyvinv
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Henkilökohtaisen suunnitelman mukaan
+Hinta: Maksuton ; Opetus on maksutonta. 1.8.2026 alkaen koulutukset ovat osalle EU- ja ETA-maiden ulkopuolelta tuleville opiskelijoille maksullisia. Lue lisää opiskelun kustannuksista ja lukuvuosimaksusta Salpauksen sivuilta .
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Peruskoulu
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -137,58 +123,11 @@ Lähteet: Opintopolku
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: IT
 - +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000034612>)
-
-### 75/100 — STRONG — Poliittinen historia ja valtio-oppi 50-75 op
-
-Työväen Akatemia
-Kauniainen
-Yhteenveto: Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston 
-Koulutustyyppi: vapaa-sivistystyo-muu
-Laajuus: 53.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 2790.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-08-08T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238>)
-
-### 70/100 — STRONG — Bachelor of Engineering, Automation Engineering, päivätoteutus
-
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: Seinäjoen ammattikorkeakoulun englanninkielinen Automation Engineering tutkinto-ohjelma on suunniteltu vastaamaan teollisuuden tulevaisuuden osaamistarpeisiin. Perinteisen automaatiotekniikan vahvan osaamisen lisäksi saat hyvät valmiudet tietotekniikassa ja ohjelmoinnissa. SEAMK tunnetaan teollisen internetin, digitaalisen valmistuksen ja teollisuusrobotiikan tutkimus- ja kehittämistoiminnasta, ja tämä osaaminen näkyy myös opetuksessa. Opintoihis
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees in the academic year 2027-2028 For Non-EU/EEA citizens the Tuition fee at SEAMK in Bachelor degree programmes conducted in English is 9500 € per academic year. More information about tuition fees and scholarships at SEAMK webpage .
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001562>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038104>)
 
 
 Lähteiden ongelmat:
@@ -3714,7 +3653,7 @@ Muistiinpanot:
 
 Mehiläinen Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-23
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat 6–10 hengen SME-myyntitiimiä kohti sovittuja tavoitteita. Kehität myyntiputkea, myyntikanavien käyttöä ja tiedolla johdettavaa, kustannustehokasta myyntityötä. Tehtävässä edellytetään näyttöjä B2B-palvelumyynnin tiimin esihenkilötyöstä ja myyjien tulosten kehittämisestä. Työ on vakituinen ja kokoaikainen pääkaupunkiseudulla, ja hakuaika päättyy 6.1.2027. Tämä tiivistelmä on luotu tekoälyn av
 Hakuaika päättyy: 2027-02-14
 Lähteet: Jobly
@@ -3853,6 +3792,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/key-account-specialist-kone-hyvinkaa/WC7H5C>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Aluemyyntipäällikkö K-Auto Audi, Vantaa
+
+K Auto Oy
+Vantaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Hakuaika alkaa: 23.12.2026 Hakuaika päättyy: 25.01.2027 Merkkejä tulevaisuudesta – tule osaksi yli tuhannen autoalan ammattilaisen joukkoa Haluatko rakentaa yhtä automarkkinan halutuimmista brändeistä, jossa rohkeimmat pärjäävät ja asenne ratkaisee? Jos asiakkaat sytyttävät ja viihdyt kovassa vauhdissa, tämä tehtävä on sinua varten. Vahva brändi herättää tunteita ja ylittää odotukset. Audilla se tarkoittaa laatua, viimeistelyä ja tyytyväisiä asia
+Hakuaika päättyy: 2027-01-06
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/aluemyyntipaallikko-k-auto-audi-vantaa-2823346>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -4930,6 +4890,46 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/your-first-job-finland-while-studying-no-experience-needed-2821167>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Energiakonsultoinnin myynnin nuorempi asiantuntija
+
+Granlund
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työskentelet energiakonsultoinnin myynnissä ja hankit asiakkaita sekä sovit tapaamisia. Osallistut energiahankkeisiin, teet laskelmia ja esität tuloksia asiakkaille. Tehtävä sopii energia-, LVI- tai muun soveltuvan alan opiskelijalle tai vastavalmistuneelle, jolla on myyntihenkisyyttä ja suomen sekä englannin taito. Työ on 6 kuukauden määräaikaisuus 2–3 päivänä viikossa, ja palkka on 15–20 €/h. Tämä tiivistelmä
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/energiakonsultoinnin-myynnin-nuorempi-asiantuntija-2823039>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Energiakonsultoinnin myynnin nuorempi asiantuntija
+
+Granlund
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kontaktoit asiakkaita, sovit tapaamisia ja osallistut energia- ja päästölaskelmiin sekä hankkeiden kannattavuustarkasteluihin. Työ on Helsingissä osa-aikainen, 2–3 päivää viikossa, ja määräaikainen kuudeksi kuukaudeksi. Tehtävä sopii energia-, LVI- tai muun soveltuvan alan korkeakouluopiskelijalle tai vastavalmistuneelle, jolla on myyntihenkisyyttä ja sujuva suomen ja englannin taito. Palkka on 15–20 euroa tunn
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/energiakonsultoinnin-myynnin-nuorempi-asiantuntija-2823044>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -10219,6 +10219,44 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 75/100 — STRONG — Asiakashankkija
+
+Suoramarkkinointi Mega Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Haemme Pasilan Megatiimiimme vahvistuksia. Tehtävänäsi on myydä ja markkinoida puhelimitse laadukkaita tuotteita ja palveluita niitä tarvitseville asiakkaille. Projektit voivat olla moninaisia ja suuntautua sekä kotitalouksiin että yrityksille. Ajankohdasta ja kyvyistäsi riippuen voit esim. myydä näkyvyyttä, hankkia uusia asiakkaita, tehdä kartoituksia tai buukata tapaamisia asiantuntijoille. Tarjoamme Sinulle hyvät työvälineet, monipuoliset proj
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakashankkija-2823047>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Asiakkuuspäällikkö HUS Työterveys
+
+HUS
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat HUS Työterveyden asiakkuuksien johtamisesta ja kehittämisestä sekä työterveysyhteistyön ja asiakaskokemuksen vahvistamisesta. Tehtävässä kehität palveluja ja toimintamalleja sekä asetat tavoitteita ja seuraat niiden toteutumista. Edellytyksenä ovat soveltuva tutkinto, kokemus työterveyshuollon suurasiakkuuksista ja hyvä suomen sekä tyydyttävä ruotsin kielen taito. Tehtävä on vakituinen ja kokoaikainen, 
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-hus-tyoterveys-2823027>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 73/100 —  — Software Developer
 
 Organisaatio tuntematon
@@ -14864,7 +14902,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Espoo, Hyvinkää
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-23
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Product Designer will bridge business stakeholders and development teams to design solutions for the programming process of automation lines. Key duties include gathering global requirements, writing IT specifications, maintaining documentation, and managing an agile backlog in 2–4 week sprints. The fixed-term position is based in Espoo and Hyvinkää and runs until June 24, 2027 with opportunities to work in
 Hakuaika päättyy: 2027-01-24
 Lähteet: Jobly
@@ -15321,7 +15359,7 @@ Muistiinpanot:
 
 Clevry
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-23
 Yhteenveto: IT-tukihenkilö, Helsinki Oletko palveluhenkinen ja pidätkö yritysasiakkaiden auttamisesta teknisissä haasteissa? Työskenteletkö ratkaisukeskeisesti ja vietkö asiat mielelläsi loppuun? Saatat olla etsimämme henkilö! Etsimme Clevryllä nyt IT-tukihenkilöä vakituiseen työsuhteeseen Helsinkiin. Tehtävä on kokoaikainen. Työllistyt Clevryn palvelukseen ja työskentelet asiakkaamme tiloissa. Työtä tehdään arkipäivisin normaalina toimistoaikana. Työ alkaa 
 Hakuaika päättyy: 2027-02-07
 Lähteet: Jobly
@@ -15632,7 +15670,7 @@ Muistiinpanot:
 
 Helsingin yliopisto
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-23
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja kehität Helsingin yliopiston keskustakampuksen kymmenen hengen IT-lähitukitiimiä. Vastaat työn päivittäisestä organisoinnista, palvelun laadusta ja asiakasyhteistyöstä sekä ratkaiset itse IT-ongelmia. Tehtävässä edellytetään soveltuvaa osaamista, vahvoja vuorovaikutus- ja organisointitaitoja sekä suomen ja englannin taitoa. Kuukausipalkka on noin 4 330–4 600 euroa, ja tehtävä alkaa 1.3.2027 tai sopimu
 Hakuaika päättyy: 2027-02-20
 Lähteet: Jobly
@@ -15684,6 +15722,42 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-specialist-kone-hyvinkaa-2822875>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Jr. QA Engineer, Espoo
+
+Academic Work
+Helsinki, Uusimaa, FI, Espoo
+Julkaistu: 2026-12-23
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Test Windows desktop software that controls advanced scientific instruments. Design and execute release tests, automate regression testing, and track defects. Collaborate with developers and use AI tools to support QA workflows. Bring testing knowledge, an interest in automation, strong communication, and eagerness to learn. Tämä tiivistelmä on luotu tekoälyn avulla. Join our customer's innovative software team
+Hakuaika päättyy: 2027-02-21
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/jr-qa-engineer-espoo-2823416>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Jr. QA Engineer, Espoo
+
+Organisaatio tuntematon
+Espoo
+Yhteenveto: About the role As a Jr. QA Engineer, you will focus on software release testing and improving regression testing through automation for Windows desktop software. Initially, you will work alongside a senior QA engineer for a smooth transition, after which you will manage daily QA activities independently with the support of the development team. You are offered Hands-on experience testing advanced software that controls scientific instruments Supp
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/jr-qa-engineer-espoo/N3GIQ6>)
 Tila: UUSI
 Muistiinpanot: 
 
