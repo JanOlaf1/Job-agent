@@ -1,176 +1,54 @@
 # JOB AGENT
 
-Haku: 2026-12-23T22:41+02:00
+Haku: 2026-12-24T15:13+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 9 uutta sopivaa työpaikkaa.
+Sinulle on 2 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 9
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 86
-Vahvat: 9 | Harkitse: 0
+Uusia sopivia työpaikkoja: 2
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 88
+Vahvat: 2 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Customer Success Manager
-
-Volvo Construction Equipment Finland Oy
-Piikkiö, FI, Pirkkala, Vantaa, Oulu
-Julkaistu: 2026-12-23
-Yhteenveto: As a Customer Success Manager you will help our customers develop their business and improve operational efficiency by leveraging machine data, digital services, site solutions and operator training. Together with customers, you will identify opportunities for improvement and turn them into practical actions. You’ll be the customer’s main point of contact throughout the active contract, working with workshops, Volvo teams, and other partners to m
-Hakuaika päättyy: 2027-01-06
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-success-manager-2823623>)
-
-### 90/100 — STRONG — Myyjä Elisa Oyj, Uusimaa
-
-Barona Sales Oy
-Helsinki, Uusimaa, FI, Vantaa, Espoo, Kerava, Järvenpää, Hyvinkää, Vihti, Lohja, Porvoo, Riihimäki, Kirkkonummi
-Julkaistu: 2026-12-23
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt Elisan tuotteita ja palveluita myymälöissä, tapahtumissa, myyntipisteillä ja puhelimitse Uudellamaalla. Työ edellyttää tavoitteellista myyntiotetta, joustavuutta sekä sujuvaa suomen ja englannin taitoa. Tarjolla on vakituinen työsuhde, vähintään 15 tuntia viikossa ja mahdollisuus lisätunteihin. Palkka on 15,96 €/h sekä myyntipalkkiot, ja työhön kuuluu kattava perehdytys. Tämä tiivistelmä on luotu tekoälyn 
-Hakuaika päättyy: 2027-02-21
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-elisa-oyj-uusimaa-2823538>)
-
-### 80/100 — STRONG — Customer experience and insight expert
-
-Wärtsilä
-Helsinki, Uusimaa, FI, Vaasa
-Julkaistu: 2026-12-23
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Measure and analyze customer feedback to identify insights and improvement opportunities. Present findings, track KPIs and follow up on customer-focused actions. Bring 4–5 years of customer insights experience, strong data and presentation skills, and fluent English. Join Wärtsilä Energy’s global team in Helsinki or Vaasa, Finland; apply by 17 January 2027. Tämä tiivistelmä on luotu tekoälyn avulla. Wärtsilä is
-Hakuaika päättyy: 2027-02-21
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-- -10 pyytää vähintään 4 vuotta kokemusta
-- ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-experience-and-insight-expert-2823544>)
-
-### 75/100 — STRONG — Group Controller – IFRS & Consolidation | Helsinki, Vaasa or Turku
+### 90/100 — STRONG — Customer Success Advisor, Helsinki
 
 Organisaatio tuntematon
-Helsinki, Vaasa or Turku, very flexible hybrid
-Yhteenveto: About the role We are looking for a Group Controller to join our client, an international technology company operating in the rapidly developing energy sector. The company is currently establishing its own financial processes, reporting structures and systems, offering an exciting opportunity for someone who enjoys taking responsibility and influencing how things are done. In this newly created position, you will take ownership of group consolida
+Helsinki
+Yhteenveto: Tehtävänkuvaus Tässä roolissa pääset toimimaan pienyritysasiakkaiden tukena sähköpostitse. Tehtävä soveltuu erinomaisesti uransa alussa olevalle tekijälle tai opiskelijalle, joka haluaa kehittää osaamistaan IT-painotteisessa asiakaspalvelussa. Työskentelet tavoitteellisessa mutta erittäin kannustavassa tiimiympäristössä. Tarjoamme Asiakkaamme tarjoaa sinulle kattavan perehdytyksen sekä nimetyn mentorin tukemaan päivittäistä työtäsi. Pääset kartut
 Lähteet: Academic Work
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/group-controller--ifrs--consolidation--helsinki-vaasa-or-turku/PHC7E2>)
-
-### 75/100 — STRONG — Group Controller – IFRS & Consolidation | Helsinki, Vaasa or Turku
-
-Organisaatio tuntematon
-Helsinki, Vaasa or Turku, very flexible hybrid
-Yhteenveto: About the role We are looking for a Group Controller to join our client, an international technology company operating in the rapidly developing energy sector. The company is currently establishing its own financial processes, reporting structures and systems, offering an exciting opportunity for someone who enjoys taking responsibility and influencing how things are done. In this newly created position, you will take ownership of group consolida
-Lähteet: Academic Work
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/group-controller--ifrs--consolidation--helsinki-vaasa-or-turku/YS5OUI>)
-
-### 75/100 — STRONG — Varaosamyyjä Algol Technics Oy:lle
-
-Workpower Oy
-Espoo, FI, Helsinki, Uusimaa, Hyvinkää, Järvenpää, Kerava, Lahti, Nurmijärvi, Tuusula, Vantaa
-Julkaistu: 2026-12-23
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat varaosamyynnistä Etelä-Suomessa, varaston koordinoinnista ja toimitusketjun sujuvuudesta. Tehtävässä tarvitaan teknisen alan kokemusta, yhteistyötaitoja, organisointikykyä ja englannin taitoa. Työ on vakituinen ja hybridimuotoinen, ja palkka sovitaan osaamisen ja kokemuksen mukaan. Algol Technics tarjoaa ammatillisen kehittymisen mahdollisuuksia, henkilöstöetuja ja bonusjärjestelmän. Tämä tiivistelmä on
-Hakuaika päättyy: 2027-02-21
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
 - +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/varaosamyyja-algol-technics-oylle-2823539>)
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/customer-success-advisor-helsinki/OY0N5C>)
 
-### 75/100 — STRONG — Group Controller – IFRS & Consolidation | Helsinki, Vaasa or Turku
-
-Organisaatio tuntematon
-Helsinki, Vaasa or Turku, very flexible hybrid
-Yhteenveto: About the role We are looking for a Group Controller to join our client, an international technology company operating in the rapidly developing energy sector. The company is currently establishing its own financial processes, reporting structures and systems, offering an exciting opportunity for someone who enjoys taking responsibility and influencing how things are done. In this newly created position, you will take ownership of group consolida
-Lähteet: Academic Work
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/group-controller--ifrs--consolidation--helsinki-vaasa-or-turku/0R88WW>)
-
-### 65/100 — STRONG — Junior Manual Tester (Mobile & Web) – Banking Sector, Oulu
+### 90/100 — STRONG — Customer Success Advisor, Helsinki
 
 Academic Work
-Helsinki, Uusimaa, FI, Oulu
-Julkaistu: 2026-12-23
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Join the on-site QA team in Oulu as a junior manual tester for mobile and web banking applications. Test features, user interfaces, hotfixes, and regressions, documenting bugs and results in Jira. Applicants need an IT bachelor’s degree, strong English, basic testing knowledge, and a proactive, collaborative approach. Gain hands-on QA experience with team support, occupational healthcare, and an Epassi lunch be
-Hakuaika päättyy: 2027-02-21
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-24
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tuet pienyritysasiakkaita sähköpostitse ja opastat verkkopalveluiden sekä tuotteiden käytössä. Ratkot perustason teknisiä ongelmia ja välität vaativammat tukipyynnöt asiantuntijoille. Tehtävässä tarvitset sujuvaa suomen ja hyvää englannin kielen taitoa sekä verkkosivujen ja sähköpostien perustuntemusta. Saat kattavan perehdytyksen ja mentorin tuen, ja työskentelet joustavasti hybridimallilla Helsingin Pasilassa
+Hakuaika päättyy: 2027-01-10
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
 - +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/junior-manual-tester-mobile-web-banking-sector-oulu-2823536>)
-
-### 65/100 — STRONG — Junior Process Design Engineer / Process Design Engineer, Porvoo
-
-Organisaatio tuntematon
-Porvoo
-Yhteenveto: About the role You will support senior leads in process design projects, focusing on practical design, calculations, and technical documentation. Working within an international team, you will ensure data accuracy while managing equipment sizing tasks. You are offered For a junior we offer great opportunity to gain valuable experience in an international setting, and for more senior applicants interesting projects, more responsibility and indepen
-Lähteet: Academic Work
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
-- +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/junior-process-design-engineer--process-design-engineer-porvoo/HW5TOA>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-success-advisor-helsinki-2823650>)
 
 
 Lähteiden ongelmat:
@@ -3444,7 +3322,7 @@ Muistiinpanot:
 
 DNA Oyj
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat suurten suomalaisten yritysten uusasiakashankinnasta ja kannattavasta kasvusta konsultatiivisella myynnillä. Kehität pitkäaikaisia asiakassuhteita ja rakennat teknologiaratkaisuja asiakkaiden liiketoimintatarpeisiin. Tehtävä edellyttää vähintään viiden vuoden B2B-teknologiamyynnin kokemusta, näyttöä kasvusta sekä vahvaa suomen ja englannin taitoa. Työ sijoittuu Helsinkiin, mutta etätyö onnistuu; tehtävä
 Hakuaika päättyy: 2027-02-08
 Lähteet: Jobly
@@ -3717,7 +3595,7 @@ Muistiinpanot:
 
 Rainmaker 
 Kirkkonummi, FI, Vantaa, Espoo, Helsinki, Uusimaa
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt valokuitua taloyhtiöille pääkaupunkiseudulla pääosin kentällä. Työhön kuuluu asukkaiden kontaktointia, neuvotteluja ja esiintymistä yhtiökokouksissa. Tehtävässä tarvitaan myyntimotivaatiota, hyviä vuorovaikutustaitoja sekä B-ajokorttia ja oman auton käyttömahdollisuutta. Palkka on 3 465–4 800 €/kk, ja se muodostuu 13,5 €/h pohjapalkasta sekä myyntiprovisiosta. Tämä tiivistelmä on luotu tekoälyn avulla. B2B
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -3898,6 +3776,46 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-elisa-oyj-uusimaa-2823538>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Customer Success Advisor, Helsinki
+
+Academic Work
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-24
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tuet pienyritysasiakkaita sähköpostitse ja opastat verkkopalveluiden sekä tuotteiden käytössä. Ratkot perustason teknisiä ongelmia ja välität vaativammat tukipyynnöt asiantuntijoille. Tehtävässä tarvitset sujuvaa suomen ja hyvää englannin kielen taitoa sekä verkkosivujen ja sähköpostien perustuntemusta. Saat kattavan perehdytyksen ja mentorin tuen, ja työskentelet joustavasti hybridimallilla Helsingin Pasilassa
+Hakuaika päättyy: 2027-01-10
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-success-advisor-helsinki-2823650>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Customer Success Advisor, Helsinki
+
+Organisaatio tuntematon
+Helsinki
+Yhteenveto: Tehtävänkuvaus Tässä roolissa pääset toimimaan pienyritysasiakkaiden tukena sähköpostitse. Tehtävä soveltuu erinomaisesti uransa alussa olevalle tekijälle tai opiskelijalle, joka haluaa kehittää osaamistaan IT-painotteisessa asiakaspalvelussa. Työskentelet tavoitteellisessa mutta erittäin kannustavassa tiimiympäristössä. Tarjoamme Asiakkaamme tarjoaa sinulle kattavan perehdytyksen sekä nimetyn mentorin tukemaan päivittäistä työtäsi. Pääset kartut
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/customer-success-advisor-helsinki/OY0N5C>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9398,7 +9316,7 @@ Muistiinpanot:
 
 iLOQ Oy
 Espoo, FI, Oulu
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Making life accessible iLOQ is an international company headquartered in Finland that offers intelligent locking systems and total access management solutions. We guarantee safe access to buildings and facilities. Our mission is to make everyday life easier with a diverse range of safe and sustainable products for individual buildings and large real estate complexes. To strengthen our operations, we are looking for a BI Engineer to join our IT & 
 Hakuaika päättyy: 2027-02-01
 Lähteet: Jobly
@@ -10061,7 +9979,7 @@ Muistiinpanot:
 
 Saarioinen
 Helsinki, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Saarioinen on ikoninen perheyritys ja Suomen johtava valmisruokatalo, jolla on halu ajatella toisin. Saarioislaisuus tarkoittaa suunnannäyttäjän asennetta, tekemisen rohkeutta ja vahvaa välittämistä. Oletko sinä kukkojen sukua? Saarioisten Food Servicen myyntiä ja asiakassuhteita kehittämään tarvitsemme rohkean ja uudistushakuisen myynnin ja asiakaskohtaamisten huippuammattilaisen. Nyt Saarioisten kukko kutsuu joukkoonsa Asiakaspäällikköä Vastaam
 Hakuaika päättyy: 2027-01-11
 Lähteet: Jobly
@@ -11044,7 +10962,7 @@ Muistiinpanot:
 
 UPM
 Leuna, Saksi-Anhalt, DE, Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-23
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: UPM seeks a Business Development and Sales Manager for lignin, based in Leuna or Helsinki. The role develops customer partnerships, manages sales opportunities, and leads technical validation through commercialization. Applicants need 6–10 years of relevant commercial experience, technical knowledge of lignin and polymers, and strong English plus Finnish, German, or Chinese. Submit a CV and cover letter through
 Hakuaika päättyy: 2027-01-31
 Lähteet: Jobly
@@ -15330,7 +15248,7 @@ Muistiinpanot:
 
 Academic Work
 Espoo, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Finance Business Analyst will support KONE’s global Purchasing organization from Espoo. The role delivers forecasts, financial models, performance insights, and decision-making support. Candidates need strong finance and analytics skills, advanced Excel and PowerPoint, and PowerBI and AI capabilities. A relevant master’s degree, international business partnering experience, and excellent English are require
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -15695,7 +15613,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Loviisa
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat kriittisten Linux- ja Red Hat -ympäristöjen ylläpidosta, elinkaaresta ja kehittämisestä. Hyödynnät DevOps- ja automaatiotyökaluja, kuten Ansiblea, sekä konttiteknologioita. Tehtävä sijaitsee pääasiassa Loviisassa ja edellyttää läsnäoloa toimistolla vähintään pari päivää viikossa. Tehtävässä tarvitaan vahvaa Linux-osaamista, sujuvaa suomen taitoa ja valmiutta turvallisuusselvitykseen. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-08
 Lähteet: Jobly
@@ -16951,7 +16869,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and maintain enterprise Microsoft 365 and Power Platform environments. Implement governance, lifecycle policies, automation, and security controls. Bring hands-on M365, Power Platform, and Azure experience, plus fluent English. Work on-site in Espoo a few days weekly and complete standard security clearance. Tämä tiivistelmä on luotu tekoälyn avulla. Are you ready to put your deep Microsoft 365 and Power Pl
 Hakuaika päättyy: 2027-02-06
 Lähteet: Jobly
@@ -19049,7 +18967,7 @@ Muistiinpanot:
 
 Privaon Oy
 Espoo, FI
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-23
 Yhteenveto: Tietosuojan ja tekoälyn asiantuntija Mikäli intohimonasi on tietosuojaan ja tekoälyn vaatimustenmukaisuuteen liittyvät kysymykset, tule meille auttamaan asiakkaita tietosuojassa ja tekoälyn vaatimustenmukaisuudessa ja kehittämään käytännön ratkaisuja tietosuojan ja tekoälyn nopeasti muuttuvaan maailmaan. Saat ympärillesi tietosuojaan ja tekoälyn vaatimustenmukaisuuteen erikoistuneen asiantuntijayhteisön, jossa osaamista jaetaan aktiivisesti. Meil
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -19109,7 +19027,7 @@ Muistiinpanot:
 
 iCare Finland Oy
 Vantaa, FI
-Julkaistu: 2026-12-16
+Julkaistu: 2026-12-23
 Yhteenveto: Icare Finland Oy is looking for an AI Developer to build Revenio’s in-house AI development. In this new specialist role, you will automate business processes, take solutions from idea to production, and help shape the tools and practices used to develop them. Key facts Office in Vantaa. Hybrid work, with 2–3 remote days per week recommended. Occasional business travel. Permanent, full-time employment. Start date by agreement, as soon as possible.
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
