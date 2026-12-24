@@ -6403,30 +6403,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028290>)
 
-### 85/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
-
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-18T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
-
 ### 85/100 — STRONG — Bachelor of Business Administration, International Operations and Business, full-time
 
 Turun ammattikorkeakoulu
@@ -6437,7 +6413,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2027-04-15T23:59
 Lähteet: Opintopolku
@@ -6458,7 +6434,7 @@ Turku
 Yhteenveto: Liiketoiminnan perustutkinto antaa monipuoliset valmiudet toimia yrityksen asiakaspalvelu-, myynti-, taloushallinto- tai toimistotehtävissä. Saat myös valmiuksia yrittäjyyteen.
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027 ; Syksy 2026
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Henkilökohtaisen suunnitelman mukaan
 Hinta: lukuvuosimaksu: 9900.0 (lähteen summa; tarkista ehdot) ; Opetus on maksutonta, mutta kuluja voi tulla esim. oppimateriaalin hankinnoista. Lukuvuosimaksut EU/ETA-​maiden ulkopuolelta tuleville 1.8.2026 alkaen Jos aloitat opiskelun 1.8.2026 tai sen jälkeen ja olet EU- tai ETA-alueen sekä Sveitsin ulkopuolisen maan eli kolmannen maan kansalainen , sinulta vo
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
@@ -8730,6 +8706,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035689>)
+
+### 75/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
 
 ### 75/100 — STRONG — Tradenomi (AMK), Liiketalous, verkkototeutus, Huittinen
 
@@ -11479,7 +11478,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fee (9500 €) is required: tuition fees are charged from Bachelor’s or Master’s level students studying in languages other than Finnish or Swedish. Tuition fees will be charged from citizens of a country outside the European Union (EU) and the European Economic Area (EEA) or Switzerland. 
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Lukio ja/tai ylioppilastutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-05-31T15:00
 Lähteet: Opintopolku
@@ -18126,7 +18125,7 @@ Hinta: Maksuton
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen yliopiston opinnot
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T23:59
+Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -18187,10 +18186,10 @@ Kokkola
 Yhteenveto: Liiketoiminnan perustutkinnon laajuus on 180 osaamispistettä (osp). Tutkinto muodostuu ammatillisista tutkinnon osista (145 osp) ja yhteisistä tutkinnon osista (35 osp). Tutkintoon sisältyy kolme pakollista tutkinnon osaa: Asiakaspalvelu, Tuloksellinen toiminta ja Työyhteisössä toimiminen. Valinnaisuus mahdollistaa erilaiset opintopolut, joissa voi painottua esimerkiksi asiakaspalvelu- ja myyntiosaaminen, taloushallinto-osaaminen tai kirjastopalv
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 12100.0 (lähteen summa; tarkista ehdot) ; Toisen asteen koulutuksen lukuvuosimaksut Jos aloitat opinnot 1.8.2026 jälkeen ja olet EU- ja ETA-alueen ulkopuolisen maan kansalainen, saatat joutua maksamaan lukuvuosimaksun ammatillisessa koulutuksessa. Lisätietoa lukuvuosimaksusta: https://www.kpedu.fi/hakijalle/hakeutuminen-koulutukseen/lukuvuo
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-16T15:00
 Lähteet: Opintopolku
@@ -19900,7 +19899,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027
 Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Oulun ammattikorkeakoulu perii lukuvuosimaksun englanninkielisiin koulutuksiin hyväksytyiltä opiskelijoilta. Lukuvuosimaksu ei koske EU/ETA -alueen eikä Sveitsin kansalaisia. Lisätietoa lukuvuosimaksuista ja apurahoista täältä .
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
 Haku: CLOSED
 Hakuaika päättyy: 2026-11-16T15:00
 Lähteet: Opintopolku

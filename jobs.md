@@ -1,54 +1,44 @@
 # JOB AGENT
 
-Haku: 2026-12-24T15:13+02:00
+Haku: 2026-12-24T22:41+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 2 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 2
+Uusia sopivia työpaikkoja: 0
 Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 88
-Vahvat: 2 | Harkitse: 0
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Customer Success Advisor, Helsinki
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-Organisaatio tuntematon
-Helsinki
-Yhteenveto: Tehtävänkuvaus Tässä roolissa pääset toimimaan pienyritysasiakkaiden tukena sähköpostitse. Tehtävä soveltuu erinomaisesti uransa alussa olevalle tekijälle tai opiskelijalle, joka haluaa kehittää osaamistaan IT-painotteisessa asiakaspalvelussa. Työskentelet tavoitteellisessa mutta erittäin kannustavassa tiimiympäristössä. Tarjoamme Asiakkaamme tarjoaa sinulle kattavan perehdytyksen sekä nimetyn mentorin tukemaan päivittäistä työtäsi. Pääset kartut
-Lähteet: Academic Work
+### 75/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
 
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/customer-success-advisor-helsinki/OY0N5C>)
-
-### 90/100 — STRONG — Customer Success Advisor, Helsinki
-
-Academic Work
-Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-24
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tuet pienyritysasiakkaita sähköpostitse ja opastat verkkopalveluiden sekä tuotteiden käytössä. Ratkot perustason teknisiä ongelmia ja välität vaativammat tukipyynnöt asiantuntijoille. Tehtävässä tarvitset sujuvaa suomen ja hyvää englannin kielen taitoa sekä verkkosivujen ja sähköpostien perustuntemusta. Saat kattavan perehdytyksen ja mentorin tuen, ja työskentelet joustavasti hybridimallilla Helsingin Pasilassa
-Hakuaika päättyy: 2027-01-10
-Lähteet: Jobly
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-success-advisor-helsinki-2823650>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
 
 
 Lähteiden ongelmat:
@@ -315,7 +305,7 @@ Muistiinpanot:
 
 Academic Work
 Jyväskylä, FI, Vantaa
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Data & AI -konsulttina toteutat itsenäisesti analytiikkaratkaisuja (Power BI, Qlik, Microsoft Fabric, Databricks, Azure) tarvemäärittelystä julkaisuun asti. Työhön kuuluu tietovarastojen ja tietomallien suunnittelu, BI-sovellusten rakentaminen, datan laadun varmistus sekä tekoälyagenttien (esim. Claude) hyödyntäminen kehitysprosessissa. Tehtävään vaaditaan kokemusta vähintään yhdestä alustasta (Microsoft Fabric
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
@@ -10017,7 +10007,7 @@ Muistiinpanot:
 
 CSC - Tieteen tietotekniikan keskus Oy
 Espoo, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Advise on AI and data risk assessments, compliance, and complex customer cases. Develop AI governance guidance, knowledge resources, and training with expert teams. Collaborate with European and national stakeholders on trustworthy and sustainable AI. Bring expertise in AI regulation, such as the EU AI Act and GDPR, and strong communication skills. Tämä tiivistelmä on luotu tekoälyn avulla. Are you interested i
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -10037,7 +10027,7 @@ Muistiinpanot:
 
 Eltel
 Vantaa, FI, Espoo, Tampere, Uusimaa, Pirkanmaa
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Ratkaisumyyntipäällikkö kasvattaa Eltelin sähköautojen latausratkaisujen ja energiavarastojen liiketoimintaa. Vastaat uusien B2B-asiakkaiden hankinnasta, teknisten ratkaisujen myynnistä ja sopimusneuvotteluista. Tehtävä edellyttää B2B-ratkaisumyynnin ja uusasiakashankinnan kokemusta sekä sujuvaa suomen ja englannin taitoa. Työ sijaitsee Vantaalla, Espoossa tai Tampereella, ja palkka huomioi osaamisesi sekä myyn
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -14650,7 +14640,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: You will take technical ownership of a complex, enterprise Siemens Teamcenter PLM platform, shaping architecture and guiding an international team to improve stability, performance and observability. Your main tasks will be to develop the technical roadmap, analyse and troubleshoot system bottlenecks, design configuration and integration improvements, and support upgrades and maintainability. The role requires 
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
@@ -15747,7 +15737,7 @@ Muistiinpanot:
 
 Nice-business Consulting Oy (Nico)
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-17
+Julkaistu: 2026-12-24
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Nico kartoittaa kokeneita Siebel CRM -asiantuntijoita mahdolliseen asiakastoimeksiantoon keväällä 2027. Tehtävässä ylläpidetään, kehitetään ja integroidaan Oracle Siebel CRM -järjestelmiä. Toivomme kokemusta esimerkiksi Siebel Toolsista, Workflow’sta, eScriptistä, integraatioista sekä Oracle-tietokannoista ja SQL:stä. Toimeksiannon työkuorma, kesto ja työskentelymalli tarkentuvat tammikuussa 2027, ja työ onnist
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly

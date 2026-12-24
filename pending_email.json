@@ -1,0 +1,124 @@
+{
+  "new_jobs": [],
+  "new_count": 0,
+  "existing_count": 209,
+  "rejected_count": 0,
+  "strong_count": 0,
+  "review_count": 0,
+  "new_studies": [
+    {
+      "study_id": "1.2.246.562.17.00000000000000028391",
+      "title": "Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus",
+      "institution": "Seinäjoen ammattikorkeakoulu",
+      "location": "Seinäjoki",
+      "study_type": "UAS DEGREE",
+      "scope": "210.0 opintopistettä",
+      "remote_type": "HYBRID / PART_TIME_OR_EVENING",
+      "eligibility": "TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto",
+      "application_status": "UPCOMING",
+      "application_periods": "[[\"2026-10-26T08:00\", \"2026-12-18T23:59\"], [\"2027-03-09T08:00\", \"2027-03-23T15:00\"]]",
+      "deadline": "2027-03-23T15:00",
+      "score": 75,
+      "classification": "STRONG",
+      "score_reasons": "+40 kiinnostava aihe: IT, BUSINESS ; +20 rakentaa IT/liiketalous-taustalle ; +15 joustava toteutus; tarkista pakolliset lähipäivät ; ? hakukelpoisuutta ei vahvistettu automaattisesti",
+      "sources": "Opintopolku",
+      "urls": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "detail_checked": "2026-12-24T22:40:08.273651+02:00",
+      "status": "UUSI",
+      "notes": "",
+      "summary": "SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto",
+      "price": "Maksuton",
+      "start_date": "Syksy 2027 ; Kevät 2027",
+      "notification_status": "pending",
+      "sent_at": "2026-12-17T14:24:08+02:00"
+    }
+  ],
+  "run_time": "2026-12-24T22:41+02:00",
+  "status": "DEGRADED",
+  "sources": {
+    "Duunitori": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt HTTP 403",
+      "errors": [
+        "robots.txt HTTP 403"
+      ],
+      "status": "BLOCKED"
+    },
+    "LinkedIn": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt disallows automated access",
+      "errors": [
+        "robots.txt disallows automated access"
+      ],
+      "status": "BLOCKED"
+    },
+    "Jobly": {
+      "ok": 10,
+      "failed": 2,
+      "blocked": 0,
+      "raw_jobs": 200,
+      "detail_failed": 0,
+      "detail_ok": 199,
+      "last_error": "Jobly: page limit reached (5); some results remain unread",
+      "errors": [
+        "Jobly: page limit reached (5); some results remain unread"
+      ],
+      "status": "PARTIAL"
+    },
+    "Academic Work": {
+      "ok": 1,
+      "failed": 0,
+      "blocked": 0,
+      "raw_jobs": 10,
+      "detail_failed": 0,
+      "detail_ok": 10,
+      "last_error": "",
+      "status": "HEALTHY"
+    },
+    "Laura": {
+      "ok": 0,
+      "failed": 4,
+      "blocked": 0,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi",
+      "errors": [
+        "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi"
+      ],
+      "status": "FAILED"
+    },
+    "Opintopolku": {
+      "status": "PARTIAL",
+      "ok": 46,
+      "raw_jobs": 1406,
+      "detail_ok": 99,
+      "failed": 1317,
+      "last_error": "Detail limit reached; some eligibility/deadlines remain unknown"
+    }
+  },
+  "raw_count": 210,
+  "normalized_count": 209,
+  "deduplicated_count": 209,
+  "min_relevance_score": 60,
+  "observations": [
+    "Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.",
+    "Power BI mainittiin 5 tämän haun relevantissa ilmoituksessa.",
+    "Python mainittiin 5 tämän haun relevantissa ilmoituksessa."
+  ],
+  "relevant_count": 88,
+  "email_status": "pending",
+  "message_id": "<f20aa991ae734aa395f0dd882b193391@job-agent.local>"
+}
