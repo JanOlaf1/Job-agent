@@ -1,6 +1,6 @@
 # JOB AGENT
 
-Haku: 2026-12-25T14:58+02:00
+Haku: 2026-12-25T22:35+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
@@ -15,102 +15,6 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 ## UUDET TYÖPAIKAT
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 4 UUTTA / MUUTTUNUTTA
-
-### 85/100 — STRONG — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko opinnot, jotka antavat sinulle vapauden rakentaa omaa tulevaisuuttasi ja urapolkuasi joustavasti? Liiketalouden monimuoto-opinnoissa voit opiskella etänä tai työn ohessa – ja silti hankkia vahvan osaamispohjan talouden, markkinoinnin ja johtamisen aloilta. Liiketalous on ala, joka kulkee mukana kaikkialla. Se on jokaisen toimialan olemassaolon ja kehityksen mahdollistava peruskivi, jonka merkityksellisyys korostuu entisestään alati muutt
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
-
-### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Datasta tekoälyyn, verkko-opinnot, Helsinki
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko sinä olla mukana kehittämässä tulevaisuuden teknologiaa, tuotteita, palveluita tai liiketoimintaa tekoälyn ympärille? Kenties sinua kiinnostaa, miten parannamme ihmisten elämää parempien palvelujen kautta? Tekoälyllä tarkoitetaan ohjelmistoja ja järjestelmiä, jotka kykenevät oppimaan, toimimaan ja tekemään päätöksiä ihmisälyä mukaillen. Tekoälyn avulla laitteet, ohjelmat ja järjestelmät voivat toimia tilanteen mukaisesti järkevällä taval
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005689>)
-
-### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haaveiletko merkityksellisestä ja monipuolisesta urasta Suomessa tai kansainvälisillä työmarkkinoilla? Tarvitsetko tulevassa työssäsi tiimien ja työryhmien johtamistaitoja? Haluatko oppia luovimaan jatkuvasti muuttuvissa talouden virtauksissa tai saada aikaan liiketoiminnan kasvua vaikuttavalla markkinoinnilla ja viestinnällä? Liiketalous ei ole vain yksi ala. Se on jokaisen alan olemassaolon ja kehityksen mahdollistavan talouden päätyökalu, jonk
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
-
-### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
-
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
@@ -3299,7 +3203,7 @@ Muistiinpanot:
 
 DNA Kauppa Oy
 Helsinki, Uusimaa, FI, Espoo, Vantaa
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työskentelet ständimyyjänä pääkaupunkiseudun kauppakeskuksissa ja myyt DNA:n tuotteita ja palveluita. Tehtävässä kontaktoit asiakkaita, kartoitat heidän tarpeitaan ja tarjoat sopivia ratkaisuja. Aiempi myyntikokemus ei ole tarpeen, sillä tehtävään kuuluu kattava perehdytys ja tukea kehittymiseen. Työsuhde on vakituinen, 30–37,5 tuntia viikossa, ja takuupalkka on vähintään 14,72 €/h sekä myyntiprovisiot. Tämä ti
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -4860,7 +4764,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Bridge business stakeholders, IT teams, and delivery partners to implement automation and AI initiatives. Guide solution architecture, governance, security, testing, deployment, and technical documentation. Identify AI and automation opportunities, define success metrics, and measure business value. Bring experience with automation and AI platforms such as UiPath, Microsoft tools, Azure, and Python; work regula
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -8653,7 +8557,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Lahti, Kouvola
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Asiakashankkijana työskentelet kenttämyynnissä Uudenmaan sekä Lahden ja Kouvolan alueilla sopien kotitalouksille maksuttomia aurinkopaneelien kartoituskäyntejä. Työstä maksetaan kiinteä kuukausipalkka noin 2000–2500 €/kk, joten ansiosi eivät ole riippuvaisia toteutuneiden asiakaskäyntien määrästä. Etsimme henkilöä, jolla on rohkea asenne, erinomaiset vuorovaikutustaidot, sujuva suomen kielen taito ja mielellään
 Hakuaika päättyy: 2027-01-19
 Lähteet: Jobly
@@ -11066,7 +10970,7 @@ Muistiinpanot:
 
 Verisure Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead marketing measurement and performance decision support across Sweden, Norway, Denmark and Finland. Apply KPI frameworks, MMM, attribution, forecasting and funnel analysis to guide investment decisions. Connect marketing and sales data, improve automation, and develop practical AI decision tools. Bring 6–8 years of relevant analytics experience; work from a Nordic hub with 20–30% travel. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-02
 Lähteet: Jobly
@@ -16870,7 +16774,7 @@ Muistiinpanot:
 
 FläktGroup Finland Oy
 Espoo, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Haluatko johtaa kansainvälisiä datakeskusprojekteja? Etsimme Project Manageria vahvistamaan Global DC -tiimiämme. Roolissa vastaat datakeskusprojektien onnistuneesta toteutuksesta aina projektin käynnistämisestä käyttöönottoon saakka. Työskentelet kansainvälisessä ympäristössä urakoitsijoiden, toimittajien ja FläktGroupin asiantuntijoiden kanssa varmistaen, että projektit valmistuvat turvallisesti, laadukkaasti ja tavoitteiden mukaisesti. Mitä pä
 Hakuaika päättyy: 2026-12-27
 Lähteet: Jobly
@@ -17011,7 +16915,7 @@ Muistiinpanot:
 
 Barona Logistiikka Oy
 Vantaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työssä käsitellään, keräillään ja kirjataan asiakirjoja varaston arkistotoiminnoissa. Tehtävä sopii huolelliselle ja oma-aloitteiselle tiimipelaajalle, eikä aiempaa kokemusta vaadita. Työ on määräaikainen 30.6.2027 asti, ja sitä tehdään Vaaralassa arkisin klo 8–16. Palkka on 14,29 euroa tunnilta, ja tehtävä edellyttää täysi-ikäisyyttä sekä sujuvaa suomen kielen taitoa. Tämä tiivistelmä on luotu tekoälyn avulla.
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -20269,7 +20173,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Käsittelet tilauksia, lähetät laskuja ja vastaat asiakkaiden sekä jälleenmyyjien kysymyksiin. Hoidat hallinnollisia rutiineja ja työskentelet kansainvälisen tiimin kanssa. Tehtävässä tarvitaan tarkkuutta, Microsoft Office -osaamista sekä sujuvaa suomen ja englannin taitoa. Työ on vähintään kuuden kuukauden osa-aikainen vuokratyösuhde, vähintään 20 tuntia viikossa, ja työskentely tapahtuu hybridisti Ruoholahdess
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly

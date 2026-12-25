@@ -5647,30 +5647,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041400>)
 
-### 85/100 — STRONG — Insinööri (AMK), Tietotekniikka, monimuotototeutus
-
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: SEAMKin tietotekniikan koulutuksessa yhdistyvät tekniikan ja yrittäjyyden opinnot täysin uudella tavalla. Koulutus pohjautuu SEAMKin kansallisesti merkittäviin vahvuusaloihin: teollisen internetin osaamiseen sekä yrittäjyyden ja kasvun edistämiseen. Tietotekniikkaa tarvitaan kaikkialla ja ilman sitä yhteiskunta ja elinkeinoelämä eivät toimisi. Yhä useammat palvelut tuotetaan digitaalisesti tietojärjestelmien avulla. Tietotekniikkaa tarvitaan myös
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-18T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003956>)
-
 ### 85/100 — STRONG — Tieto- ja viestintätekniikan perustutkinto
 
 Koulutuskeskus JEDU
@@ -10786,29 +10762,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000037858>)
 
-### 70/100 — STRONG — Insinööri (AMK), Tietotekniikka, päivätoteutus
-
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: Tietotekniikka on kaikkialla. Yhä useammat palvelut tuotetaan digitaalisesti tietojärjestelmien avulla. Tietotekniikkaa tarvitaan myös teollisuudessa, esimerkiksi robottien ja koneiden ohjauksessa. Nykyään yhä useampi laite on kytketty internetiin ja laitteilta saatua tietoa analysoidaan pilvipalveluissa tekoälyn avulla. Tietotekniikan insinöörinä osaat rakentaa digitaalisia ratkaisuja yritysten ja yhteiskunnan tarpeisiin. SEAMKin tietotekniikan 
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
-Haku: OPEN
-Hakuaika päättyy: 2026-12-18T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003955>)
-
 ### 70/100 — STRONG — Bachelor of Engineering, Automation Engineering, päivätoteutus
 
 Seinäjoen ammattikorkeakoulu
@@ -15288,6 +15241,28 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042285>)
 
+### 60/100 — REVIEW — Insinööri (AMK), Tietotekniikka, päivätoteutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: Tietotekniikka on kaikkialla. Yhä useammat palvelut tuotetaan digitaalisesti tietojärjestelmien avulla. Tietotekniikkaa tarvitaan myös teollisuudessa, esimerkiksi robottien ja koneiden ohjauksessa. Nykyään yhä useampi laite on kytketty internetiin ja laitteilta saatua tietoa analysoidaan pilvipalveluissa tekoälyn avulla. Tietotekniikan insinöörinä osaat rakentaa digitaalisia ratkaisuja yritysten ja yhteiskunnan tarpeisiin. SEAMKin tietotekniikan 
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: UPCOMING
+Hakuaika päättyy: 2027-03-23T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003955>)
+
 ### 60/100 — REVIEW — Hallintotieteet, hallintotieteiden kandidaatti ja maisteri (3 v + 2 v)
 
 Vaasan yliopisto
@@ -19399,6 +19374,30 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035517>)
+
+### 55/100 — REVIEW — Insinööri (AMK), Tietotekniikka, monimuotototeutus
+
+Seinäjoen ammattikorkeakoulu
+Seinäjoki
+Yhteenveto: SEAMKin tietotekniikan koulutuksessa yhdistyvät tekniikan ja yrittäjyyden opinnot täysin uudella tavalla. Koulutus pohjautuu SEAMKin kansallisesti merkittäviin vahvuusaloihin: teollisen internetin osaamiseen sekä yrittäjyyden ja kasvun edistämiseen. Tietotekniikkaa tarvitaan kaikkialla ja ilman sitä yhteiskunta ja elinkeinoelämä eivät toimisi. Yhä useammat palvelut tuotetaan digitaalisesti tietojärjestelmien avulla. Tietotekniikkaa tarvitaan myös
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
+Haku: CLOSED
+Hakuaika päättyy: 2026-12-18T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- -20 haku päättynyt; seuraa seuraavaa hakukierrosta
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003956>)
 
 ### 55/100 — REVIEW — Bachelor of Engineering, Information and Communications Technology, full-time
 
