@@ -1,12 +1,12 @@
 # JOB AGENT
 
-Haku: 2026-12-24T22:41+02:00
+Haku: 2026-12-25T14:58+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
 Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 88
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 89
 Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
@@ -15,30 +15,101 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 ## UUDET TYÖPAIKAT
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+## KOULUTUKSET — 4 UUTTA / MUUTTUNUTTA
 
-### 75/100 — STRONG — Tradenomi (AMK), Digitaalinen liiketoiminta, verkkopainotteinen monimuotototeutus
+### 85/100 — STRONG — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
 
-Seinäjoen ammattikorkeakoulu
-Seinäjoki
-Yhteenveto: SEAMKin liiketalouden tradenomikoulutuksen tavoitteena on, että opiskelijasta kehittyy monipuolinen liiketoiminnan osaaja, jolla on työelämän vaatimuksia vastaavat tiedot, taidot ja asenteet. Tutkinto antaa laaja-alaiset valmiudet liiketalouden tehtäviin, erityisesti digitalisaation tuomien mahdollisuuksien hyödyntämiseen. Tutkinnon suoritettuaan opiskelijalla on myös hyvät viestintä- ja vuorovaikutustaidot sekä liiketalouden asiantuntija-, johto
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haluatko opinnot, jotka antavat sinulle vapauden rakentaa omaa tulevaisuuttasi ja urapolkuasi joustavasti? Liiketalouden monimuoto-opinnoissa voit opiskella etänä tai työn ohessa – ja silti hankkia vahvan osaamispohjan talouden, markkinoinnin ja johtamisen aloilta. Liiketalous on ala, joka kulkee mukana kaikkialla. Se on jokaisen toimialan olemassaolon ja kehityksen mahdollistava peruskivi, jonka merkityksellisyys korostuu entisestään alati muutt
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Ammattitutkinto, Erikoisammattitutkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
 - +40 kiinnostava aihe: IT, BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028391>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
+
+### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Datasta tekoälyyn, verkko-opinnot, Helsinki
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haluatko sinä olla mukana kehittämässä tulevaisuuden teknologiaa, tuotteita, palveluita tai liiketoimintaa tekoälyn ympärille? Kenties sinua kiinnostaa, miten parannamme ihmisten elämää parempien palvelujen kautta? Tekoälyllä tarkoitetaan ohjelmistoja ja järjestelmiä, jotka kykenevät oppimaan, toimimaan ja tekemään päätöksiä ihmisälyä mukaillen. Tekoälyn avulla laitteet, ohjelmat ja järjestelmät voivat toimia tilanteen mukaisesti järkevällä taval
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005689>)
+
+### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haaveiletko merkityksellisestä ja monipuolisesta urasta Suomessa tai kansainvälisillä työmarkkinoilla? Tarvitsetko tulevassa työssäsi tiimien ja työryhmien johtamistaitoja? Haluatko oppia luovimaan jatkuvasti muuttuvissa talouden virtauksissa tai saada aikaan liiketoiminnan kasvua vaikuttavalla markkinoinnilla ja viestinnällä? Liiketalous ei ole vain yksi ala. Se on jokaisen alan olemassaolon ja kehityksen mahdollistavan talouden päätyökalu, jonk
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
 
 
 Lähteiden ongelmat:
@@ -50,7 +121,7 @@ Lähteiden ongelmat:
 
 Työmarkkinan havainnot:
 - Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 5 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
 - Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
@@ -4768,7 +4839,7 @@ Muistiinpanot:
 
 UPM
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Develop and maintain data pipelines, integrations, and models for UPM Energy’s market operations and analytics. Build reliable data solutions using dbt, Snowflake, Databricks, Python, and SQL. Bring data engineering experience, dbt skills, and knowledge of cloud platforms and modern development practices. Join UPM Energy’s Digital Solutions team in Helsinki or Tampere, Finland. Tämä tiivistelmä on luotu tekoäly
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -8944,7 +9015,7 @@ Muistiinpanot:
 
 Airwave Oy
 Vantaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Airwave etsii myynti-insinööriä Midean kaupallisten lämmitys- ja jäähdytysratkaisujen projektimyyntiin Suomessa. Vastaat uusasiakashankinnasta, asiakassuhteista ja myyntiprosessista alusta kaupan päättämiseen. Tehtävässä tarvitaan B2B- tai teknisen myynnin kokemusta, LVI-ymmärrystä sekä sujuvaa suomen ja englannin taitoa. Työ on vakituinen ja kokoaikainen, sisältää joustavan hybridityömallin ja tarjoaa kilpailu
 Hakuaika päättyy: 2027-01-26
 Lähteet: Jobly
@@ -10046,7 +10117,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Haluaisitko hyödyntää sosiaalista luonnettasi tapaamalla päivittäin uusia ihmisiä? Oletko sinnikäs ja motivoitunut kehittämään itseäsi jatkuvasti? Sytytkö siitä, että voit itse vaikuttaa palkkatasoosi ja innostut erilaisista kilpailuista? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! Merkityksellistä myyntityötä tarjolla Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen työsuhteeseen osaksi kannu
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -11747,7 +11818,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support Bluefors’ core business applications, especially the Windchill PLM system, and help meet service-level agreements. Manage user access and licenses, resolve support tickets, perform routine maintenance, and assist with integration testing. Applicants should have relevant IT studies, basic service or access management knowledge, and strong English communication skills. This flexible hybrid part-time role 
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -12361,7 +12432,7 @@ Muistiinpanot:
 
 UPM
 Tampere, FI, Helsinki, Uusimaa
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead UPM’s global IAM services, including workforce IAM, PAM, CIAM, and access management. Own service lifecycle, costs, business value, stakeholder demand, and development priorities. Advance secure, user-focused access management, leveraging SailPoint, automation, and AI. Bring senior IAM service-management experience and apply by January 10, 2027, for the Tampere or Helsinki office. Tämä tiivistelmä on luotu
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -19037,7 +19108,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Haluaisitko työskennellä yrityksessä, jossa parhaimmat myyjät lennätetään kaksi kertaa vuodessa ulkomaanmatkalle? Sytytkö ihmisten kohtaamisesta ja itsesi haastamisesta? Haluatko vaikuttaa suoraan omaan palkkaasi? Mahtavaa, tervetuloa myyjäksi meidän jengiin! Tarjolla osa-aikaista myyntityötä Etsimme nyt myyjiä vakituiseen työsuhteeseen. Työ on liikkuvaa myyntityötä, ja pääset samalla nautiskelemaan raittiista ulkoilmasta. Työ sopii mainiosti myö
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -20178,7 +20249,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-18
+Julkaistu: 2026-12-25
 Yhteenveto: Haluaisitko saada työkokemusta, josta on aidosti hyötyä tulevaisuuden urallasi? Entä kuulostaako työ, jossa kohtaat uusia ihmisiä, kehität taitojasi ja pääset vaikuttamaan omiin ansioihisi juuri siltä mitä etsit? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! 😎 Merkityksellistä myyntityötä tarjolla ⭐ Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen kokoaikaiseen työsuhteeseen osaksi kannustavaa t
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
