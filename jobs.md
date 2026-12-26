@@ -1,12 +1,12 @@
 # JOB AGENT
 
-Haku: 2026-12-25T22:35+02:00
+Haku: 2026-12-26T14:24+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
 Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 89
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 90
 Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
@@ -15,6 +15,33 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 ## UUDET TYÖPAIKAT
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+
+### 100/100 — STRONG — Tradenomi (ylempi AMK), Tietojenkäsittely, Tietotyön johtaminen, verkkokoulutus, KAMK
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Tietojenkäsittely, tietotyön johtaminen on työelämän kehittämistutkinto, jonka voit suorittaa työn ohessa. Koulutus sisältää osaamista laajentavia ja syventäviä opintoja johtamisesta ja kehittämisestä erityisesti tietotyön parissa. Opinnoissa korostuvat johtamis- ja kehittämisosaaminen sekä kansallisessa että kansainvälisessä toimintaympäristössä. Mukana on opintoja tietotyön johtamisesta, projekti-, henkilöstö- ja strategisesta johtamisesta, sek
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2026-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT, BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003196>)
+
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
