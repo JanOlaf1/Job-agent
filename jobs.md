@@ -1,6 +1,6 @@
 # JOB AGENT
 
-Haku: 2026-12-26T14:24+02:00
+Haku: 2026-12-26T21:35+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
@@ -17,17 +17,17 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 ## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-### 100/100 — STRONG — Tradenomi (ylempi AMK), Tietojenkäsittely, Tietotyön johtaminen, verkkokoulutus, KAMK
+### 100/100 — STRONG — Insinööri (ylempi AMK), Data-analytiikka ja johtaminen, verkko-opinnot
 
 Kajaanin ammattikorkeakoulu
 Kajaani
-Yhteenveto: Tietojenkäsittely, tietotyön johtaminen on työelämän kehittämistutkinto, jonka voit suorittaa työn ohessa. Koulutus sisältää osaamista laajentavia ja syventäviä opintoja johtamisesta ja kehittämisestä erityisesti tietotyön parissa. Opinnoissa korostuvat johtamis- ja kehittämisosaaminen sekä kansallisessa että kansainvälisessä toimintaympäristössä. Mukana on opintoja tietotyön johtamisesta, projekti-, henkilöstö- ja strategisesta johtamisesta, sek
+Yhteenveto: Data-analytiikan ja johtamisen ylempään ammattikorkeakoulututkintoon tähtäävä koulutus on tarkoitettu insinööritutkinnon omaaville henkilöille, joilla on tavoitteena syventää osaamistaan data-analytiikassa ja kehittää osaamistaan data-analytiikkaa hyödyntävässä johtamisessa . Koulutus tarjoaa mahdollisuuden kehittyä alan erikoisosaajana tai vaihtoehtoisesti suuntautua alan johto- ja kehittämistehtäviin. Koulutus tarjoaa mahdollisuuden lisäosaamis
 Koulutustyyppi: MASTER / YAMK
-Laajuus: 90.0 opintopistettä
+Laajuus: 60.0 opintopistettä
 Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Alempi korkeakoulututkinto, Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ulkomainen korkeakoulututkinto (Master), Ulkomainen korkeakoulututkinto (Bachelor), Ei pohjakoulutusvaatimusta
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -40,7 +40,7 @@ Miksi / huomioitavaa:
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003196>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028425>)
 
 
 Lähteiden ongelmat:
