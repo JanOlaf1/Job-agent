@@ -1,12 +1,12 @@
 # JOB AGENT
 
-Haku: 2026-12-26T21:35+02:00
+Haku: 2026-12-27T14:33+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
 Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 90
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 88
 Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
@@ -15,33 +15,6 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 ## UUDET TYÖPAIKAT
 
 Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
-
-### 100/100 — STRONG — Insinööri (ylempi AMK), Data-analytiikka ja johtaminen, verkko-opinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Data-analytiikan ja johtamisen ylempään ammattikorkeakoulututkintoon tähtäävä koulutus on tarkoitettu insinööritutkinnon omaaville henkilöille, joilla on tavoitteena syventää osaamistaan data-analytiikassa ja kehittää osaamistaan data-analytiikkaa hyödyntävässä johtamisessa . Koulutus tarjoaa mahdollisuuden kehittyä alan erikoisosaajana tai vaihtoehtoisesti suuntautua alan johto- ja kehittämistehtäviin. Koulutus tarjoaa mahdollisuuden lisäosaamis
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 60.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ammattikorkeakoulututkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Alempi korkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000028425>)
-
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
@@ -51,9 +24,9 @@ Lähteiden ongelmat:
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
 
 Työmarkkinan havainnot:
-- Azure mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Python mainittiin 5 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 7 tämän haun relevantissa ilmoituksessa.
+- Python mainittiin 6 tämän haun relevantissa ilmoituksessa.
+- SQL mainittiin 6 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -63,7 +36,7 @@ Kaikki löydöt säilyvät job_tracker.csv:ssä. Alla vähintään LOW-tasoiset 
 
 UPM
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-26
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: UPM seeks a Summer Trainee, AI Specialist, for its AI team in Helsinki. You will prototype AI tools, support pilots, test solutions with users, and improve data quality. Applicants should have Python and data experience, Git skills, and strong English; SQL is a plus. Apply with a CV and cover letter by February 14, 2027. Tämä tiivistelmä on luotu tekoälyn avulla. During the summer you will gain valuable work ex
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -20288,6 +20261,46 @@ Miksi / huomioitavaa:
 - -20 pyytää vähintään 150 vuotta kokemusta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/patent-attorney-2823541>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Kenttämyyjä / Myyjä - Pääkaupunkiseutu
+
+ReWo Enterprises Oy
+Helsinki, FI, Espoo, Vantaa
+Julkaistu: 2026-12-27
+Yhteenveto: Me ReWolla etsimme energisiä ja tulosnälkäisiä kenttämyyjiä tiimiimme (Elova, Ikkunaveljet) pääkaupunkiseudulle! Kenttämyyjänä pääset tekemään myyntiä alusta loppuun. Herätät ihmisten kiinnostuksen kotisiivousta kohtaan ovelta ovelle, sovit asiakastapaamisia ja käyt niitä myös itse. Kalenteriisi tulee omien buukkaustesi lisäksi tapaamisia, jotka buukkaritiimimme on sopinut valmiiksi puolestasi, joten tapaamisista ei ole pulaa. Miksi tämä rooli on
+Hakuaika päättyy: 2027-01-10
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kenttamyyja-myyja-paakaupunkiseutu-2823780>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä / Asiakashankkija - Pääkaupunkiseutu
+
+ReWo Enterprises Oy
+Helsinki, FI, Espoo, Vantaa
+Julkaistu: 2026-12-27
+Yhteenveto: Me ReWolla etsimme motivoituneita ja energisiä myyjiä ovimyyntitiimiimme (Elova, Ikkunaveljet) pääkaupunkiseudulle! Tehtäväsi on simppeli: herätä ihmisten kiinnostus kotisiivousta ja yritystämme kohtaan ja sovi heidän kanssaan tapaaminen. Sinut palkitaan jokaisesta sovitusta tapaamisesta myös niistä, jotka eivät lopulta johda kauppaan. Sinun ei tarvitse myydä mitään ovelta, vaan kokeneet edustajamme hoitavat varsinaisen klousaamisen! Työajat pain
+Hakuaika päättyy: 2027-01-10
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-asiakashankkija-paakaupunkiseutu-2823776>)
 Tila: UUSI
 Muistiinpanot: 
 
