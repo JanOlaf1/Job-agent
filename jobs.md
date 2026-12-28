@@ -1,67 +1,171 @@
 # JOB AGENT
 
-Haku: 2026-12-27T21:35+02:00
+Haku: 2026-12-28T17:05+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+Sinulle on 7 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 88
-Vahvat: 0 | Harkitse: 0
+Uusia sopivia työpaikkoja: 7
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 84
+Vahvat: 7 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 2 UUTTA / MUUTTUNUTTA
+### 90/100 — STRONG — Technical Sales Manager
 
-### 70/100 — STRONG — Tradenomi (AMK), Tietojenkäsittely, Peliala, päiväopinnot, Kajaani
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Unelmoitko urasta pelituottajana, peligraafikkona tai peliohjelmoijana? Pelialan opinnoissa voit opiskella unelmiesi ammattia varten innostuneiden, samanhenkisten ja hyvien tyyppien kanssa, huippuympäristöä unohtamatta. Pelialan koulutuksen johtoajatus on oikeissa peliprojekteissa työskenteleminen ja tekemisen kautta oppiminen. Opinnoista suuri osa toteutetaankin erilaisina projekteina, joiden kautta saavutat syvällisen ja käytännönläheisen ymmär
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
-Lähteet: Opintopolku
+The Switch
+Vaasa, FI, Lappeenranta, Helsinki, Uusimaa
+Julkaistu: 2026-12-28
+Yhteenveto: Do you enjoy building long-term customer relationships in a high-tech environment? We are looking for a Technical Sales Manager to join us at The Switch to be part of our mission to electrify the world with game-changing green technologies. You will have the opportunity to join our sales team in Vaasa, Lappeenranta or Helsinki. To discover more about us as a company and your future colleagues, please visit https://theswitch.com/careers/ Key focus
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002985>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-sales-manager-2824092>)
 
-### 70/100 — STRONG — Tradenomi (AMK), Tietojenkäsittely, Datacenter, päivätoteutus
+### 90/100 — STRONG — Team Leader, B2C pientalomyynti, Valokuitunen Oy, Uusimaa
+
+Rainmaker 
+Vantaa, FI, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat Etelä-Suomen B2C-pientalomyyntitiimiä ja vastaat omista sekä tiimin myyntituloksista. Tehtävä edellyttää myyntikokemusta, ajokorttia ja oman auton käyttömahdollisuutta. Työalueena on Uusimaa ja Etelä-Suomi, ja työsuhde on vakituinen ja kokoaikainen. Palkka muodostuu 15 €/h pohjapalkasta ja provisioista; ilmoitettu palkkahaarukka on 25–50 €/h. Tämä tiivistelmä on luotu tekoälyn avulla. Haluai
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/team-leader-b2c-pientalomyynti-valokuitunen-oy-uusimaa-2824035>)
+
+### 75/100 — STRONG — Electrical Designer, Hevtec Oy, Vantaa
+
+Hevtec Oy
+Vantaa
+Yhteenveto: About the role As an Electrical Designer, you will work alongside experienced industry professionals and develop your skills with future technologies. Hevtec offers a relaxed and comfortable working environment with a flat hierarchy and great opportunities for professional growth. We offer We offer a flexible hybrid working model and comprehensive benefits, such as a lunch benefit, culture vouchers, and extensive accident insurance that also cove
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/electrical-designer-hevtec-oy-vantaa/MQA6CP>)
+
+### 75/100 — STRONG — Ständimyyjä
+
+Suoramarkkinointi Mega Oy
+Helsinki, Uusimaa, FI, Jyväskylä, Kerava, Espoo, Oulu, Vantaa, Lahti
+Julkaistu: 2026-12-28
+Yhteenveto: Joustavaa keikkatyötä ständimyynnissä eri elämäntilanteisiin Haemme tekijöitä keikkaluonteisiin myynti- ja myynninedistämistehtäviin pääkaupunkiseudulle, Jyväskylään, Lahteen ja Ouluun Megalla pääset työskentelemään mielenkiintoisten ja tunnettujen brändien kanssa erilaisissa tapahtumissa, messuilla ja kauppakeskuksissa. Koulutamme tehtävään, mutta kokemus myynnin ja/tai asiakaspalvelun saralta katsotaan eduksi. Työtehtäviin kuuluvat muun muassa 
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/standimyyja-2824113>)
+
+### 75/100 — STRONG — Tiiminvetäjä (Kevät/Kesä) - Pääkaupunkiseutu
+
+ReWo Enterprises Oy
+Helsinki, FI, Espoo, Vantaa, Kirkkonummi
+Julkaistu: 2026-12-28
+Yhteenveto: Haluatko ottaa vastuun omasta myyntitiimistä ja näyttää, mihin pystyt johtajana? Etsimme Ikkunaveljille kokeneempia myyjiä ottamaan vastuuta ja vetämään 8–10 hengen myyntitiimejä kevään ja kesän 2027 ikkunanpesumyyntiin. Tiiminvetäjänä vastaat siitä, että tiimisi onnistuu: Jaat myyntialueet ja seuraat tiimisi tuloksia Kuljet uusien myyjien mukana ja valmennat heidät vauhtiin Myyt itse aktiivisesti ja näytät esimerkkiä Pääset halutessasi vaikuttam
+Hakuaika päättyy: 2027-01-11
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tiiminvetaja-kevat-kesa-paakaupunkiseutu-2824026>)
+
+### 70/100 — STRONG — IT Solution Owner, Finance & Procurement
+
+VR-Yhtymä Oyj
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and improve Finance & Procurement applications throughout their lifecycle. Lead support and development, aligning systems with business needs. Coordinate with stakeholders, IT teams, users, and external suppliers. This permanent Helsinki role requires relevant experience and fluency in Finnish and English. Tämä tiivistelmä on luotu tekoälyn avulla. Job details Education: Bachelor's degree Work experience: 7
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+- -20 pyytää vähintään 7 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/it-solution-owner-finance-procurement-2824078>)
+
+### 65/100 — STRONG — Trainee, Customer Engagement Development
+
+CSC - Tieteen tietotekniikan keskus Oy
+Espoo, FI
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support customer engagement processes and operations for the LUMI AI Factory. Coordinate customer support tickets, update Power BI reports, and develop simple AI agents. Use tools such as Power BI, JIRA, Excel, and AI assistants, with strong English communication skills. This fixed-term, hourly paid role runs until 28 February 2028 and averages two working days per week. Tämä tiivistelmä on luotu tekoälyn avull
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+- ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/trainee-customer-engagement-development-2824505>)
+
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+
+### 85/100 — STRONG — Bachelor of Engineering, Information Technology, Software Development in the Age of AI (blended studies), Helsinki, KAMK
 
 Kajaanin ammattikorkeakoulu
 Kajaani
-Yhteenveto: Tervetuloa opiskelemaan Euroopanlaajuisesti ainutlaatuiseen konesaliympäristöön! Datacenter-opinnoissa opiskelet keskeisiä palvelin- ja työasematuotteita sekä nykyaikaisia organisaatioiden verkkoratkaisuja. Ylläpidon perusvalmiuksien lisäksi saat valmiudet suunnitella ja kehittää tietoteknisiä ratkaisuja osana organisaation muuta kehittämistyötä. Ammattiopinnot pääset suorittamaan tietojärjestelmälaboratoriossa tai virtualisoitujen ympäristöjen a
+Yhteenveto: Software Development in the Age of AI is a cutting-edge, part-time engineering program designed to equip students with the skills and knowledge to excel in the rapidly evolving field of software development. This program merges traditional software engineering principles with modern AI techniques, providing a comprehensive education that prepares students to design, develop, and deploy intelligent software systems. The program is designed as a bl
 Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
+Laajuus: 240.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fee and scholarship system.
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
+- +40 kiinnostava aihe: IT, BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000004516>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000026725>)
 
 
 Lähteiden ongelmat:
@@ -73,7 +177,7 @@ Lähteiden ongelmat:
 
 Työmarkkinan havainnot:
 - Azure mainittiin 7 tämän haun relevantissa ilmoituksessa.
-- Python mainittiin 6 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
 - SQL mainittiin 6 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
@@ -3440,7 +3544,7 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyt Valokuitusen valokuitu- ja ICT-ratkaisuja yrityksille, yhdistyksille ja kiinteistöyhtiöille Uudellamaalla. Työhön kuuluu asiakkaiden kontaktointi, tapaamisten sopiminen ja tarpeisiin sopivien ratkaisujen myynti. Tehtävä on vakituinen ja kokoaikainen, ja palkka on 2 800 €/kk sekä provisio. Odotamme vähintään noin kahden vuoden myyntikokemusta, teknistä kiinnostusta, oma-aloitteisuutta ja B-ajokorttia. Tämä 
 Hakuaika päättyy: 2027-01-01
 Lähteet: Jobly
@@ -3672,7 +3776,7 @@ Muistiinpanot:
 
 Alma Media
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Myyntipäällikkö vastaa DOKSin uusasiakashankinnasta ja myynnin kasvattamisesta Suomessa. Tehtävään kuuluu koko myyntiprosessin hoitaminen prospektoinnista kaupan päättämiseen sekä myyntiputken ennustaminen. Hakijalla on vähintään kaksi vuotta B2B-myyntikokemusta, näyttöjä uusasiakashankinnasta sekä sujuva suomen ja englannin taito. Tehtävä tarjoaa vastuuta ja myynnin valmennusta kansainvälisesti kasvavassa yrit
 Hakuaika päättyy: 2027-01-13
 Lähteet: Jobly
@@ -3829,6 +3933,48 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/customer-success-advisor-helsinki/OY0N5C>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Technical Sales Manager
+
+The Switch
+Vaasa, FI, Lappeenranta, Helsinki, Uusimaa
+Julkaistu: 2026-12-28
+Yhteenveto: Do you enjoy building long-term customer relationships in a high-tech environment? We are looking for a Technical Sales Manager to join us at The Switch to be part of our mission to electrify the world with game-changing green technologies. You will have the opportunity to join our sales team in Vaasa, Lappeenranta or Helsinki. To discover more about us as a company and your future colleagues, please visit https://theswitch.com/careers/ Key focus
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-sales-manager-2824092>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Team Leader, B2C pientalomyynti, Valokuitunen Oy, Uusimaa
+
+Rainmaker 
+Vantaa, FI, Espoo, Helsinki, Uusimaa
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat Etelä-Suomen B2C-pientalomyyntitiimiä ja vastaat omista sekä tiimin myyntituloksista. Tehtävä edellyttää myyntikokemusta, ajokorttia ja oman auton käyttömahdollisuutta. Työalueena on Uusimaa ja Etelä-Suomi, ja työsuhde on vakituinen ja kokoaikainen. Palkka muodostuu 15 €/h pohjapalkasta ja provisioista; ilmoitettu palkkahaarukka on 25–50 €/h. Tämä tiivistelmä on luotu tekoälyn avulla. Haluai
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/team-leader-b2c-pientalomyynti-valokuitunen-oy-uusimaa-2824035>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -8717,7 +8863,7 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: B2B-myyjänä myyt valokuituratkaisuja taloyhtiöille kontaktoimalla niiden edustajia, tapaamalla asiakkaita ja ylläpitämällä asiakassuhteita. Tehtävä on vakituinen ja kokoaikainen (37,5 h/vko) Uudenmaan alueella, ja työ painottuu arkisin iltapäiviin ja iltoihin; aloitus mahdollisimman pian ja työsopimus solmitaan Eezy Henkilöstöpalveluiden kanssa. Pohjapalkka on 13,5 €/h ja käytössä on provisiomalli, jolloin tavo
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
@@ -10300,7 +10446,7 @@ Muistiinpanot:
 
 Workpower Oy
 Espoo, FI, Helsinki, Uusimaa, Hyvinkää, Järvenpää, Kerava, Lahti, Nurmijärvi, Tuusula, Vantaa
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat varaosamyynnistä Etelä-Suomessa, varaston koordinoinnista ja toimitusketjun sujuvuudesta. Tehtävässä tarvitaan teknisen alan kokemusta, yhteistyötaitoja, organisointikykyä ja englannin taitoa. Työ on vakituinen ja hybridimuotoinen, ja palkka sovitaan osaamisen ja kokemuksen mukaan. Algol Technics tarjoaa ammatillisen kehittymisen mahdollisuuksia, henkilöstöetuja ja bonusjärjestelmän. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-21
 Lähteet: Jobly
@@ -10366,6 +10512,62 @@ Miksi / huomioitavaa:
 - +10 etätyö Suomesta
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/group-controller--ifrs--consolidation--helsinki-vaasa-or-turku/0R88WW>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Ständimyyjä
+
+Suoramarkkinointi Mega Oy
+Helsinki, Uusimaa, FI, Jyväskylä, Kerava, Espoo, Oulu, Vantaa, Lahti
+Julkaistu: 2026-12-28
+Yhteenveto: Joustavaa keikkatyötä ständimyynnissä eri elämäntilanteisiin Haemme tekijöitä keikkaluonteisiin myynti- ja myynninedistämistehtäviin pääkaupunkiseudulle, Jyväskylään, Lahteen ja Ouluun Megalla pääset työskentelemään mielenkiintoisten ja tunnettujen brändien kanssa erilaisissa tapahtumissa, messuilla ja kauppakeskuksissa. Koulutamme tehtävään, mutta kokemus myynnin ja/tai asiakaspalvelun saralta katsotaan eduksi. Työtehtäviin kuuluvat muun muassa 
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/standimyyja-2824113>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Tiiminvetäjä (Kevät/Kesä) - Pääkaupunkiseutu
+
+ReWo Enterprises Oy
+Helsinki, FI, Espoo, Vantaa, Kirkkonummi
+Julkaistu: 2026-12-28
+Yhteenveto: Haluatko ottaa vastuun omasta myyntitiimistä ja näyttää, mihin pystyt johtajana? Etsimme Ikkunaveljille kokeneempia myyjiä ottamaan vastuuta ja vetämään 8–10 hengen myyntitiimejä kevään ja kesän 2027 ikkunanpesumyyntiin. Tiiminvetäjänä vastaat siitä, että tiimisi onnistuu: Jaat myyntialueet ja seuraat tiimisi tuloksia Kuljet uusien myyjien mukana ja valmennat heidät vauhtiin Myyt itse aktiivisesti ja näytät esimerkkiä Pääset halutessasi vaikuttam
+Hakuaika päättyy: 2027-01-11
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tiiminvetaja-kevat-kesa-paakaupunkiseutu-2824026>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Electrical Designer, Hevtec Oy, Vantaa
+
+Hevtec Oy
+Vantaa
+Yhteenveto: About the role As an Electrical Designer, you will work alongside experienced industry professionals and develop your skills with future technologies. Hevtec offers a relaxed and comfortable working environment with a flat hierarchy and great opportunities for professional growth. We offer We offer a flexible hybrid working model and comprehensive benefits, such as a lunch benefit, culture vouchers, and extensive accident insurance that also cove
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/electrical-designer-hevtec-oy-vantaa/MQA6CP>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11100,6 +11302,28 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 70/100 — STRONG — IT Solution Owner, Finance & Procurement
+
+VR-Yhtymä Oyj
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and improve Finance & Procurement applications throughout their lifecycle. Lead support and development, aligning systems with business needs. Coordinate with stakeholders, IT teams, users, and external suppliers. This permanent Helsinki role requires relevant experience and fluency in Finnish and English. Tämä tiivistelmä on luotu tekoälyn avulla. Job details Education: Bachelor's degree Work experience: 7
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+- -20 pyytää vähintään 7 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/it-solution-owner-finance-procurement-2824078>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 65/100 — STRONG — Korkeakouluharjoittelija sijoitusten datanhallintaan ja analytiikkaan
 
 Keva
@@ -11612,7 +11836,7 @@ Muistiinpanot:
 
 UPM
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-10
+Julkaistu: 2026-12-27
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Improve the accuracy and completeness of IT asset data in UPM’s CMDB and enterprise architecture repository. Clean, reconcile, document, and analyze technology data while collaborating with global IT teams. Applicants should be students or recent graduates with analytical skills, confident use of Excel, and good English. Apply by February 14, 2027, with a CV and cover letter. Tämä tiivistelmä on luotu tekoälyn 
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -11895,6 +12119,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/junior-process-design-engineer--process-design-engineer-porvoo/HW5TOA>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 65/100 — STRONG — Trainee, Customer Engagement Development
+
+CSC - Tieteen tietotekniikan keskus Oy
+Espoo, FI
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support customer engagement processes and operations for the LUMI AI Factory. Coordinate customer support tickets, update Power BI reports, and develop simple AI agents. Use tools such as Power BI, JIRA, Excel, and AI assistants, with strong English communication skills. This fixed-term, hourly paid role runs until 28 February 2028 and averages two working days per week. Tämä tiivistelmä on luotu tekoälyn avull
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +5 junior-/aloitustaso
+- +10 etätyö Suomesta
+- ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/trainee-customer-engagement-development-2824505>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -13218,7 +13463,7 @@ Muistiinpanot:
 
 Suoramarkkinointi Mega Oy
 Kerava, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Voit työskennellä päivä- tai iltavuorossa joko yritys- tai kuluttajamyynnissä. Myös kotoa käsin tehtävä etätyö on mahdollista. Päivävuoroissamme työskennellään pääosin kokoaikaisesti klo 8.30-16.00. Monet myyjistä ovat kouliintuneita myynnin ammattilaisia, mutta meillä on myös välivuotta pitäviä opiskelijoita, tulevia myyntitykkejä ja lisäansioita hakevia eläkeläisiä. Megalla usea työsuhde on kestänyt pitkään ja monilla jopa yli kymmenenkin 10 vu
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -15187,7 +15432,7 @@ Muistiinpanot:
 
 Academic Work
 Salo, FI, Lohja
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat SSO:n hallinnon ja toimipisteiden IT-laitteista, verkoista ja turvallisuusjärjestelmistä. Tehtäviin kuuluvat Windows-verkkojen ylläpito, laitetuki ja kenttäkäynnit. Työskentelet Lohjalla tai Halikossa hybridimallilla, ja tehtävään sisältyy matkustamista. Sinulla on verkkotekniikan osaamista, asiakaspalveluasennetta, sujuva suomen taito ja B-ajokortti. Tämä tiivistelmä on luotu tekoälyn avulla. Etsimme a
 Hakuaika päättyy: 2027-01-29
 Lähteet: Jobly
@@ -18541,7 +18786,7 @@ Muistiinpanot:
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Mipro Oy etsii kokenutta Java-ohjelmistosuunnittelijaa kehittämään taustapalveluita. Tehtäviin kuuluvat suunnittelu, koodikatselmoinnit, testaus, virheiden korjaaminen ja suorituskyvyn parantaminen. Edellytyksenä ovat vähintään kolme vuotta Java-kehityskokemusta sekä QA-osaamista; Quarkus, Kafka, PostgreSQL ja REST ovat keskeisiä teknologioita. Tarjolla on koulutusta, urakehityksen tukea ja kattavat työsuhde-ed
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
@@ -18562,7 +18807,7 @@ Muistiinpanot:
 
 Mipro Oy
 Mikkeli, FI, Espoo, Oulu
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, kehität ja ylläpidät Java-pohjaisia käyttöliittymäsovelluksia Mipron tuotteisiin. Tehtävä edellyttää vähintään kahden vuoden Java-kehityskokemusta ja vuoden käyttöliittymäkehityskokemusta. Tarvitset REST API -osaamista, ketterän kehityksen tuntemusta sekä sujuvaa englannin taitoa. Työskentelet tiimissä, jossa ratkot ongelmia, kehität koodia ja dokumentaatiota sekä kasvat osaajana. Tämä tiivistelmä
 Hakuaika päättyy: 2027-01-07
 Lähteet: Jobly
@@ -20259,7 +20504,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kehität sisäistä ERP-järjestelmää ja asiakkaiden suunnitteluohjelmistoja osana tuotekehitystiimiä. Työhön kuuluu full stack -kehitystä, Dockeria, palvelinylläpitoa, skriptausta ja tekoälyn hyödyntämistä. Tehtävässä edellytetään Docker- ja palvelinylläpitokokemusta sekä sujuvaa suomen ja hyvää englannin taitoa. Palkka on 4 000–6 000 €/kk osaamisen mukaan, ja työskentely tapahtuu Helsingin Herttoniemen toimistoll
 Hakuaika päättyy: 2027-02-19
 Lähteet: Jobly
@@ -20349,6 +20594,26 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-asiakashankkija-paakaupunkiseutu-2823776>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä (Kevät/Kesä) - Pääkaupunkiseutu
+
+ReWo Enterprises Oy
+Helsinki, Uusimaa, FI, Espoo, Vantaa, Kirkkonummi
+Julkaistu: 2026-12-28
+Yhteenveto: Haluatko kesäduunin, jossa tienaat keskimäärin yli 25 €/h ja vietät päivät ulkona? Etsimme Ikkunaveljille energisiä ja tavoitteellisia myyjiä kevään ja kesän 2027 ehdottomasti rennoimpaan myyntiduuniin! Myytävä palvelu on yksinkertainen ja suosittu: ikkunoiden pesu kotiin. Kun aurinko paistaa ja ihmiset haluavat kotinsa kesäkuntoon, kysyntä on kovaa ja myyminen yllättävän helppoa. Myynti tapahtuu ovelta ovelle 8–10 hengen tiimeissä, joita vetää k
+Hakuaika päättyy: 2027-01-11
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-kevat-kesa-paakaupunkiseutu-2824030>)
 Tila: UUSI
 Muistiinpanot: 
 
