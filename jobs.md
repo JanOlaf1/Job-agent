@@ -1,184 +1,109 @@
 # JOB AGENT
 
-Haku: 2026-12-28T17:05+02:00
+Haku: 2026-12-29T16:17+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 7 uutta sopivaa työpaikkaa.
+Sinulle on 3 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 7
+Uusia sopivia työpaikkoja: 3
 Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 84
-Vahvat: 7 | Harkitse: 0
+Vahvat: 3 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Technical Sales Manager
+### 80/100 — STRONG — Technical System Manager, Espoo
 
-The Switch
-Vaasa, FI, Lappeenranta, Helsinki, Uusimaa
-Julkaistu: 2026-12-28
-Yhteenveto: Do you enjoy building long-term customer relationships in a high-tech environment? We are looking for a Technical Sales Manager to join us at The Switch to be part of our mission to electrify the world with game-changing green technologies. You will have the opportunity to join our sales team in Vaasa, Lappeenranta or Helsinki. To discover more about us as a company and your future colleagues, please visit https://theswitch.com/careers/ Key focus
-Hakuaika päättyy: 2027-01-18
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-sales-manager-2824092>)
-
-### 90/100 — STRONG — Team Leader, B2C pientalomyynti, Valokuitunen Oy, Uusimaa
-
-Rainmaker 
-Vantaa, FI, Espoo, Helsinki, Uusimaa
-Julkaistu: 2026-12-28
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja valmennat Etelä-Suomen B2C-pientalomyyntitiimiä ja vastaat omista sekä tiimin myyntituloksista. Tehtävä edellyttää myyntikokemusta, ajokorttia ja oman auton käyttömahdollisuutta. Työalueena on Uusimaa ja Etelä-Suomi, ja työsuhde on vakituinen ja kokoaikainen. Palkka muodostuu 15 €/h pohjapalkasta ja provisioista; ilmoitettu palkkahaarukka on 25–50 €/h. Tämä tiivistelmä on luotu tekoälyn avulla. Haluai
-Hakuaika päättyy: 2027-02-26
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/team-leader-b2c-pientalomyynti-valokuitunen-oy-uusimaa-2824035>)
-
-### 75/100 — STRONG — Electrical Designer, Hevtec Oy, Vantaa
-
-Hevtec Oy
-Vantaa
-Yhteenveto: About the role As an Electrical Designer, you will work alongside experienced industry professionals and develop your skills with future technologies. Hevtec offers a relaxed and comfortable working environment with a flat hierarchy and great opportunities for professional growth. We offer We offer a flexible hybrid working model and comprehensive benefits, such as a lunch benefit, culture vouchers, and extensive accident insurance that also cove
+Organisaatio tuntematon
+Espoo
+Yhteenveto: About the role As a Technical System Manager, you will be responsible for the technical direction and development of customer-facing digital portals and their underlying systems. You will work closely with software developers, business stakeholders, product owners, and external delivery partners to ensure that technical solutions meet business needs and follow sound architectural principles. This is a hands-on technical leadership role rather tha
 Lähteet: Academic Work
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologia: java, python, react
 - +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/electrical-designer-hevtec-oy-vantaa/MQA6CP>)
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/technical-system-manager-espoo/YKR93F>)
 
-### 75/100 — STRONG — Ständimyyjä
+### 75/100 — STRONG — Online Sales Manager, Alma Insights
 
-Suoramarkkinointi Mega Oy
-Helsinki, Uusimaa, FI, Jyväskylä, Kerava, Espoo, Oulu, Vantaa, Lahti
-Julkaistu: 2026-12-28
-Yhteenveto: Joustavaa keikkatyötä ständimyynnissä eri elämäntilanteisiin Haemme tekijöitä keikkaluonteisiin myynti- ja myynninedistämistehtäviin pääkaupunkiseudulle, Jyväskylään, Lahteen ja Ouluun Megalla pääset työskentelemään mielenkiintoisten ja tunnettujen brändien kanssa erilaisissa tapahtumissa, messuilla ja kauppakeskuksissa. Koulutamme tehtävään, mutta kokemus myynnin ja/tai asiakaspalvelun saralta katsotaan eduksi. Työtehtäviin kuuluvat muun muassa 
-Hakuaika päättyy: 2027-02-26
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/standimyyja-2824113>)
-
-### 75/100 — STRONG — Tiiminvetäjä (Kevät/Kesä) - Pääkaupunkiseutu
-
-ReWo Enterprises Oy
-Helsinki, FI, Espoo, Vantaa, Kirkkonummi
-Julkaistu: 2026-12-28
-Yhteenveto: Haluatko ottaa vastuun omasta myyntitiimistä ja näyttää, mihin pystyt johtajana? Etsimme Ikkunaveljille kokeneempia myyjiä ottamaan vastuuta ja vetämään 8–10 hengen myyntitiimejä kevään ja kesän 2027 ikkunanpesumyyntiin. Tiiminvetäjänä vastaat siitä, että tiimisi onnistuu: Jaat myyntialueet ja seuraat tiimisi tuloksia Kuljet uusien myyjien mukana ja valmennat heidät vauhtiin Myyt itse aktiivisesti ja näytät esimerkkiä Pääset halutessasi vaikuttam
-Hakuaika päättyy: 2027-01-11
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/tiiminvetaja-kevat-kesa-paakaupunkiseutu-2824026>)
-
-### 70/100 — STRONG — IT Solution Owner, Finance & Procurement
-
-VR-Yhtymä Oyj
+Alma Media
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-28
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and improve Finance & Procurement applications throughout their lifecycle. Lead support and development, aligning systems with business needs. Coordinate with stakeholders, IT teams, users, and external suppliers. This permanent Helsinki role requires relevant experience and fluency in Finnish and English. Tämä tiivistelmä on luotu tekoälyn avulla. Job details Education: Bachelor's degree Work experience: 7
-Hakuaika päättyy: 2027-02-26
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Alma Insights hakee Helsinkiin noin 12 kuukauden määräaikaiseen vanhempainvapaan sijaisuuteen Online Sales Manageria. Tehtävässä hoidat sähköpostimarkkinointia, markkinoinnin automaatioita, hakukonemarkkinointia, maksettua mainontaa ja tulosten seurantaa. Tehtävässä tarvitaan digimarkkinoinnin ja sisällöntuotannon osaamista, oma-aloitteisuutta sekä sujuvaa suomen ja englannin taitoa. Työhön kuuluu myös asiakasp
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/online-sales-manager-alma-insights-2825385>)
+
+### 75/100 — STRONG — Data/AI Engineer
+
+Neste Oyj
+Espoo, FI
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Neste is hiring a full-time, permanent Data/AI Engineer for its Data & AI Platform team in Espoo. You will build scalable data and AI solutions, including AI agents, data models, and automated data pipelines. The role requires hands-on Snowflake, AI agent framework, Azure, Data Vault 2.0, and Azure DevOps experience. You will translate business needs into production-ready solutions and collaborate with stakehol
+Hakuaika päättyy: 2027-02-27
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-- -20 pyytää vähintään 7 vuotta kokemusta
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/it-solution-owner-finance-procurement-2824078>)
-
-### 65/100 — STRONG — Trainee, Customer Engagement Development
-
-CSC - Tieteen tietotekniikan keskus Oy
-Espoo, FI
-Julkaistu: 2026-12-28
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support customer engagement processes and operations for the LUMI AI Factory. Coordinate customer support tickets, update Power BI reports, and develop simple AI agents. Use tools such as Power BI, JIRA, Excel, and AI assistants, with strong English communication skills. This fixed-term, hourly paid role runs until 28 February 2028 and averages two working days per week. Tämä tiivistelmä on luotu tekoälyn avull
-Hakuaika päättyy: 2027-02-26
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
-- +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
-- +10 etätyö Suomesta
-- ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/trainee-customer-engagement-development-2824505>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-ai-engineer-2825188>)
 
 ## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-### 85/100 — STRONG — Bachelor of Engineering, Information Technology, Software Development in the Age of AI (blended studies), Helsinki, KAMK
+### 70/100 — STRONG — Bachelor of Engineering, DP in Information Technology, full-time studies
 
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Software Development in the Age of AI is a cutting-edge, part-time engineering program designed to equip students with the skills and knowledge to excel in the rapidly evolving field of software development. This program merges traditional software engineering principles with modern AI techniques, providing a comprehensive education that prepares students to design, develop, and deploy intelligent software systems. The program is designed as a bl
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Are you interested in studying next to the largest energy technology cluster of Northern Europe? Together with the international students, the degree programme in Information Technology is the perfect way for you to gain higher education, excellent English skills and cultural experience. It prepares you for demanding careers in the industry. You gain professional skills and a strong theoretical basis that are much needed on rapidly changing envir
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fee and scholarship system.
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Information on tuition fees can be found on VAMK website at vamk.fi/en/applicant/apply/tuitionfees More information about Early Bird discount can be found from here . Tuition fees are subject to change.
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ulkomainen toisen asteen tutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-04-30T15:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
+- +40 kiinnostava aihe: IT
 - +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000026725>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001677>)
 
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
 - LinkedIn: BLOCKED — robots.txt disallows automated access
-- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread
+- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread | 404 Client Error: Not Found for url: https://www.jobly.fi/tyopaikka/asiakashankkija-ma-sales-oy-2803603
 - Laura: FAILED — 500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
 
 Työmarkkinan havainnot:
-- Azure mainittiin 7 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 9 tämän haun relevantissa ilmoituksessa.
 - Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- SQL mainittiin 6 tämän haun relevantissa ilmoituksessa.
+- Python mainittiin 6 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -2414,7 +2339,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Kuopio
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: You will train as a B2B sales professional with a personal coach to turn cold outreach into qualified sales meetings. You will prospect and identify decision-makers, contact B2B clients by phone and email, qualify cold leads, and maintain CRM data. The role requires professional proficiency in Danish, Norwegian, or Swedish and a resilient, target-driven attitude with strong communication skills. No prior B2B sa
 Hakuaika päättyy: 2027-01-09
 Lähteet: Jobly
@@ -3586,7 +3511,7 @@ Muistiinpanot:
 
 Ahlsell Oy
 Porvoo, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Innostutko asiakkaiden kohtaamisesta, myynnistä ja siitä, että löydät asiakkaalle juuri oikean teknisen ratkaisun? Haemme nyt teknistä myyjää Porvoon yksikköömme vahvistamaan Ahlsellin myyntitiimiä. Teknisenä myyjänä olet asiakkaidemme tärkeä kumppani arjen erilaisissa tilanteissa. Autat teknisen alan ammattilaisia löytämään heidän tarpeisiinsa sopivat tuotteet ja ratkaisut laajasta teollisuuden valikoimastamme sekä huolehdit siitä, että asiointi
 Hakuaika päättyy: 2027-01-03
 Lähteet: Jobly
@@ -5115,6 +5040,25 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Power BI; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/customer-experience-and-insight-expert-2823544>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Technical System Manager, Espoo
+
+Organisaatio tuntematon
+Espoo
+Yhteenveto: About the role As a Technical System Manager, you will be responsible for the technical direction and development of customer-facing digital portals and their underlying systems. You will work closely with software developers, business stakeholders, product owners, and external delivery partners to ensure that technical solutions meet business needs and follow sound architectural principles. This is a hands-on technical leadership role rather tha
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +10 teknologia: java, python, react
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/technical-system-manager-espoo/YKR93F>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -8526,7 +8470,7 @@ Muistiinpanot:
 
 Academic Work
 Lahti, FI, Kouvola, Vantaa, Helsinki, Uusimaa
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Asiakashankkijana tavoitat uusia kotitalouksia kenttämyynnin keinoin Uudenmaan sekä Lahden ja Kouvolan alueilla ja sovit maksuttomia aurinkopaneelien kartoituskäyntejä. Työ sisältää ovelta‑ovelle kohtaamisia, aamupalaverin, asiakkaiden yhteystietojen kirjaamisen sekä päiväraportin laatimisen, ja työ alkaa pareittain edeten itsenäiseen työskentelyyn. Etsimme rohkeaa ja vuorovaikutustaitoista henkilöä, jolla on s
 Hakuaika päättyy: 2027-01-16
 Lähteet: Jobly
@@ -8752,7 +8696,7 @@ Muistiinpanot:
 Academic Work
 Helsinki, Uusimaa, FI, Lahti, Kouvola
 Julkaistu: 2026-12-25
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Asiakashankkijana työskentelet kenttämyynnissä Uudenmaan sekä Lahden ja Kouvolan alueilla sopien kotitalouksille maksuttomia aurinkopaneelien kartoituskäyntejä. Työstä maksetaan kiinteä kuukausipalkka noin 2000–2500 €/kk, joten ansiosi eivät ole riippuvaisia toteutuneiden asiakaskäyntien määrästä. Etsimme henkilöä, jolla on rohkea asenne, erinomaiset vuorovaikutustaidot, sujuva suomen kielen taito ja mielellään
+Yhteenveto: Tallenna työpaikka Tallenna työpaikka Asiakashankkija, M&A Sales Oy 25.12.2026, Academic Work Helsinki, Lahti, Kouvola Tallenna työpaikka Tallenna työpaikka
 Hakuaika päättyy: 2027-01-19
 Lähteet: Jobly
 
@@ -8761,6 +8705,7 @@ Miksi / huomioitavaa:
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
+- ? koko ilmoitusta ei saatu luettua; tarkista vaatimukset linkistä
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakashankkija-ma-sales-oy-2803603>)
 Tila: UUSI
@@ -9703,7 +9648,7 @@ Muistiinpanot:
 
 Verisure Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-21
+Julkaistu: 2026-12-28
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työskentelet myyntineuvottelijana Verisuren nykyasiakkaiden kanssa Pasilan toimistolta ja tarjoat heille päivitys- ja lisämyyntiratkaisuja. Tehtävä on vakituinen ja kokoaikainen (37,5 h/vko), pääsääntöinen työaika on arkisin 9:00–17:00 ja osittainen etätyö on mahdollista perehdytyksen jälkeen. Saat 1750 €/kk pohjapalkan ja kannustavan provisiomallin, jolloin realistinen tavoiteansio on noin 3500–4000 €/kk ja pa
 Hakuaika päättyy: 2027-02-19
 Lähteet: Jobly
@@ -10369,7 +10314,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Espoo
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Coordinate IT workstreams and dependencies in a major M&A integration program. Track plans, milestones, risks, actions, and stakeholder deliverables. Prepare leadership reports and materials, and coordinate governance meetings. Bring hands-on PMO experience, strong communication skills, and professional English to this initial three-month assignment. Tämä tiivistelmä on luotu tekoälyn avulla. Step into a key ro
 Hakuaika päättyy: 2027-02-20
 Lähteet: Jobly
@@ -10389,7 +10334,7 @@ Muistiinpanot:
 
 TECA Oy
 FI, Vantaa
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Haluatko avata uusia asiakkuuksia Etelä-Suomen teollisuudessa ja päästä mukaan tehtaiden tuleviin investointeihin? TECA etsii aluemyyntipäällikköä Etelä-Suomeen. Saat vastuullesi TECAn myynniltään suurimman teollisuusmyynnin alueen. Alueella on jo ostavia asiakkaita, ja yhteistyö urakoitsijoiden kanssa on vakiintunutta. Tärkein tehtäväsi on kasvattaa myyntiä löytämällä uusia teollisuusasiakkaita. Työ on itsenäistä kenttämyyntiä. Tapaat tehtailla 
 Hakuaika päättyy: 2026-12-31
 Lähteet: Jobly
@@ -10568,6 +10513,46 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/electrical-designer-hevtec-oy-vantaa/MQA6CP>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Data/AI Engineer
+
+Neste Oyj
+Espoo, FI
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Neste is hiring a full-time, permanent Data/AI Engineer for its Data & AI Platform team in Espoo. You will build scalable data and AI solutions, including AI agents, data models, and automated data pipelines. The role requires hands-on Snowflake, AI agent framework, Azure, Data Vault 2.0, and Azure DevOps experience. You will translate business needs into production-ready solutions and collaborate with stakehol
+Hakuaika päättyy: 2027-02-27
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-ai-engineer-2825188>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Online Sales Manager, Alma Insights
+
+Alma Media
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Alma Insights hakee Helsinkiin noin 12 kuukauden määräaikaiseen vanhempainvapaan sijaisuuteen Online Sales Manageria. Tehtävässä hoidat sähköpostimarkkinointia, markkinoinnin automaatioita, hakukonemarkkinointia, maksettua mainontaa ja tulosten seurantaa. Tehtävässä tarvitaan digimarkkinoinnin ja sisällöntuotannon osaamista, oma-aloitteisuutta sekä sujuvaa suomen ja englannin taitoa. Työhön kuuluu myös asiakasp
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/online-sales-manager-alma-insights-2825385>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -13603,7 +13588,7 @@ Muistiinpanot:
 
 Destia Oy
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Destia hakee kahta AI-kehittäjää toteuttamaan tekoälyratkaisuja ja kehittämään omaa AI-alustaa. Tehtäviin kuuluu AI-arkkitehtuurien suunnittelu ja tietoturvasta huolehtiminen yhteistyössä tiimin ja liiketoiminnan kanssa. Hakijalta odotetaan yritysympäristön AI-kehityskokemusta, vahvaa Python-osaamista sekä LLM- ja agenttikehysten tuntemusta. Työsuhde on vakituinen ja hybridityötä voi tehdä Helsingissä tai Tampe
 Hakuaika päättyy: 2027-02-20
 Lähteet: Jobly
@@ -13623,7 +13608,7 @@ Muistiinpanot:
 
 Destia Oy
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Destia hakee kahta tekoälykehittäjää vakituisiin tehtäviin Data & AI -tiimiin. Tehtävässä kehität AI-ratkaisuja ja -alustaa, suunnittelet arkkitehtuureja ja huolehdit tietoturvasta. Menestyt vahvalla Python-osaamisella, yritysympäristön AI-kokemuksella sekä LLM- ja agenttikehysten tuntemuksella. Työskentely on hybridityötä Pasilassa tai Tampereella, ja hakemukseen tulee liittää palkkatoive. Tämä tiivistelmä on 
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -13636,6 +13621,27 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, SQL; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ai-engineers-2822211>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 55/100 — REVIEW — People Analytics Partner
+
+Wärtsilä
+Helsinki, Uusimaa, FI, Vaasa, Turku, Alboraya, Valencian Community, ES, Cloverdale, Indiana, US
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The People Analytics Partner will act as a strategic advisor to senior business and HR leaders across Marine, Energy and Group Functions to enable data-informed workforce, talent and organizational decisions. The role will lead end-to-end people analytics projects and platform development, including shaping the People Analytics roadmap, onboarding new data sources and driving Visier adoption. The role will buil
+Hakuaika päättyy: 2027-02-27
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -20 pyytää vähintään 8 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/people-analytics-partner-2776343>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -15545,7 +15551,7 @@ Muistiinpanot:
 
 Geomatikk Finland Oy
 Helsinki, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Kasvamme vauhdilla ja avaamme uuden tehtävän: Järjestelmäasiantuntija / Technical Support and Development Specialist Etsimme järjestelmäasiantuntijaa varmistamaan operatiivisten järjestelmiemme sujuvaa arkea. Tässä tehtävässä yhdistyvät käytännön tekninen tuki, ongelmanratkaisu, käyttäjähallinta ja järjestelmien käytön kehittäminen. Toimit käyttäjien, operatiivisen liiketoiminnan ja teknisen kehityksen välisenä tukena sekä osallistut asiakkaiden 
 Hakuaika päättyy: 2026-12-31
 Lähteet: Jobly
@@ -15910,7 +15916,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Scrum Master will lead delivery for a multidisciplinary payments team in Nordic transaction banking, combining agile facilitation with technical IT analysis for batch, cross‑border and SWIFT/ISO 20022 systems. You will orchestrate SAFe ceremonies and PI planning, maintain real‑time clarity on releases and test automation, coordinate interdependencies with the Product Owner, RTE and technical leads, and mana
 Hakuaika päättyy: 2027-01-15
 Lähteet: Jobly
@@ -15929,7 +15935,7 @@ Muistiinpanot:
 
 Erillisverkot
 Espoo, FI, Jyväskylä, Tampere, Kuopio, Turku, Oulu
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Erillisverkot hakee kahta järjestelmäarkkitehtia kehittämään turvallisia ICT-palveluita viranomaisille ja huoltovarmuustoimijoille. Työhön kuuluu arkkitehtuurien ja tiekarttojen laatiminen, ratkaisujen yhteensopivuuden ja turvallisuuden varmistaminen sekä projektien tukeminen. Tehtävä edellyttää laajaa IT-kokemusta, soveltuvaa korkeakoulututkintoa ja vahvoja yhteistyö- ja viestintätaitoja; osaamisalueita ovat e
 Hakuaika päättyy: 2027-02-13
 Lähteet: Jobly
@@ -16084,7 +16090,7 @@ Muistiinpanot:
 
 Destia Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Johdat ja kehität Destian tietoturvaa sekä varmistat vaatimusten ja tietoturvakäytäntöjen toteutumisen. Vastaat tietoturvariskien, poikkeamien, jatkuvuuden ja toimittajien tietoturvan hallinnasta. Tehtävässä tarvitaan kokemusta tietoturvan johtamisesta, ISO 27001- tai NIST-viitekehyksistä sekä Katakrista. Työsuhde on vakituinen ja kokoaikainen, ja työtä tehdään hybridimallissa Pasilasta ja etänä. Tämä tiivistel
 Hakuaika päättyy: 2027-02-20
 Lähteet: Jobly
@@ -16160,7 +16166,7 @@ Muistiinpanot:
 
 Wärtsilä
 Helsinki, Uusimaa, FI, Vaasa
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Wärtsilä seeks a Data Engineer for a temporary maternity leave replacement in 2027, based in Helsinki or Vaasa. You will build data models, integrate enterprise data, and develop data warehouse and ETL/ELT solutions. The role uses Oracle, Informatica, Databricks, and SQL to improve data quality and reliability. Applicants should have data engineering experience, strong SQL skills, and good English; apply by Jan
 Hakuaika päättyy: 2027-02-21
 Lähteet: Jobly
@@ -18849,7 +18855,7 @@ Muistiinpanot:
 
 Eezy Henkilöstöpalvelut
 Turku, FI, Helsinki, Uusimaa, Hanko
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kehität Auto-Uutteran data-, analytiikka- ja tekoälyratkaisuja liiketoiminnan tarpeisiin. Rakennat tietovarastoja, dataputkia, integraatioita, raportointia sekä tekoälyagentteja ja automaatioita. Tehtävässä tarvitaan SQL- ja ohjelmointiosaamista, esimerkiksi Pythonista, sekä oma-aloitteisuutta ja oppimishalua. Työ on hybridityötä Helsingissä, Turussa tai Hangossa, ja tarjolla on monipuoliset henkilöstöedut. Täm
 Hakuaika päättyy: 2027-01-11
 Lähteet: Jobly
@@ -20617,6 +20623,28 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 30/100 — LOW — AI Lead, FICO
+
+Wärtsilä
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-28
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead AI architecture, standards, and delivery of high-impact Finance & Control use cases. Coach engineers and ensure AI security, governance, evaluation, and monitoring. Requires 8+ years in production AI, strong Python and ML expertise, and generative AI experience. The role is based in Helsinki, Finland, and applications close 11 January 2027. Tämä tiivistelmä on luotu tekoälyn avulla. Wärtsilä is an innovati
+Hakuaika päättyy: 2027-02-26
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +10 teknologia: python
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+- -20 pyytää vähintään 8 vuotta kokemusta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ai-lead-fico-2824843>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 28/100 —  — Junior/Mid-Level Sales Executive
 
 Organisaatio tuntematon
@@ -21074,6 +21102,26 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, AWS; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/application-security-lead-vr-helsinki-2815084>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 25/100 — LOW — Senior AI Lead, Parts & Field Services
+
+Wärtsilä
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Senior AI Lead will shape Wärtsilä’s Parts & Field Services AI strategy and roadmap in Helsinki. The role prototypes priority use cases and takes valuable AI solutions from pilot through production and adoption. Candidates need a relevant master’s degree and 8+ years delivering production AI, with strong Python, ML, and MLOps skills. The role requires business-focused leadership, stakeholder coaching, and k
+Hakuaika päättyy: 2027-02-27
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: python
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/senior-ai-lead-parts-field-services-2825193>)
 Tila: UUSI
 Muistiinpanot: 
 
