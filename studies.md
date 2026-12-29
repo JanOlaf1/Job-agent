@@ -5085,10 +5085,10 @@ Varkaus
 Yhteenveto: Voit opiskella Varkauden kampuksellamme liiketalouden perustutkinnon joko päiväopetuksena tai työelämäpainotteisessa toteutuksessa. Ala sopii sinulle, jos haluat työskennellä ihmisten kanssa. sinua kiinnostaa myyntityö, asiakkaiden palvelu ja markkinointi. haluat työskennellä muuttuvissa tilanteissa. pidät erilaisten tilanteiden ja asioiden ratkaisemisesta. Mitä työ voi olla? Myyntityötä, eli voit suunnitella myyntiä ja myydä asiakkaille erilaisi
 Koulutustyyppi: VOCATIONAL
 Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027 ; Henkilökohtaisen suunnitelman mukaan
+Ajankohta: Henkilökohtaisen suunnitelman mukaan ; Kevät 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot)
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-02-21T23:59
 Lähteet: Opintopolku
@@ -10240,7 +10240,7 @@ Espoo
 Yhteenveto: In addition to joint application, separate applications offer an alternative path to education leading to a degree at Laurea. Separate applications are organized throughout the year for our various courses. Separate applications are usually organized for applicants who have previously completed studies at, for example, an open university of applied sciences, another university or a certain secondary education institution, or previous work experie
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2026
+Ajankohta: Syksy 2026 ; Kevät 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; Tuition fees and schol­ar­ships
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus
@@ -10263,10 +10263,10 @@ Kouvola
 Yhteenveto: The Business Analytics degree programme develops your skills to gather, analyse, and visualise data, turning it into actionable insights that drive smart global business decisions. The programme is suitable for both Finnish and non-Finnish students alike. Business Analytics at Xamk is a business degree with an applied analytics focus. No prior programming, engineering or advanced mathematics background is required. Students learn analytical and d
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 10700.0 (lähteen summa; tarkista ehdot) ; Tuition fees for students from outside the EU/EEA countries and Switzerland is 10 700 euros/academic year. Read more about the tuition fees at Xamk.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
 Hakuaika päättyy: 2027-01-31T15:00
 Lähteet: Opintopolku
@@ -10286,10 +10286,10 @@ Lahti
 Yhteenveto: The International Business degree programme at LAB University of Applied Sciences is designed for students who want to build business expertise with purpose . Students learn to create value that is economically viable, sustainable, and meaningful in a global context. You will learn how to turn ideas into sustainable business by combining commercial thinking with responsibility and long‑term impact. Studies at the Lahti campus, follow semester‑spe
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Non-EU/EEA students are subject to tuition fees. As of 1st of August 2026, the tuition fee for new students from non-EU/EEA countries is 11,000€ per academic year for bachelor’s degree programmes.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto, Ulkomainen toisen asteen tutkinto, Ammatillinen perustutkinto
+Hakukelpoisuus: TARKISTA: International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto, Ulkomainen toisen asteen tutkinto, Ammatillinen perustutkinto, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2027-04-30T23:59
 Lähteet: Opintopolku
@@ -10309,10 +10309,10 @@ Lappeenranta
 Yhteenveto: The International Business degree programme at LAB University of Applied Sciences is designed for students who want to build business expertise with purpose—creating value that is economically viable, sustainable, and meaningful in a global context. The programme focuses on commercialization, entrepreneurship and sustainable business, helping you understand how ideas, products, and services are developed, brought to market, and grown responsibly 
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
+Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: lukuvuosimaksu: 11000.0 (lähteen summa; tarkista ehdot) ; Non-EU/EEA students are subject to tuition fees. The tuition fee for new students from non-EU/EEA countries is 11,000€ per academic year for bachelor’s degree programmes.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Suomalainen ylioppilastutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ulkomainen toisen asteen tutkinto, Avoimen ammattikorkeakoulun opinnot
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Suomalainen ylioppilastutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Ulkomainen toisen asteen tutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-04-30T23:59
 Lähteet: Opintopolku
@@ -10335,7 +10335,7 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; We offer an Early Bird discount of EUR 2 000 for the first academic year to those students who are required to pay a tuition fee. In order to receive this discount, you must confirm your place in the programme and pay the remaining tuition fee of EUR 10 000 within three weeks from the date of having
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Ammattitutkinto, European baccalaureate -tutkinto, Erikoisammattitutkinto, International Baccalaureate -tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto, Ulkomainen toisen asteen tutkinto
+Hakukelpoisuus: TARKISTA: Ulkomainen toisen asteen tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Ammattitutkinto, European baccalaureate -tutkinto, Erikoisammattitutkinto, International Baccalaureate -tutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, Suomalainen ylioppilastutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-04-30T23:59
 Lähteet: Opintopolku
@@ -10381,7 +10381,7 @@ Laajuus: 300.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; We offer an Early Bird discount of EUR 2 000 for the first academic year to those students who are required to pay a tuition fee. In order to receive this discount, you must confirm your place in the programme and pay the remaining tuition fee of EUR 10 000 within three weeks from the date of having
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Suomalainen ylioppilastutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Erikoisammattitutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ammattitutkinto, Ulkomainen toisen asteen tutkinto
+Hakukelpoisuus: TARKISTA: Ulkomainen toisen asteen tutkinto, Ammatillinen perustutkinto, Ammatillinen perustutkinto ja ylioppilastutkinto, Ammatillinen perustutkinto tai vastaava aikaisempi tutkinto, Suomalainen ylioppilastutkinto, Reifeprüfung-tutkinto / DIA-tutkinto, International Baccalaureate -tutkinto, European baccalaureate -tutkinto, Erikoisammattitutkinto, Opisto- tai ammatillisen korkea-asteen tutkinto, Ammattitutkinto
 Haku: OPEN
 Hakuaika päättyy: 2027-04-30T23:59
 Lähteet: Opintopolku
@@ -10428,7 +10428,7 @@ Laajuus: 180 osaamispistettä
 Ajankohta: Syksy 2027
 Hinta: Maksuton ; EU/ETA-alueen ulkopuolisten kansalaisten lukuvuosimaksu Lukuvuosimaksu peritään niiltä kolmannen maan kansalaisilta, jotka ovat saapuneet tai saapumassa Suomeen opiskelutarkoituksessa. Kolmannen maan kansalaisia ovat muun maan kuin Euroopan unionin jäsenvaltion tai Islannin, Liechtensteinin, Norjan 
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
+Hakukelpoisuus: TARKISTA: Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
 Haku: OPEN
 Lähteet: Opintopolku
 
@@ -14679,7 +14679,7 @@ Laajuus: 180 osaamispistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 10400.0 (lähteen summa; tarkista ehdot) ; Lukuvuosimaksu koskee EU- ja ETA-​alueen ulkopuolelta tulevia opiskelijoita (ns. kolmansien maiden kansalaiset). Lukuvuosimaksu määräytyy kansalaisuuden lisäksi oleskeluluvan perusteella.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Perusopetuksen yksilöllistetty/rajattu oppimäärä, Peruskoulu
+Hakukelpoisuus: TARKISTA: Peruskoulu, Perusopetuksen yksilöllistetty/rajattu oppimäärä
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-16T15:00
 Lähteet: Opintopolku

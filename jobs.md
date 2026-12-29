@@ -1,13 +1,13 @@
 # JOB AGENT
 
-Haku: 2026-12-29T16:17+02:00
+Haku: 2026-12-29T23:57+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 3 uutta sopivaa työpaikkaa.
+Sinulle on 2 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 3
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 84
-Vahvat: 3 | Harkitse: 0
+Uusia sopivia työpaikkoja: 2
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 85
+Vahvat: 2 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
@@ -16,10 +16,12 @@ Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi oll
 
 ### 80/100 — STRONG — Technical System Manager, Espoo
 
-Organisaatio tuntematon
-Espoo
-Yhteenveto: About the role As a Technical System Manager, you will be responsible for the technical direction and development of customer-facing digital portals and their underlying systems. You will work closely with software developers, business stakeholders, product owners, and external delivery partners to ensure that technical solutions meet business needs and follow sound architectural principles. This is a hands-on technical leadership role rather tha
-Lähteet: Academic Work
+Academic Work
+Helsinki, Uusimaa, FI, Espoo
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Technical System Manager leads the architecture and development of customer-facing digital portals and systems. The role translates business needs into technical plans, guides developers, and oversees quality, integrations, and delivery. Applicants need senior software engineering experience and strong knowledge of modern architecture, cloud, DevOps, APIs, and identity management. Success requires hands-on 
+Hakuaika päättyy: 2027-01-31
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: IT + MYYNTI
@@ -29,15 +31,15 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 - ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/technical-system-manager-espoo/YKR93F>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-system-manager-espoo-2825467>)
 
-### 75/100 — STRONG — Online Sales Manager, Alma Insights
+### 75/100 — STRONG — Asiakkuuspäällikkö
 
-Alma Media
-Helsinki, Uusimaa, FI
+Wulff Works Oy
+Riihimäki, FI, Vantaa
 Julkaistu: 2026-12-29
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Alma Insights hakee Helsinkiin noin 12 kuukauden määräaikaiseen vanhempainvapaan sijaisuuteen Online Sales Manageria. Tehtävässä hoidat sähköpostimarkkinointia, markkinoinnin automaatioita, hakukonemarkkinointia, maksettua mainontaa ja tulosten seurantaa. Tehtävässä tarvitaan digimarkkinoinnin ja sisällöntuotannon osaamista, oma-aloitteisuutta sekä sujuvaa suomen ja englannin taitoa. Työhön kuuluu myös asiakasp
-Hakuaika päättyy: 2027-01-18
+Yhteenveto: Asiakkuuspäällikkö, Wulff Ergonomia | Vantaa–Riihimäki Haluatko työn, jossa tapaat ihmisiä, suunnittelet päiväsi itse ja vaikutat omaan ansioosi? Etsimme kaupannälkäistä asiakkuuspäällikköä auttamaan yrityksiä parempaan työergonomiaan. Myyt laadukkaita, kotimaisia ergonomiavälineitä, jotka helpottavat asiakkaiden arkea. Aiempaa myyntikokemusta ei tarvita. Tärkeintä on, että tulet toimeen ihmisten kanssa, tartut toimeen ja haluat oppia. Me perehdy
+Hakuaika päättyy: 2027-02-27
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -46,64 +48,46 @@ Miksi / huomioitavaa:
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/online-sales-manager-alma-insights-2825385>)
-
-### 75/100 — STRONG — Data/AI Engineer
-
-Neste Oyj
-Espoo, FI
-Julkaistu: 2026-12-29
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Neste is hiring a full-time, permanent Data/AI Engineer for its Data & AI Platform team in Espoo. You will build scalable data and AI solutions, including AI agents, data models, and automated data pipelines. The role requires hands-on Snowflake, AI agent framework, Azure, Data Vault 2.0, and Azure DevOps experience. You will translate business needs into production-ready solutions and collaborate with stakehol
-Hakuaika päättyy: 2027-02-27
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-- ? ilmoituksessa mainitaan Azure, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-ai-engineer-2825188>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-2825518>)
 
 ## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-### 70/100 — STRONG — Bachelor of Engineering, DP in Information Technology, full-time studies
+### 70/100 — STRONG — Juomien myynti ja tarjoilu, oppisopimus (voimaantulo 1.8.2026)
 
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Are you interested in studying next to the largest energy technology cluster of Northern Europe? Together with the international students, the degree programme in Information Technology is the perfect way for you to gain higher education, excellent English skills and cultural experience. It prepares you for demanding careers in the industry. You gain professional skills and a strong theoretical basis that are much needed on rapidly changing envir
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Information on tuition fees can be found on VAMK website at vamk.fi/en/applicant/apply/tuitionfees More information about Early Bird discount can be found from here . Tuition fees are subject to change.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ulkomainen toisen asteen tutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot
+Koulutuskeskus Salpaus
+Lahti
+Yhteenveto: Oletko innostunut baarityöstä ja haluatko oppia valmistamaan juomasekoituksia? Koulutukseen sisältyy lähiopintoja, verkko-opintoja sekä työpaikalla oppimista ja osaamisen osoittaminen näytössä. Lue lisää opinnoista Salpauksen sivulta.
+Koulutustyyppi: amm-tutkinnon-osa
+Laajuus: UNKNOWN
+Ajankohta: Henkilökohtaisen suunnitelman mukaan
+Hinta: Maksuton ; Opetus on maksutonta. 1.8.2026 alkaen koulutukset ovat osalle EU- ja ETA-maiden ulkopuolelta tuleville opiskelijoille maksullisia. Lue lisää opiskelun kustannuksista ja lukuvuosimaksusta Salpauksen sivuilta .
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Peruskoulu
 Haku: OPEN
-Hakuaika päättyy: 2027-04-30T15:00
+Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
+- +40 kiinnostava aihe: BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001677>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000040975>)
 
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
 - LinkedIn: BLOCKED — robots.txt disallows automated access
-- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread | 404 Client Error: Not Found for url: https://www.jobly.fi/tyopaikka/asiakashankkija-ma-sales-oy-2803603
+- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread
 - Laura: FAILED — 500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
 
 Työmarkkinan havainnot:
-- Azure mainittiin 9 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 10 tämän haun relevantissa ilmoituksessa.
+- Python mainittiin 7 tämän haun relevantissa ilmoituksessa.
 - Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
-- Python mainittiin 6 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -2485,7 +2469,7 @@ Muistiinpanot:
 
 Hitachi Energy
 Vaasa, FI, Helsinki, Uusimaa, Tampere
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: At Grid & Power Quality Solutions and Service business at Hitachi Energy in Europe (HBUEU), Inclusion drives our culture of innovation and collaboration. Our leading technology and strong market position enable us to achieve growth targets in the energy transition across current and growing market segments such as data centers, hydrogen and e-mobility. Join Our Team! The opportunity We are now looking for a Sales Specialist at Hitachi Energy, Gri
 Hakuaika päättyy: 2027-01-12
 Lähteet: Jobly
@@ -5059,6 +5043,27 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/technical-system-manager-espoo/YKR93F>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Technical System Manager, Espoo
+
+Academic Work
+Helsinki, Uusimaa, FI, Espoo
+Julkaistu: 2026-12-29
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: The Technical System Manager leads the architecture and development of customer-facing digital portals and systems. The role translates business needs into technical plans, guides developers, and oversees quality, integrations, and delivery. Applicants need senior software engineering experience and strong knowledge of modern architecture, cloud, DevOps, APIs, and identity management. Success requires hands-on 
+Hakuaika päättyy: 2027-01-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +10 teknologia: java, python, react
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+- ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-system-manager-espoo-2825467>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9288,7 +9293,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat uusasiakashankinnasta ja nykyisten asiakassuhteiden kehittämisestä. Osallistut tarjousten laskentaan ja autat asiakkaita löytämään kustannustehokkaita ohutlevyratkaisuja. Toimit toimiston ja asiakkaiden, suunnittelun sekä tuotannon välisenä linkkinä. Tehtävä edellyttää teknisen B2B-myynnin kokemusta, ohutlevyosaamista ja sujuvaa suomen ja englannin taitoa. Tämä tiivistelmä on luotu tekoälyn avulla. Syty
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -10556,6 +10561,25 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 75/100 — STRONG — Asiakkuuspäällikkö
+
+Wulff Works Oy
+Riihimäki, FI, Vantaa
+Julkaistu: 2026-12-29
+Yhteenveto: Asiakkuuspäällikkö, Wulff Ergonomia | Vantaa–Riihimäki Haluatko työn, jossa tapaat ihmisiä, suunnittelet päiväsi itse ja vaikutat omaan ansioosi? Etsimme kaupannälkäistä asiakkuuspäällikköä auttamaan yrityksiä parempaan työergonomiaan. Myyt laadukkaita, kotimaisia ergonomiavälineitä, jotka helpottavat asiakkaiden arkea. Aiempaa myyntikokemusta ei tarvita. Tärkeintä on, että tulet toimeen ihmisten kanssa, tartut toimeen ja haluat oppia. Me perehdy
+Hakuaika päättyy: 2027-02-27
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-2825518>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 73/100 —  — Software Developer
 
 Organisaatio tuntematon
@@ -11759,7 +11783,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Tampere, Espoo
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat radioliityntätuotteen vaatimusmäärittelystä, arkkitehtuurista ja integraatioista. Muunnat asiakasvaatimukset järjestelmäratkaisuiksi ja varmistat toimivuuden testauksella. Tehtävä sijaitsee Tampereella tai Espoossa ja edellyttää pääosin lähityötä. Etsimme kokenutta osaajaa, jolla on taktisradiotuntemusta sekä kokemusta tuotekehityksestä ja järjestelmäintegraatioista. Tämä tiivistelmä on luotu tekoälyn a
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -12017,7 +12041,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Espoo
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support digital learning and training for over 1,100 engineers worldwide. Create AI-powered training content and automate administrative workflows with low-code tools. Bring strong AI tool and Power Automate skills, fluent English, and an interest in learning development. Work in a hybrid Helsinki/Espoo setup with structured onboarding and a supportive team. Tämä tiivistelmä on luotu tekoälyn avulla. We are loo
 Hakuaika päättyy: 2027-02-13
 Lähteet: Jobly
@@ -12570,7 +12594,7 @@ Muistiinpanot:
 
 Stora Enso
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Stora Enso seeks a Sales Director for its international UKP/NBSK pulp business, based preferably in Helsinki or alternatively Stockholm. The role combines growing existing customer accounts with developing new customers and higher-value pulp applications in electrotechnical and filtration markets. Responsibilities include negotiating customer agreements, identifying profitable opportunities, and collaborating w
 Hakuaika päättyy: 2027-02-02
 Lähteet: Jobly
@@ -12659,7 +12683,7 @@ Muistiinpanot:
 
 Greenstep Oy
 Vantaa, FI, Vaasa, Turku, Tampere, Seinäjoki, Rovaniemi, Pori, Oulu, Lappeenranta, Lahti, Kuopio, Jyväskylä, Joensuu, Hämeenlinna, Espoo
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Suunnittelet, toteutat ja kehität Microsoft Dynamics 365 Business Central -ratkaisuja asiakkaille. Vastaat käyttöönottojen ja asiakasprojektien kokonaisuuksista sekä kehität asiakkaiden liiketoimintaprosesseja. Tehtävässä edellytetään vahvaa Business Central -kokemusta, asiakaslähtöistä työotetta sekä sujuvaa suomen ja englannin taitoa. Tarjolla on kokemusta vastaava kuukausipalkka, tulospalkkiomahdollisuus ja 
 Hakuaika päättyy: 2027-02-13
 Lähteet: Jobly
@@ -15701,7 +15725,7 @@ Muistiinpanot:
 
 DNA Oyj
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-22
+Julkaistu: 2026-12-29
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat nimettyjen asiakkaiden teknisestä yhteydenpidosta sekä palveluiden kehittämisestä ja seurannasta. Koordinoit vikatilanteiden selvitystä ja yhteistyötä DNA:n toimitus-, ylläpito- ja asiantuntijatiimien kanssa. Tehtävässä edellytetään vähintään viiden vuoden ICT-alan kokemusta, vahvaa teknistä osaamista ja sujuvaa suomen ja englannin taitoa. Työsuhde on vakituinen, ja työtä voi tehdä Helsingissä tai etänä
 Hakuaika päättyy: 2027-02-06
 Lähteet: Jobly
