@@ -1,0 +1,124 @@
+{
+  "new_jobs": [],
+  "new_count": 2,
+  "existing_count": 206,
+  "rejected_count": 2,
+  "strong_count": 0,
+  "review_count": 0,
+  "new_studies": [
+    {
+      "study_id": "1.2.246.562.17.00000000000000029238",
+      "title": "Poliittinen historia ja valtio-oppi 50-75 op",
+      "institution": "Työväen Akatemia",
+      "location": "Kauniainen",
+      "study_type": "vapaa-sivistystyo-muu",
+      "scope": "53.0 opintopistettä",
+      "remote_type": "HYBRID",
+      "eligibility": "UNKNOWN — tarkista esitiedot ja hakukelpoisuus",
+      "application_status": "UPCOMING",
+      "application_periods": "[[\"2027-01-01T00:00\", \"2027-08-08T00:00\"]]",
+      "deadline": "2027-08-08T00:00",
+      "score": 65,
+      "classification": "STRONG",
+      "score_reasons": "+40 kiinnostava aihe: SOCIAL ; +10 vastaa yhteiskunnallista kiinnostusta ; +15 joustava toteutus; tarkista pakolliset lähipäivät ; ? hakukelpoisuutta ei vahvistettu automaattisesti",
+      "sources": "Opintopolku",
+      "urls": "https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-12-30",
+      "detail_checked": "2026-12-30T23:27:46.662614+02:00",
+      "status": "UUSI",
+      "notes": "",
+      "summary": "Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston ",
+      "price": "maksullinen: 2790.0 (lähteen summa; tarkista ehdot)",
+      "start_date": "UNKNOWN — tarkista koulutuksen sivulta",
+      "notification_status": "pending",
+      "sent_at": "2026-12-22T23:07:51+02:00"
+    }
+  ],
+  "run_time": "2026-12-30T23:29+02:00",
+  "status": "DEGRADED",
+  "sources": {
+    "Duunitori": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt HTTP 403",
+      "errors": [
+        "robots.txt HTTP 403"
+      ],
+      "status": "BLOCKED"
+    },
+    "LinkedIn": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt disallows automated access",
+      "errors": [
+        "robots.txt disallows automated access"
+      ],
+      "status": "BLOCKED"
+    },
+    "Jobly": {
+      "ok": 10,
+      "failed": 2,
+      "blocked": 0,
+      "raw_jobs": 200,
+      "detail_failed": 0,
+      "detail_ok": 198,
+      "last_error": "Jobly: page limit reached (5); some results remain unread",
+      "errors": [
+        "Jobly: page limit reached (5); some results remain unread"
+      ],
+      "status": "PARTIAL"
+    },
+    "Academic Work": {
+      "ok": 1,
+      "failed": 0,
+      "blocked": 0,
+      "raw_jobs": 10,
+      "detail_failed": 0,
+      "detail_ok": 10,
+      "last_error": "",
+      "status": "HEALTHY"
+    },
+    "Laura": {
+      "ok": 0,
+      "failed": 4,
+      "blocked": 0,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi",
+      "errors": [
+        "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi"
+      ],
+      "status": "FAILED"
+    },
+    "Opintopolku": {
+      "status": "PARTIAL",
+      "ok": 46,
+      "raw_jobs": 1435,
+      "detail_ok": 99,
+      "failed": 1346,
+      "last_error": "Detail limit reached; some eligibility/deadlines remain unknown"
+    }
+  },
+  "raw_count": 210,
+  "normalized_count": 208,
+  "deduplicated_count": 208,
+  "min_relevance_score": 60,
+  "observations": [
+    "Azure mainittiin 10 tämän haun relevantissa ilmoituksessa.",
+    "Python mainittiin 7 tämän haun relevantissa ilmoituksessa.",
+    "Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa."
+  ],
+  "relevant_count": 84,
+  "email_status": "pending",
+  "message_id": "<66252953a1564164b5ebc24d630d99e3@job-agent.local>"
+}

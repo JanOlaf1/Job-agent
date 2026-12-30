@@ -5677,7 +5677,7 @@ Turku
 Yhteenveto: Autonomous robots, smart factories, and modern information systems only function when they are properly designed, secured, and monitored. Cybersecurity has emerged as one of the defining challenges of our time and the field has a growing need for the next generation of problem-solvers. In the Cyber-Physical Systems (CPS) degree programme , you will explore intelligent systems and learn to protect the critical infrastructure of our society. AI sec
 Koulutustyyppi: UAS DEGREE
 Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
+Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: lukuvuosimaksu: 12000.0 (lähteen summa; tarkista ehdot) ; Please note that non-EU/EEA students are required to pay tuition fees. Read more about tuition fee, early bird discount, exemption from the fee and scholarship programme on Turku UAS' website
 Toteutus: HYBRID
 Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
@@ -5704,7 +5704,7 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -8173,30 +8173,6 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029602>)
-
-### 75/100 — STRONG — Poliittinen historia ja valtio-oppi 50-75 op
-
-Työväen Akatemia
-Kauniainen
-Yhteenveto: Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston 
-Koulutustyyppi: vapaa-sivistystyo-muu
-Laajuus: 53.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 2790.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-08-08T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238>)
 
 ### 75/100 — STRONG — Tietojenkäsittelytieteen maisteriohjelma, syksy 2027
 
@@ -10772,7 +10748,7 @@ Laajuus: 240.0 opintopistettä
 Ajankohta: Syksy 2027
 Hinta: lukuvuosimaksu: 9500.0 (lähteen summa; tarkista ehdot) ; The tuition fees in the academic year 2027-2028 For Non-EU/EEA citizens the Tuition fee at SEAMK in Bachelor degree programmes conducted in English is 9500 € per academic year. More information about tuition fees and scholarships at SEAMK webpage .
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Lukio ja/tai ylioppilastutkinto, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Lukio ja/tai ylioppilastutkinto
 Haku: OPEN
 Hakuaika päättyy: 2026-12-31T23:59
 Lähteet: Opintopolku
@@ -12232,6 +12208,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000039919>)
+
+### 65/100 — STRONG — Poliittinen historia ja valtio-oppi 50-75 op
+
+Työväen Akatemia
+Kauniainen
+Yhteenveto: Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston 
+Koulutustyyppi: vapaa-sivistystyo-muu
+Laajuus: 53.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 2790.0 (lähteen summa; tarkista ehdot)
+Toteutus: HYBRID
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
+Haku: UPCOMING
+Hakuaika päättyy: 2027-08-08T00:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238>)
 
 ### 65/100 — STRONG — Tietojenkäsittelyn starttiopinnot (tradenomi, AMK)
 

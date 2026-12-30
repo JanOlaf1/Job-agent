@@ -1,225 +1,44 @@
 # JOB AGENT
 
-Haku: 2026-12-30T15:35+02:00
+Haku: 2026-12-30T23:29+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 9 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 9
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 86
-Vahvat: 9 | Harkitse: 0
+Uusia sopivia työpaikkoja: 0
+Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 84
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Myyntipäällikkö, ammattikeittiöratkaisut (HoReCa)
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
 
-Restalaite Oy
-Vantaa, FI
-Julkaistu: 2026-12-30
-Yhteenveto: Restalaite Oy ( www.restalaite.fi ) on täyden palvelun ammattikeittiölaitteiden maahantuontiyritys. Palvelu- ja tuotevalikoimaamme kuuluu ammattikeittiölaitteiden lisäksi suunnittelupalvelu, asennukset sekä koko maan kattava huoltoverkosto. Restalaite on yksityisomisteinen perheyritys, joka on perustettu vuonna 1984. Oma maahantuontiyksikkömme tarkoittaa asiakkaillemme yksilöllistä, joustavaa ja tehokasta palvelua ilman välikäsiä. Haemme nyt akti
-Hakuaika päättyy: 2027-01-22
-Lähteet: Jobly
+### 65/100 — STRONG — Poliittinen historia ja valtio-oppi 50-75 op
 
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntipaallikko-ammattikeittioratkaisut-horeca-2825740>)
-
-### 90/100 — STRONG — Avoin haku kesätöihin operaattorialan myyntitehtäviin, Kerava+Järvenpää
-
-Rainmaker 
-Järvenpää, FI, Kerava
-Julkaistu: 2026-12-30
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Haetaan motivoituneita myyjiä operaattorialan kesätöihin Keravalle ja Järvenpäähän kesälle 2027. Työtehtäviin kuuluu asiakkaiden tarpeiden kartoittaminen ja sopivien palveluiden myynti myymälöissä, chatissa tai puhelimitse. Takuupalkka on tehtävästä riippuen vähintään 13,76 €/h, minkä lisäksi maksetaan myyntiprovisioita. Hakijalta edellytetään täysi-ikäisyyttä ja sujuvaa suomen taitoa; myyntikokemus on eduksi, 
-Hakuaika päättyy: 2027-02-28
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-keravajarvenpaa-2825677>)
-
-### 90/100 — STRONG — Avoin haku kesätöihin operaattorialan myyntitehtäviin, Hyvinkää
-
-Rainmaker 
-Riihimäki, FI, Hyvinkää
-Julkaistu: 2026-12-30
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Rainmaker hakee motivoituneita myyjiä operaattorialan kesätöihin Hyvinkäälle kesälle 2027. Tehtäviä on myymälöissä, myyntipisteillä, chatissa ja puhelinmyynnissä, ja niissä tarjotaan asiakkaille liittymiä sekä muita palveluja. Palkka sisältää tehtävästä riippuen vähintään 13,76 €/h takuupalkan ja myyntiprovisiot; työaika on 30–37,5 tuntia viikossa. Hakijalta edellytetään täysi-ikäisyyttä, sujuvaa suomea ja oma-
-Hakuaika päättyy: 2027-02-28
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-hyvinkaa-2825675>)
-
-### 75/100 — STRONG — Asiakkuuspäällikkö, LVI
-
-Dahl Suomi Oy
-Vantaa, FI
-Julkaistu: 2026-12-30
-Yhteenveto: Haemme nyt ASIAKKUUSPÄÄLLIKKÖÄ, LVI Vantaan toimipisteeseemme vakituiseen työsuhteeseen. Oletko etsimämme? Kun rekrytoimme, etsimme osaajia, jotka innostuvat työstään ja auttavat asiakkaitamme menestymään. Odotamme työntekijöiltämme aktiivisuutta sekä oma-aloitteellisuutta. Asiakkuuspäällikön tehtävään haemme motivoitunutta ja hyvät vuorovaikutustaidot omaavaa tekijää, joka ei pelkää tarttua erilaisiin työtehtäviin. Odotamme kokemusta LVI-tuottei
-Hakuaika päättyy: 2027-01-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-lvi-2825580>)
-
-### 75/100 — STRONG — Kokoaikainen BUUKKARI / 40h/vko
-
-Intensive Sales Partners Oy
-Helsinki, FI, Salo, Hämeenlinna, Espoo
-Julkaistu: 2026-12-30
-Yhteenveto: Intensive Sales Partners Oy hakee kokenutta ja tavoitteellista buukkaria kokoaikaiseen tehtävään. Jos pidät puhelintyöstä, nautit tavoitteiden saavuttamisesta ja haluat, että oma tekemisesi näkyy suoraan palkkapussissa, tämä tehtävä voi olla sinulle. Mitä työssä teet? Työsi tärkein tehtävä on sopia tapaamisia myyntiedustajille . Kontaktoit puhelimitse potentiaalisia asiakkaita eri puolilta Suomea ja kartoitat heidän kiinnostustaan tarjottuihin pa
-Hakuaika päättyy: 2027-01-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokoaikainen-buukkari-40h-vko-2825641>)
-
-### 75/100 — STRONG — Kokoaikainen BUUKKARI / 40h/vko
-
-Intensive Sales Partners Oy
-Mikkeli, FI, Kouvola, Hyvinkää, Lahti
-Julkaistu: 2026-12-30
-Yhteenveto: Intensive Sales Partners Oy hakee kokenutta ja tavoitteellista buukkaria kokoaikaiseen tehtävään. Jos pidät puhelintyöstä, nautit tavoitteiden saavuttamisesta ja haluat, että oma tekemisesi näkyy suoraan palkkapussissa, tämä tehtävä voi olla sinulle. Mitä työssä teet? Työsi tärkein tehtävä on sopia tapaamisia myyntiedustajille . Kontaktoit puhelimitse potentiaalisia asiakkaita eri puolilta Suomea ja kartoitat heidän kiinnostustaan tarjottuihin pa
-Hakuaika päättyy: 2027-01-13
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokoaikainen-buukkari-40h-vko-2825640>)
-
-### 75/100 — STRONG — Sales Manager
-
-Stora Enso Oyj
-Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-30
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat jälleenmyyjäasiakkuuksista ja kehität myyntiä kotimaan myyntitiimissä. Tehtävä edellyttää puutuotteiden tuntemusta ja vahvaa kokemusta asiakkuuksien hoidosta. Työn sijainti on joustava, ja tehtävä sisältää säännöllistä matkustamista. Aloituspalkka on 5 000–6 500 euroa kuukaudessa, ja hakuaika päättyy 22.1.2027. Tämä tiivistelmä on luotu tekoälyn avulla. Stora Enson Wood and Energy -liiketoiminta-alue ka
-Hakuaika päättyy: 2027-02-28
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-manager-2825643>)
-
-### 75/100 — STRONG — Asiakkuuspäällikkö, LVI
-
-Saint-Gobain
-Vantaa, FI
-Julkaistu: 2026-12-29
-Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat asiakasalueesi myynnin kehittämisestä, asiakkuuksista ja uusasiakashankinnasta. Tuet myyntitiimiä ja osallistut asiakaskäynteihin, neuvotteluihin sekä päivittäiseen myyntiin. Tehtävässä tarvitaan LVI-tuotteiden tuntemusta ja vahvaa asiakkuudenhallinnan kokemusta. Työ on vakituinen, sijaitsee Vantaalla ja edellyttää matkustamista asiakkaiden luo. Tämä tiivistelmä on luotu tekoälyn avulla. Miksi tarvitsem
-Hakuaika päättyy: 2027-02-27
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-lvi-2825578>)
-
-### 65/100 — STRONG — Become a Commissioning Engineer at Schneider Electric (10-day paid training + permanent job)
-
-Schneider Electric Finland Oy
-Kirkkonummi, Vihti, Espoo
-Yhteenveto: About the role Boost is Academic Work’s recruitment program for people who want to deepen their existing skills and specialize in a new role. It combines a paid training period with a permanent job at Academic Work, through which you start working at one of our client companies. Read more about Boost . 🚀 This program consists of 10 days of paid, intensive training (22 March–6 April 2027, with a break for the Easter holidays). On 7 April you start
-Lähteet: Academic Work
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT
-- +15 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
-- +5 teknologia: IT-palvelujen ymmärrys
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-- ? pyytää 1 vuotta kokemusta; tarkista vaadittu ala
-
-[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/become-a-commissioning-engineer-at-schneider-electric-10day-paid-training--permanent-job/XUVYND>)
-
-## KOULUTUKSET — 2 UUTTA / MUUTTUNUTTA
-
-### 75/100 — STRONG — Hallintotieteet ja johtaminen, hallintotieteiden tai yhteiskuntatieteiden kandidaatti ja hallintotieteiden tai yhteiskuntatieteiden maisteri (3 v + 2 v)
-
-Lapin yliopisto
-Rovaniemi
-Yhteenveto: Hallintotieteiden ja johtamisen tutkinto-ohjelma antaa sinulle vahvan hallintotieteeseen ja liiketaloustieteeseen perustuvan tietopohjan organisaatioiden ja työyhteisöjen kehittämiseen kestävällä ja oikeudenmukaisella tavalla. Tutkinto-ohjelman opinnot ovat sisällöllisesti monipuolisia ja ainutlaatuisia. Ne tarjoavat sinulle laaja-alaista näkemystä organisaatioiden toimintaan ja kohdentuvat tulevaisuuden työelämän tarpeisiin. Kehität johtamisvalm
-Koulutustyyppi: BACHELOR + MASTER
-Laajuus: 300.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
+Työväen Akatemia
+Kauniainen
+Yhteenveto: Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston 
+Koulutustyyppi: vapaa-sivistystyo-muu
+Laajuus: 53.0 opintopistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: maksullinen: 2790.0 (lähteen summa; tarkista ehdot)
 Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Yleinen yliopistokelpoisuus, Avoimen yliopiston opinnot
+Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: UPCOMING
-Hakuaika päättyy: 2027-03-23T15:00
+Hakuaika päättyy: 2027-08-08T00:00
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS, SOCIAL
-- +20 rakentaa IT/liiketalous-taustalle
+- +40 kiinnostava aihe: SOCIAL
+- +10 vastaa yhteiskunnallista kiinnostusta
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002344>)
-
-### 70/100 — STRONG — Bachelor's Degree Programme, International Business, full-time (BBA)
-
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Are you interested in studying next to the largest energy technology cluster of Northern Europe? Together with the international students, the degree programme in International Business is the perfect way for you to gain higher education, excellent English skills and cultural experience. International marketing, foreign trade and international management will be your superpowers. As you will study in English, you will be perfectly equipped for yo
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 10500.0 (lähteen summa; tarkista ehdot) ; Information on tuition fees can be found on VAMK website at vamk.fi/en/applicant/apply/tuitionfees More information about Early Bird discount can be found from here . Tuition fees are subject to change.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ulkomainen toisen asteen tutkinto, Suomalaisen lukion oppimäärä tai ylioppilastutkinto, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-04-30T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001566>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238>)
 
 
 Lähteiden ongelmat:
@@ -17598,7 +17417,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-30
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead global IT and cybersecurity compliance testing from planning through reporting. Use ServiceNow and collaborate with stakeholders and an analyst on testing and regulation implementation. Help automate future compliance testing, including through agentic AI. The part-time fixed-term role starts in February 2027 and is based in Helsinki or Tampere. Tämä tiivistelmä on luotu tekoälyn avulla. Take ownership of 
 Hakuaika päättyy: 2027-02-21
 Lähteet: Jobly
@@ -19597,7 +19416,7 @@ Muistiinpanot:
 
 Privaon Oy
 Espoo, FI
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-30
 Yhteenveto: Tietosuojan ja tekoälyn asiantuntija Mikäli intohimonasi on tietosuojaan ja tekoälyn vaatimustenmukaisuuteen liittyvät kysymykset, tule meille auttamaan asiakkaita tietosuojassa ja tekoälyn vaatimustenmukaisuudessa ja kehittämään käytännön ratkaisuja tietosuojan ja tekoälyn nopeasti muuttuvaan maailmaan. Saat ympärillesi tietosuojaan ja tekoälyn vaatimustenmukaisuuteen erikoistuneen asiantuntijayhteisön, jossa osaamista jaetaan aktiivisesti. Meil
 Hakuaika päättyy: 2027-01-30
 Lähteet: Jobly
@@ -19657,7 +19476,7 @@ Muistiinpanot:
 
 iCare Finland Oy
 Vantaa, FI
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-30
 Yhteenveto: Icare Finland Oy is looking for an AI Developer to build Revenio’s in-house AI development. In this new specialist role, you will automate business processes, take solutions from idea to production, and help shape the tools and practices used to develop them. Key facts Office in Vantaa. Hybrid work, with 2–3 remote days per week recommended. Occasional business travel. Permanent, full-time employment. Start date by agreement, as soon as possible.
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
