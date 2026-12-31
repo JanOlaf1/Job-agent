@@ -1,44 +1,35 @@
 # JOB AGENT
 
-Haku: 2026-12-30T23:29+02:00
+Haku: 2026-12-31T15:53+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
+Sinulle on 1 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 0
-Tällä ajolla luettuja hakutuloksia: 208 | Lähetysrajan täyttäviä työpaikkoja: 84
-Vahvat: 0 | Harkitse: 0
+Uusia sopivia työpaikkoja: 1
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 84
+Vahvat: 1 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
-## KOULUTUKSET — 1 UUTTA / MUUTTUNUTTA
+### 75/100 — STRONG — Key Account Manager
 
-### 65/100 — STRONG — Poliittinen historia ja valtio-oppi 50-75 op
-
-Työväen Akatemia
-Kauniainen
-Yhteenveto: Poliittinen historia ja valtio-oppi Kiinnostaako yhteiskunnallinen vaikuttaminen, politiikka, kansainväliset suhteet tai kenties poliittinen historia? Miksi opiskella poliitista historiaa tai valtio-oppia Työväen Akatemiassa? Aloita poliittisen historian ja valtio-opin opinnot Akatemiassa ja valmentaudu pääsykokeisiin. Opiskele avoimessa väylässä vaadittavat perusopinnot sekä kieliopinnot . Vuoden aikana voit suorittaa  kahdet avoimen yliopiston 
-Koulutustyyppi: vapaa-sivistystyo-muu
-Laajuus: 53.0 opintopistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 2790.0 (lähteen summa; tarkista ehdot)
-Toteutus: HYBRID
-Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
-Haku: UPCOMING
-Hakuaika päättyy: 2027-08-08T00:00
-Lähteet: Opintopolku
+Experis
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Key Account Manager, Retail Haluatko päästä kehittämään tunnettujen kansainvälisten hiustenhoitobrändien kasvua Suomen johtavissa vähittäiskauppaketjuissa? Frameda on yksi Suomen kiinnostavimmista kauneusalan kasvuyrityksistä. Edustamme kansainvälisesti arvostettuja hiusalan brändejä, kuten KEVIN.MURPHY, K18 Hair, Living Proof, Davines ja ELEVEN Australia. Lisäksi kehitämme omia brändejämme ja niiden vientikauppaa sekä rakennamme alan ammattilais
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: SOCIAL
-- +10 vastaa yhteiskunnallista kiinnostusta
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000029238>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-manager-2826440>)
 
 
 Lähteiden ongelmat:
@@ -3773,7 +3764,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Tuet pienyritysasiakkaita sähköpostitse ja opastat verkkopalveluiden sekä tuotteiden käytössä. Ratkot perustason teknisiä ongelmia ja välität vaativammat tukipyynnöt asiantuntijoille. Tehtävässä tarvitset sujuvaa suomen ja hyvää englannin kielen taitoa sekä verkkosivujen ja sähköpostien perustuntemusta. Saat kattavan perehdytyksen ja mentorin tuen, ja työskentelet joustavasti hybridimallilla Helsingin Pasilassa
 Hakuaika päättyy: 2027-01-10
 Lähteet: Jobly
@@ -9452,7 +9443,7 @@ Muistiinpanot:
 
 iLOQ Oy
 Espoo, FI, Oulu
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Making life accessible iLOQ is an international company headquartered in Finland that offers intelligent locking systems and total access management solutions. We guarantee safe access to buildings and facilities. Our mission is to make everyday life easier with a diverse range of safe and sustainable products for individual buildings and large real estate complexes. To strengthen our operations, we are looking for a BI Engineer to join our IT & 
 Hakuaika päättyy: 2027-02-01
 Lähteet: Jobly
@@ -10115,7 +10106,7 @@ Muistiinpanot:
 
 Saarioinen
 Helsinki, FI
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Saarioinen on ikoninen perheyritys ja Suomen johtava valmisruokatalo, jolla on halu ajatella toisin. Saarioislaisuus tarkoittaa suunnannäyttäjän asennetta, tekemisen rohkeutta ja vahvaa välittämistä. Oletko sinä kukkojen sukua? Saarioisten Food Servicen myyntiä ja asiakassuhteita kehittämään tarvitsemme rohkean ja uudistushakuisen myynnin ja asiakaskohtaamisten huippuammattilaisen. Nyt Saarioisten kukko kutsuu joukkoonsa Asiakaspäällikköä Vastaam
 Hakuaika päättyy: 2027-01-11
 Lähteet: Jobly
@@ -10699,6 +10690,25 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/asiakkuuspaallikko-lvi-2825578>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Key Account Manager
+
+Experis
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Key Account Manager, Retail Haluatko päästä kehittämään tunnettujen kansainvälisten hiustenhoitobrändien kasvua Suomen johtavissa vähittäiskauppaketjuissa? Frameda on yksi Suomen kiinnostavimmista kauneusalan kasvuyrityksistä. Edustamme kansainvälisesti arvostettuja hiusalan brändejä, kuten KEVIN.MURPHY, K18 Hair, Living Proof, Davines ja ELEVEN Australia. Lisäksi kehitämme omia brändejämme ja niiden vientikauppaa sekä rakennamme alan ammattilais
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-manager-2826440>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11308,7 +11318,7 @@ Muistiinpanot:
 
 UPM
 Leuna, Saksi-Anhalt, DE, Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-23
+Julkaistu: 2026-12-30
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: UPM seeks a Business Development and Sales Manager for lignin, based in Leuna or Helsinki. The role develops customer partnerships, manages sales opportunities, and leads technical validation through commercialization. Applicants need 6–10 years of relevant commercial experience, technical knowledge of lignin and polymers, and strong English plus Finnish, German, or Chinese. Submit a CV and cover letter through
 Hakuaika päättyy: 2027-01-31
 Lähteet: Jobly
@@ -16042,7 +16052,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI, Loviisa
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Vastaat kriittisten Linux- ja Red Hat -ympäristöjen ylläpidosta, elinkaaresta ja kehittämisestä. Hyödynnät DevOps- ja automaatiotyökaluja, kuten Ansiblea, sekä konttiteknologioita. Tehtävä sijaitsee pääasiassa Loviisassa ja edellyttää läsnäoloa toimistolla vähintään pari päivää viikossa. Tehtävässä tarvitaan vahvaa Linux-osaamista, sujuvaa suomen taitoa ja valmiutta turvallisuusselvitykseen. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-08
 Lähteet: Jobly
@@ -16381,6 +16391,42 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, AWS, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/secops-engineer-2825967>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Security Analyst, Wärtsilä, Helsinki, Vaasa or Turku
+
+Academic Work
+Helsinki, Uusimaa, FI, Vaasa, Turku
+Julkaistu: 2026-12-31
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Wärtsilä is hiring a permanent Security Analyst in Helsinki, Vaasa or Turku. You will detect, investigate and respond to cybersecurity incidents, including taking technical steps to limit damage. Most of your time will focus on incident response, with the remainder spent improving security operations. Candidates need hands-on security experience, strong communication skills and fluent English; security clearanc
+Hakuaika päättyy: 2027-01-28
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/security-analyst-wartsila-helsinki-vaasa-or-turku-2826439>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 50/100 — REVIEW — Security Analyst, Wärtsilä, Helsinki, Vaasa or Turku
+
+Wärtsilä Oyj Abp
+Helsinki, Vaasa or Turku
+Yhteenveto: About the role As a Security Analyst, you will be part of Wärtsilä's Security Operations Center (SOC), working hands-on with cybersecurity incidents and threats. Your main responsibility will be to detect, investigate and respond to security incidents, as well as prevent further damage by carrying out the necessary technical response actions. You will work closely with internal colleagues and external security service providers in an internationa
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +5 teknologia: IT-palvelujen ymmärrys
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/security-analyst-wartsila-helsinki-vaasa-or-turku/8YA2D7>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -17318,7 +17364,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Own and maintain enterprise Microsoft 365 and Power Platform environments. Implement governance, lifecycle policies, automation, and security controls. Bring hands-on M365, Power Platform, and Azure experience, plus fluent English. Work on-site in Espoo a few days weekly and complete standard security clearance. Tämä tiivistelmä on luotu tekoälyn avulla. Are you ready to put your deep Microsoft 365 and Power Pl
 Hakuaika päättyy: 2027-02-06
 Lähteet: Jobly
@@ -19054,6 +19100,86 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, Power BI, SQL; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/data-ai-developer-2818200>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Software Developer for energy sector, Espoo
+
+Academic Work
+Helsinki, Uusimaa, FI, Espoo
+Julkaistu: 2026-12-31
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Develop full-stack applications, backend services, APIs, and integrations supporting business operations. Maintain secure cloud environments and automated deployment pipelines, using AI-assisted development tools. Applicants need backend experience, Node.js and/or TypeScript skills, cloud and CI/CD knowledge, and fluent English. A relevant university degree is required, and candidates must pass a security clear
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: java, python, typescript, react
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Azure, AWS, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/software-developer-energy-sector-espoo-2826510>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Ohjelmistokehittäjä energiasektorille, Espoo
+
+Academic Work
+Helsinki, Uusimaa, FI, Espoo
+Julkaistu: 2026-12-31
+Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Kehität ja ylläpidät energiasektorin verkkosovelluksia, taustapalveluita ja järjestelmäintegraatioita kansainvälisessä tiimissä. Vastaat ratkaisujen toimintavarmuudesta, skaalautuvuudesta ja tietoturvasta sekä kehität pilviympäristöjä ja CI/CD-putkia. Tehtävässä edellytetään backend-kehityskokemusta, Node.js- ja/tai TypeScript-osaamista sekä pilvi- ja integraatiotuntemusta. Hakijalta vaaditaan korkeakoulututkin
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: typescript, react
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Azure, AWS, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ohjelmistokehittaja-energiasektorille-espoo-2826511>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Ohjelmistokehittäjä energiasektorille, Espoo
+
+Organisaatio tuntematon
+Espoo
+Yhteenveto: Tehtävänkuvaus Tässä roolissa olet keskeisessä osassa suunnittelemassa, kehittämässä ja ylläpitämässä sovelluksia sekä järjestelmäintegraatioita, jotka tukevat suoraan yrityksen päivittäistä toimintaa ja suunnittelua. Pääset heti kiinni käytännön tekemiseen aloittaen konkreettisista kehitystehtävistä ja roolisi painopiste mukautuu projektien ja vahvuuksiesi mukaan. Työskentelet osana kansainvälistä tiimiä, ja teet tiivistä yhteistyötä tuoteasiant
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: react
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Azure, AWS, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/ohjelmistokehittaja-energiasektorille-espoo/39SAY1>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 40/100 — REVIEW — Software Developer for energy sector, Espoo
+
+Organisaatio tuntematon
+Espoo
+Yhteenveto: About the role In this role, you will play a central part in designing, building, and maintaining reliable full-stack applications and system integrations that directly support business operations and planning. You will dive straight into hands-on work starting with concrete development tasks, and the focus of your role will adapt according to projects and your strengths. Working as part of an international team, you will collaborate closely with
+Lähteet: Academic Work
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT
+- +5 kokemus: opinnot ja projektit, ei pitkää kehittäjäuraa
+- +10 teknologia: java, python, typescript, react
+- +10 Uusimaa
+- -15 ohjelmistotyön junior-sopivuus ei ole vahvistettu
+- ? ilmoituksessa mainitaan Azure, AWS, SQL; osaamista ei ole vahvistettu profiilissa
+
+[Avaa ilmoitus](<https://www.academicwork.fi/avoimet-tyopaikat/j/software-developer-for-energy-sector-espoo/XPFCPS>)
 Tila: UUSI
 Muistiinpanot: 
 

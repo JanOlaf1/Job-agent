@@ -1,0 +1,121 @@
+{
+  "new_jobs": [
+    {
+      "job_id": "7fb7c7017bc257d5c6",
+      "first_seen": "2026-12-31",
+      "status": "UUSI",
+      "applied_date": "",
+      "notes": "",
+      "notification_status": "pending",
+      "urls": "https://www.jobly.fi/tyopaikka/key-account-manager-2826440",
+      "sources": "Jobly",
+      "source_ids": "",
+      "title": "Key Account Manager",
+      "company": "Experis",
+      "location": "Helsinki, Uusimaa, FI",
+      "category": "MYYNTI",
+      "score": 75,
+      "classification": "STRONG",
+      "score_reasons": "+30 roolisopivuus: MYYNTI ; +20 kokemus: asiakas-/IT-palvelutausta ; +15 kaupallinen työ: myynti ja asiakkuudet ; +10 Uusimaa",
+      "summary": "Key Account Manager, Retail Haluatko päästä kehittämään tunnettujen kansainvälisten hiustenhoitobrändien kasvua Suomen johtavissa vähittäiskauppaketjuissa? Frameda on yksi Suomen kiinnostavimmista kauneusalan kasvuyrityksistä. Edustamme kansainvälisesti arvostettuja hiusalan brändejä, kuten KEVIN.MURPHY, K18 Hair, Living Proof, Davines ja ELEVEN Australia. Lisäksi kehitämme omia brändejämme ja niiden vientikauppaa sekä rakennamme alan ammattilais",
+      "source_url": "https://www.jobly.fi/tyopaikka/key-account-manager-2826440",
+      "canonical_url": "https://www.jobly.fi/tyopaikka/key-account-manager-2826440",
+      "link_status": "VERIFIED_GET",
+      "date_posted": "2026-12-31",
+      "deadline": "2027-03-01",
+      "last_seen": "2026-12-31"
+    }
+  ],
+  "new_count": 8,
+  "existing_count": 201,
+  "rejected_count": 1,
+  "strong_count": 1,
+  "review_count": 0,
+  "new_studies": [],
+  "run_time": "2026-12-31T15:53+02:00",
+  "status": "DEGRADED",
+  "sources": {
+    "Duunitori": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt HTTP 403",
+      "errors": [
+        "robots.txt HTTP 403"
+      ],
+      "status": "BLOCKED"
+    },
+    "LinkedIn": {
+      "ok": 0,
+      "failed": 0,
+      "blocked": 1,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "robots.txt disallows automated access",
+      "errors": [
+        "robots.txt disallows automated access"
+      ],
+      "status": "BLOCKED"
+    },
+    "Jobly": {
+      "ok": 10,
+      "failed": 2,
+      "blocked": 0,
+      "raw_jobs": 200,
+      "detail_failed": 0,
+      "detail_ok": 199,
+      "last_error": "Jobly: page limit reached (5); some results remain unread",
+      "errors": [
+        "Jobly: page limit reached (5); some results remain unread"
+      ],
+      "status": "PARTIAL"
+    },
+    "Academic Work": {
+      "ok": 1,
+      "failed": 0,
+      "blocked": 0,
+      "raw_jobs": 10,
+      "detail_failed": 0,
+      "detail_ok": 10,
+      "last_error": "",
+      "status": "HEALTHY"
+    },
+    "Laura": {
+      "ok": 0,
+      "failed": 4,
+      "blocked": 0,
+      "raw_jobs": 0,
+      "detail_failed": 0,
+      "detail_ok": 0,
+      "last_error": "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi",
+      "errors": [
+        "500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi"
+      ],
+      "status": "FAILED"
+    },
+    "Opintopolku": {
+      "status": "PARTIAL",
+      "ok": 46,
+      "raw_jobs": 1434,
+      "detail_ok": 99,
+      "failed": 1345,
+      "last_error": "Detail limit reached; some eligibility/deadlines remain unknown"
+    }
+  },
+  "raw_count": 210,
+  "normalized_count": 209,
+  "deduplicated_count": 209,
+  "min_relevance_score": 60,
+  "observations": [
+    "Azure mainittiin 10 tämän haun relevantissa ilmoituksessa.",
+    "Python mainittiin 7 tämän haun relevantissa ilmoituksessa.",
+    "Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa."
+  ],
+  "relevant_count": 84,
+  "email_status": "pending",
+  "message_id": "<7152ca0d1ee142a6852c9154559debcf@job-agent.local>"
+}

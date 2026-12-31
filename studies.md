@@ -4960,7 +4960,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001553>)
 
-### 85/100 — STRONG — Juomien myynti ja tarjoilu, jatkuva haku (voimaantulo 1.8.2026)
+### 85/100 — STRONG — Juomien myynti ja tarjoilu, jatkuva haku
 
 Koulutuskeskus Salpaus
 Lahti
@@ -10370,7 +10370,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000009705>)
 
-### 70/100 — STRONG — Juomien myynti ja tarjoilu, oppisopimus (voimaantulo 1.8.2026)
+### 70/100 — STRONG — Juomien myynti ja tarjoilu, oppisopimus
 
 Koulutuskeskus Salpaus
 Lahti
@@ -10807,30 +10807,6 @@ Miksi / huomioitavaa:
 - ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000038104>)
-
-### 70/100 — STRONG — Tieto- ja viestintätekniikan perustutkinto - OPPISOPIMUS 2027
-
-Ammattiopisto Tavastia
-Hämeenlinna
-Yhteenveto: Tieto- ja viestintätekniikan perustutkinnossa voit suuntautua joko IT-tukihenkilöksi tai tietoverkkoasentajaksi. IT-tukihenkilö Koulutuksessa perehdytään tieto- ja viestintätekniikan perustehtäviin, kuten sovellusohjelmiin, tietoturvaan, järjestelmien käyttöönottoon ja asiakaspalveluun. Tukihenkilö antaa tietoteknistä apua tietokoneiden tai IT-palveluiden käyttäjille erilaisissa teknisissä ongelmissa asiakkaan tiloissa tai etäyhteyden välityksell
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: Maksuton ; Koulutus on maksutonta. Muille kuin oppivelvollisille kustannuksia tulee oppimateriaaleista, kuten oppikirjoista ja työvälineistä.
-Toteutus: UNKNOWN
-Hakukelpoisuus: TARKISTA: Peruskoulu
-Haku: OPEN
-Hakuaika päättyy: 2026-12-31T00:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036127>)
 
 ### 70/100 — STRONG — Bachelor of Engineering, Smart Automation, daytime studies
 
@@ -15592,6 +15568,29 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000042743>)
 
+### 60/100 — REVIEW — Tieto- ja viestintätekniikan perustutkinto - OPPISOPIMUS 2027
+
+Ammattiopisto Tavastia
+Hämeenlinna
+Yhteenveto: Tieto- ja viestintätekniikan perustutkinnossa voit suuntautua joko IT-tukihenkilöksi tai tietoverkkoasentajaksi. IT-tukihenkilö Koulutuksessa perehdytään tieto- ja viestintätekniikan perustehtäviin, kuten sovellusohjelmiin, tietoturvaan, järjestelmien käyttöönottoon ja asiakaspalveluun. Tukihenkilö antaa tietoteknistä apua tietokoneiden tai IT-palveluiden käyttäjille erilaisissa teknisissä ongelmissa asiakkaan tiloissa tai etäyhteyden välityksell
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
+Hinta: Maksuton ; Koulutus on maksutonta. Muille kuin oppivelvollisille kustannuksia tulee oppimateriaaleista, kuten oppikirjoista ja työvälineistä.
+Toteutus: UNKNOWN
+Hakukelpoisuus: TARKISTA: Peruskoulu
+Haku: UPCOMING
+Hakuaika päättyy: 2027-12-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+- ? etätoteutus tuntematon; paikkakunta ei estä opiskeluvaihtoehtoa
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036127>)
+
 ### 60/100 — REVIEW — Tieto- ja viestintätekniikan perustutkinto, Pori (yhteishaku)
 
 WinNova
@@ -19655,7 +19654,7 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000007892>)
 
-### 55/100 — REVIEW — Yrittäjyyden ammattitutkinto
+### 55/100 — REVIEW — Yrittäjyyden ammattitutkinto, jatkuva haku
 
 Keuda
 Järvenpää
