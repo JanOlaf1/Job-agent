@@ -19658,11 +19658,11 @@ Miksi / huomioitavaa:
 
 Keuda
 Järvenpää
-Yhteenveto: Koulutukseen hakeutuminen tapahtuu Keuda.fi-sivuston kautta Lisätietoja koulutuksesta sekä hakulomakkeen löydät koulutuksen nettisivulta. Suoran linkin koulutuksen sivulle löydät tämän sivun alareunassa olevasta Koulutuksen yhteyshenkilöt -kohdasta. Haluatko varmuutta ja osaamista – sitä kautta menestystä? Yrittäjyyden ammattitutkinto vahvistaa merkittävästi yrittäjyysosaamista, olet sitten toimiva yrittäjä tai yrittäjyyttä harkitseva. Opinnoista
+Yhteenveto: Haluatko varmuutta ja osaamista – sitä kautta menestystä? Yrittäjyyden ammattitutkinto vahvistaa merkittävästi yrittäjyysosaamista, olet sitten toimiva yrittäjä tai yrittäjyyttä harkitseva. Opinnoista saat vahvan pohjan, jonka päälle voit perustaa oman yrityksen tai pystyt kehittämään omaa yritystäsi. Keskeistä opinnoissa on se, että kaikki tekeminen keskittyy oman osaamisesi ja yrityksesi kehittämiseen ja menestyksen varmistamiseen. Opintojesi a
 Koulutustyyppi: VOCATIONAL
 Laajuus: 150 osaamispistettä
 Ajankohta: UNKNOWN — tarkista koulutuksen sivulta
-Hinta: maksullinen: 400.0 (lähteen summa; tarkista ehdot) ; Oppisopimuksena ja koulutussopimuksena koulutus on maksuton. Ilman oppi- tai koulutussopimusta koko tutkinnon opiskelumaksu on 400 euroa. Tutkinnon osan opiskelumaksu on 150 euroa tutkinnon osaa kohden. Opiskelumaksu laskutetaan pääsääntöisesti yhdessä erässä opintojen alettua.
+Hinta: maksullinen: 400.0 (lähteen summa; tarkista ehdot) ; lukuvuosimaksu: 7200.0 (lähteen summa; tarkista ehdot) ; Oppisopimuksena ja koulutussopimuksena koulutus on maksuton. Ilman oppi- tai koulutussopimusta koko tutkinnon opiskelumaksu on 400 euroa. Tutkinnon osan opiskelumaksu on 150 euroa tutkinnon osaa kohden. Opiskelumaksu laskutetaan pääsääntöisesti yhdessä erässä opintojen alettua. Jos olet EU- ja ETA-a
 Toteutus: HYBRID
 Hakukelpoisuus: UNKNOWN — tarkista esitiedot ja hakukelpoisuus
 Haku: CLOSED

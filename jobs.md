@@ -1,26 +1,45 @@
 # JOB AGENT
 
-Haku: 2026-12-31T15:53+02:00
+Haku: 2026-12-31T23:37+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 1 uutta sopivaa työpaikkaa.
+Sinulle on 2 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 1
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 84
-Vahvat: 1 | Harkitse: 0
+Uusia sopivia työpaikkoja: 2
+Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 83
+Vahvat: 2 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 75/100 — STRONG — Key Account Manager
+### 90/100 — STRONG — Kokenut myyjä, rakennusalan henkilöstövuokraus
 
-Experis
+Stafko Henkilöstöpalvelut Oy
 Helsinki, Uusimaa, FI
 Julkaistu: 2026-12-31
-Yhteenveto: Key Account Manager, Retail Haluatko päästä kehittämään tunnettujen kansainvälisten hiustenhoitobrändien kasvua Suomen johtavissa vähittäiskauppaketjuissa? Frameda on yksi Suomen kiinnostavimmista kauneusalan kasvuyrityksistä. Edustamme kansainvälisesti arvostettuja hiusalan brändejä, kuten KEVIN.MURPHY, K18 Hair, Living Proof, Davines ja ELEVEN Australia. Lisäksi kehitämme omia brändejämme ja niiden vientikauppaa sekä rakennamme alan ammattilais
-Hakuaika päättyy: 2027-03-01
+Yhteenveto: Kokenut myyjä, rakennusalan henkilöstövuokraus – Stafko Henkilöstöpalvelut Oy Oletko kokenut henkilöstövuokrauksen ammattilainen ja kaipaat uusia haasteita? Stafko on kasvava rakennusalan henkilöstövuokraaja. Meillä päätökset syntyvät nopeasti, asiakkaita palvellaan henkilökohtaisesti ja koko tiimi työskentelee yhdessä tavoitteiden eteen. Etsimme kokenutta myyjää, joka tuntee jo alan ja haluaa tehdä työtä yrityksessä, jossa oma panos näkyy heti. 
+Hakuaika päättyy: 2027-01-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokenut-myyja-rakennusalan-henkilostovuokraus-2826638>)
+
+### 75/100 — STRONG — Myyntiedustaja, rakennusala ja kiinnitystekniikka – Helsingin talousalue (3 paikkaa)
+
+Spitec Oy
+Helsinki, Uusimaa, FI, Espoo, Vantaa, Kauniainen, Porvoo, Järvenpää, Kerava
+Julkaistu: 2026-12-31
+Yhteenveto: Spitec Oy vahvistaa myyntiorganisaatiotaan ja etsii kolmea aktiivista, tavoitteellista ja innostunutta myyntiedustajaa Helsingin talousalueelle. Tunnetko rakennusalan toimintaympäristön? Onko sinulla luontaista myyntihenkisyyttä, kaupallista ajattelutapaa ja rohkeutta lähestyä uusia asiakkaita? Nautitko onnistuneista kaupoista ja pitkäaikaisten asiakassuhteiden rakentamisesta? Meillä Spitecillä pääset tekemään itsenäistä, monipuolista ja tavoitte
+Hakuaika päättyy: 2027-01-31
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -29,7 +48,7 @@ Miksi / huomioitavaa:
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-manager-2826440>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-rakennusala-ja-kiinnitystekniikka-helsingin-talousalue-3-paikkaa-2826459>)
 
 
 Lähteiden ongelmat:
@@ -296,7 +315,7 @@ Muistiinpanot:
 
 Academic Work
 Jyväskylä, FI, Vantaa
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Data & AI -konsulttina toteutat itsenäisesti analytiikkaratkaisuja (Power BI, Qlik, Microsoft Fabric, Databricks, Azure) tarvemäärittelystä julkaisuun asti. Työhön kuuluu tietovarastojen ja tietomallien suunnittelu, BI-sovellusten rakentaminen, datan laadun varmistus sekä tekoälyagenttien (esim. Claude) hyödyntäminen kehitysprosessissa. Tehtävään vaaditaan kokemusta vähintään yhdestä alustasta (Microsoft Fabric
 Hakuaika päättyy: 2027-01-04
 Lähteet: Jobly
@@ -3902,6 +3921,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/avoin-haku-kesatoihin-operaattorialan-myyntitehtaviin-hyvinkaa-2825675>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Kokenut myyjä, rakennusalan henkilöstövuokraus
+
+Stafko Henkilöstöpalvelut Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Kokenut myyjä, rakennusalan henkilöstövuokraus – Stafko Henkilöstöpalvelut Oy Oletko kokenut henkilöstövuokrauksen ammattilainen ja kaipaat uusia haasteita? Stafko on kasvava rakennusalan henkilöstövuokraaja. Meillä päätökset syntyvät nopeasti, asiakkaita palvellaan henkilökohtaisesti ja koko tiimi työskentelee yhdessä tavoitteiden eteen. Etsimme kokenutta myyjää, joka tuntee jo alan ja haluaa tehdä työtä yrityksessä, jossa oma panos näkyy heti. 
+Hakuaika päättyy: 2027-01-13
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokenut-myyja-rakennusalan-henkilostovuokraus-2826638>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -10144,7 +10184,7 @@ Muistiinpanot:
 
 CSC - Tieteen tietotekniikan keskus Oy
 Espoo, FI
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Advise on AI and data risk assessments, compliance, and complex customer cases. Develop AI governance guidance, knowledge resources, and training with expert teams. Collaborate with European and national stakeholders on trustworthy and sustainable AI. Bring expertise in AI regulation, such as the EU AI Act and GDPR, and strong communication skills. Tämä tiivistelmä on luotu tekoälyn avulla. Are you interested i
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -10164,7 +10204,7 @@ Muistiinpanot:
 
 Eltel
 Vantaa, FI, Espoo, Tampere, Uusimaa, Pirkanmaa
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Ratkaisumyyntipäällikkö kasvattaa Eltelin sähköautojen latausratkaisujen ja energiavarastojen liiketoimintaa. Vastaat uusien B2B-asiakkaiden hankinnasta, teknisten ratkaisujen myynnistä ja sopimusneuvotteluista. Tehtävä edellyttää B2B-ratkaisumyynnin ja uusasiakashankinnan kokemusta sekä sujuvaa suomen ja englannin taitoa. Työ sijaitsee Vantaalla, Espoossa tai Tampereella, ja palkka huomioi osaamisesi sekä myyn
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -10709,6 +10749,25 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/key-account-manager-2826440>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Myyntiedustaja, rakennusala ja kiinnitystekniikka – Helsingin talousalue (3 paikkaa)
+
+Spitec Oy
+Helsinki, Uusimaa, FI, Espoo, Vantaa, Kauniainen, Porvoo, Järvenpää, Kerava
+Julkaistu: 2026-12-31
+Yhteenveto: Spitec Oy vahvistaa myyntiorganisaatiotaan ja etsii kolmea aktiivista, tavoitteellista ja innostunutta myyntiedustajaa Helsingin talousalueelle. Tunnetko rakennusalan toimintaympäristön? Onko sinulla luontaista myyntihenkisyyttä, kaupallista ajattelutapaa ja rohkeutta lähestyä uusia asiakkaita? Nautitko onnistuneista kaupoista ja pitkäaikaisten asiakassuhteiden rakentamisesta? Meillä Spitecillä pääset tekemään itsenäistä, monipuolista ja tavoitte
+Hakuaika päättyy: 2027-01-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-rakennusala-ja-kiinnitystekniikka-helsingin-talousalue-3-paikkaa-2826459>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -16186,7 +16245,7 @@ Muistiinpanot:
 
 Nice-business Consulting Oy (Nico)
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-24
+Julkaistu: 2026-12-31
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Nico kartoittaa kokeneita Siebel CRM -asiantuntijoita mahdolliseen asiakastoimeksiantoon keväällä 2027. Tehtävässä ylläpidetään, kehitetään ja integroidaan Oracle Siebel CRM -järjestelmiä. Toivomme kokemusta esimerkiksi Siebel Toolsista, Workflow’sta, eScriptistä, integraatioista sekä Oracle-tietokannoista ja SQL:stä. Toimeksiannon työkuorma, kesto ja työskentelymalli tarkentuvat tammikuussa 2027, ja työ onnist
 Hakuaika päättyy: 2027-02-15
 Lähteet: Jobly
@@ -17477,6 +17536,26 @@ Miksi / huomioitavaa:
 - -30 senioriteetti ylittää nykyisen taustan
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/compliance-assurance-lead-helsinki-tampere-2823583>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 45/100 — REVIEW — Contract Sales Manager & Team Lead
+
+Be happy Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Oletko kokenut B2B-myyjä, joka haluaa kasvattaa liiketoimintaa ja ottaa seuraavan askeleen urallaan kohti myynnin johtamista? Familon Professional / Wendre Finland Oy etsii Helsinkiin tavoitteellista ja kaupallisesti vahvaa Contract Sales Manager & Team Leadia vastaamaan projektimyynnin kasvusta, asiakkuuksien kehittämisestä ja nelihenkisen myyntitiimin johtamisesta. Familon on yksi Suomen johtavista majoitusalan sänkyjen ja vuodevaatteiden toimi
+Hakuaika päättyy: 2027-01-18
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/contract-sales-manager-team-lead-2826531>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -20953,6 +21032,86 @@ Miksi / huomioitavaa:
 - -20 pyytää vähintään 8 vuotta kokemusta
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/ai-lead-fico-2824843>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä pääkaupunkiseudulle (Hunting)
+
+Telia Finland Oyj
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Etsitkö työtä, jossa pääset kohtaamaan ihmisiä, kehittämään myyntitaitojasi ja vaikuttamaan omaan ansiotasoosi? Haluatko osaksi energistä tiimiä ja vaihtelevia työpäiviä? Jos vastasit kyllä, saatat olla etsimämme henkilö! Etsimme uusia talentteja pääkaupunkiseudun myyntitiimiin. Millaista työ on käytännössä? Työssä kohtaat sekä uusia että nykyisiä asiakkaita erilaisissa ympäristöissä. Päiväsi voivat koostua esimerkiksi: Myynnistä kauppakeskuksiss
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-paakaupunkiseudulle-hunting-2826656>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä pääkaupunkiseudulle
+
+Telia Finland Oyj
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Etsitkö työtä, jossa voit ansaita hyvin, kehittää osaamistasi monipuolisten tehtävien parissa ja olla osa mahtavaa työyhteisöä? Tervetuloa meille, jos vastasit kyllä! Etsimme uusia talentteja pääkaupunkiseudun myyntitiimiin osaksi laajenevaa toimintaamme. Mitä voit odottaa? Meillä työskentelet osana joukkuetta, jossa jokaisen panos on tärkeä yhteisen menestyksen eteen. Voit olla aidosti oma itsesi, loistaa henkilökohtaisten vahvuuksiesi kautta ja
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-paakaupunkiseudulle-2826654>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Akkuvarastojen myyjä, Uusimaa
+
+Prolific Oy
+Helsinki, Uusimaa, FI, Vantaa, Espoo
+Julkaistu: 2026-12-31
+Yhteenveto: Prolific Oy toimittaa akkuvarastoja teollisuudelle, kunnille ja kiinteistöille avaimet käteen. Haemme akuille myös rahoittajan, joten asiakas ei maksa investointia itse. Tehtäväsi Etsit Uudeltamaalta, myös Helsingistä, Espoosta ja Vantaalta, kohteita, joissa on vahva sähköliittymä, kuten tehtaita, logistiikkakeskuksia ja suuria kiinteistöjä. Otat yhteyttä päättäjiin ja esittelet ratkaisun. Hankit esiselvitykseen tarvittavat tiedot. Sen jälkeen Pr
+Hakuaika päättyy: 2027-01-31
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/akkuvarastojen-myyja-uusimaa-2826568>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Myyjä, kesätyö, 10h/vko, JYSK Järvenpää
+
+JYSK OY
+Järvenpää, FI
+Julkaistu: 2026-12-31
+Yhteenveto: Kesätyö JYSKissä – tule myymään ja tee tulosta Haluatko kesän, jossa tapahtuu? Oletko valmis antamaan kaikkesi myynnin eteen? Sytytkö tavoitteista, kilpailusta ja siitä, kun teet isot kaupat? Työ, jossa päivät eivät ole koskaan samanlaisia ja jossa sinä olet osa voittavaa tiimiä? Jos vastasit kaikkiin kyllä, olet valmiina tarttumaan haasteisiin, ja olet jo 18 vuotta täyttänyt tämä voi olla juuri sinun paikkasi. Meille JYSKiläisille kesätyö on use
+Hakuaika päättyy: 2027-03-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-kesatyo-10h-vko-jysk-jarvenpaa-2826520>)
 Tila: UUSI
 Muistiinpanot: 
 
