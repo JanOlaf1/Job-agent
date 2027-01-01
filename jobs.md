@@ -1,26 +1,26 @@
 # JOB AGENT
 
-Haku: 2026-12-31T23:37+02:00
+Haku: 2027-01-01T16:24+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 2 uutta sopivaa työpaikkaa.
+Sinulle on 3 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 2
-Tällä ajolla luettuja hakutuloksia: 209 | Lähetysrajan täyttäviä työpaikkoja: 83
-Vahvat: 2 | Harkitse: 0
+Uusia sopivia työpaikkoja: 3
+Tällä ajolla luettuja hakutuloksia: 210 | Lähetysrajan täyttäviä työpaikkoja: 81
+Vahvat: 3 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Kokenut myyjä, rakennusalan henkilöstövuokraus
+### 90/100 — STRONG — Marketing Specialist, digital sales & events
 
-Stafko Henkilöstöpalvelut Oy
+Terveystalo
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-31
-Yhteenveto: Kokenut myyjä, rakennusalan henkilöstövuokraus – Stafko Henkilöstöpalvelut Oy Oletko kokenut henkilöstövuokrauksen ammattilainen ja kaipaat uusia haasteita? Stafko on kasvava rakennusalan henkilöstövuokraaja. Meillä päätökset syntyvät nopeasti, asiakkaita palvellaan henkilökohtaisesti ja koko tiimi työskentelee yhdessä tavoitteiden eteen. Etsimme kokenutta myyjää, joka tuntee jo alan ja haluaa tehdä työtä yrityksessä, jossa oma panos näkyy heti. 
-Hakuaika päättyy: 2027-01-13
+Julkaistu: 2026-12-30
+Yhteenveto: Kiinnostaako työnantajabrändäys ja rekrytointimarkkinointi suurimmassa yksityisessä terveyspalvelualan yrityksessä? Innostutko mainonnanhallinnasta, sisältöjen tuottamisesta ja tapahtumien suunnittelusta ja toteuttamisesta? Jos vastasit kyllä, tämä tehtävä on sinua varten! Etsimme nyt ammattilaismarkkinoinnin tiimiimme innokasta ja kehitysorientoitunutta markkinoinnin asiantuntijaa perhevapaan sijaisuuteen 30.9.2027 saakka. Mitä tehtävä pitää sis
+Hakuaika päättyy: 2027-02-20
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -31,24 +31,187 @@ Miksi / huomioitavaa:
 - +10 teknologian ja asiakastyön yhdistelmä
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/kokenut-myyja-rakennusalan-henkilostovuokraus-2826638>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/marketing-specialist-digital-sales-events-2822786>)
 
-### 75/100 — STRONG — Myyntiedustaja, rakennusala ja kiinnitystekniikka – Helsingin talousalue (3 paikkaa)
+### 80/100 — STRONG — Sales Trainee
 
-Spitec Oy
-Helsinki, Uusimaa, FI, Espoo, Vantaa, Kauniainen, Porvoo, Järvenpää, Kerava
-Julkaistu: 2026-12-31
-Yhteenveto: Spitec Oy vahvistaa myyntiorganisaatiotaan ja etsii kolmea aktiivista, tavoitteellista ja innostunutta myyntiedustajaa Helsingin talousalueelle. Tunnetko rakennusalan toimintaympäristön? Onko sinulla luontaista myyntihenkisyyttä, kaupallista ajattelutapaa ja rohkeutta lähestyä uusia asiakkaita? Nautitko onnistuneista kaupoista ja pitkäaikaisten asiakassuhteiden rakentamisesta? Meillä Spitecillä pääset tekemään itsenäistä, monipuolista ja tavoitte
-Hakuaika päättyy: 2027-01-31
+Lokki Henkilöstöpalvelut Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2027-01-01
+Yhteenveto: Etsimme myyntitaitoista Sales Traineeta Helsingin tiimiimme vahvistukseksi! Haluatko yhdistää myynnin, rekrytoinnin ja asiakastyön merkitykselliseksi uraksi? Nyt sinulla on erinomainen mahdollisuus liittyä Lokki Henkilöstöpalveluiden tiimiin. Työ pitää sisällään seuraavia avustavia tehtäviä: * Asiakassuhteiden luomista, kehittämistä ja ylläpitämistä aktiivisesti. * Henkilöstöpalveluiden myyntiä ja asiakkuuksien kehittämistä. * Rekrytointiprosessi
+Hakuaika päättyy: 2027-02-01
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
 - +30 roolisopivuus: MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
 - +10 Uusimaa
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-rakennusala-ja-kiinnitystekniikka-helsingin-talousalue-3-paikkaa-2826459>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-trainee-2826148>)
+
+### 75/100 — STRONG — Sales Support & Inside Sales, Coatings & Construction – IMCD
+
+ Operaria Headhunting & Recruiting
+Espoo, FI, Helsinki, Uusimaa, Vantaa
+Julkaistu: 2027-01-01
+Yhteenveto: Sales Support & Inside Sales – Coatings & Construction Haluatko työskennellä kansainvälisessä organisaatiossa, jossa asiakassuhteet, kaupallinen ajattelu ja hyvä palvelu kulkevat käsi kädessä? Viihdytkö monipuolisessa tehtävässä, jossa yhdistyvät tilaushallinta, asiakaspalvelu ja myynnin tuki? Tehtävästä Etsimme motivoitunutta ja kaupallisesti suuntautunutta ammattilaista vastaamaan asiakaspalvelusta ja tilaushallinnasta Suomen Coatings & Constru
+Hakuaika päättyy: 2027-03-02
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-support-inside-sales-coatings-construction-imcd-2825683>)
+
+## KOULUTUKSET — 6 UUTTA / MUUTTUNUTTA
+
+### 100/100 — STRONG — Tradenomi (ylempi AMK), Insinööri (ylempi AMK), Artenomi (ylempi AMK), Luonnonvara-ala (ylempi AMK), Sosiaali- ja terveysala (ylempi AMK), Yrittäjyyden ja yritystoiminnan kehittäminen, verkko-opinnot
+
+Hämeen ammattikorkeakoulu
+Hämeenlinna
+Yhteenveto: Kehitä ja kasvata yritystoimintaa – kaupallista ideasi ja osaamisesi HAMKin Yrittäjyyden ja yritystoiminnan kehittämisen YAMK-koulutus on suunnattu sinulle, joka haluat kehittää omaa tai organisaatiosi liiketoimintaa ja kasvaa strategiseksi, vastuulliseksi johtajaksi. Opinnoissa yhdistyvät yrittäjämäinen ajattelu, palvelumuotoilu, kaupallistaminen ja liiketoiminnan johtaminen. Opit tunnistamaan uusia liiketoimintamahdollisuuksia, rakentamaan kann
+Koulutustyyppi: MASTER / YAMK
+Laajuus: 90.0 opintopistettä
+Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: ONLINE
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035681>)
+
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin ja joustavammin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokanna
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: Maksuton
+Toteutus: HYBRID
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005381>)
+
+### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, verkkototeutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Tämän voi tehdä paremmin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokannat, pilvipalvelut
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027
+Hinta: Maksuton
+Toteutus: ONLINE / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000023848>)
+
+### 85/100 — STRONG — Merkonomi, liiketoiminnan perustutkinto, jatkuva haku
+
+Turun ammatti-instituutti
+Turku
+Yhteenveto: Liiketoiminnan perustutkinto antaa monipuoliset valmiudet toimia yrityksen asiakaspalvelu-, myynti-, taloushallinto- tai toimistotehtävissä. Saat myös valmiuksia yrittäjyyteen.
+Koulutustyyppi: VOCATIONAL
+Laajuus: 180 osaamispistettä
+Ajankohta: Kevät 2027 ; Syksy 2026 ; Henkilökohtaisen suunnitelman mukaan
+Hinta: lukuvuosimaksu: 9900.0 (lähteen summa; tarkista ehdot) ; Opetus on maksutonta, mutta kuluja voi tulla esim. oppimateriaalin hankinnoista. Lukuvuosimaksut EU/ETA-​maiden ulkopuolelta tuleville 1.8.2026 alkaen Jos aloitat opiskelun 1.8.2026 tai sen jälkeen ja olet EU- tai ETA-alueen sekä Sveitsin ulkopuolisen maan eli kolmannen maan kansalainen , sinulta vo
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2027-01-24T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036965>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, International Business, päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja suuntaa kohti kansainvälistä liiketaloutta! Bachelor of Business Administration, International Business (BBA) -tutkinto-ohjelmasta valmistuu monitaitoisia liiketalouden osaajia, joiden osaaminen painottuu kansainväliseen kauppaan ja myyntiin. BBA-ohjelmasta valmistuneet ovat tärkeä voimavara erikokoisten yritysten kansainvälistymisessä. Tutkinto-ohjelmasta valmistuneet työskentelevät tuonnin ja viennin, markkinoinnin, kans
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001404>)
+
+### 70/100 — STRONG — Bachelor of Engineering, Information Technology (Internet of Things), päivätoteutus
+
+Savonia-ammattikorkeakoulu
+Kuopio
+Yhteenveto: Opiskele englanniksi ja kouluttaudu kansainväliseksi Internet of Things -osaajaksi! Bachelor of Engineering, Information Technology (Internet of Things) -tutkinto-ohjelmasta valmistuu esineiden internetiin erikoistuneita IT-osaajia. Tutkinto-ohjelmasta valmistunut insinööri hallitsee esineiden internetin, Big Datan ja tekoälyn parissa työskentelyn – erityisesti digitaalisten terveyspalveluiden ja teollisen internetin alueella. Opiskelija oppii my
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Kevät 2027 ; Syksy 2027
+Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Haku: OPEN
+Hakuaika päättyy: 2027-02-28T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001467>)
 
 
 Lähteiden ongelmat:
@@ -3945,6 +4108,27 @@ Miksi / huomioitavaa:
 Tila: UUSI
 Muistiinpanot: 
 
+### 90/100 — STRONG — Marketing Specialist, digital sales & events
+
+Terveystalo
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-30
+Yhteenveto: Kiinnostaako työnantajabrändäys ja rekrytointimarkkinointi suurimmassa yksityisessä terveyspalvelualan yrityksessä? Innostutko mainonnanhallinnasta, sisältöjen tuottamisesta ja tapahtumien suunnittelusta ja toteuttamisesta? Jos vastasit kyllä, tämä tehtävä on sinua varten! Etsimme nyt ammattilaismarkkinoinnin tiimiimme innokasta ja kehitysorientoitunutta markkinoinnin asiantuntijaa perhevapaan sijaisuuteen 30.9.2027 saakka. Mitä tehtävä pitää sis
+Hakuaika päättyy: 2027-02-20
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/marketing-specialist-digital-sales-events-2822786>)
+Tila: UUSI
+Muistiinpanot: 
+
 ### 85/100 — STRONG — Junior Software Test Engineer, Vaisala, Vantaa
 
 Vaisala Oyj
@@ -4904,7 +5088,7 @@ Muistiinpanot:
 
 UPM
 Helsinki, Uusimaa, FI, Tampere
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Develop and maintain data pipelines, integrations, and models for UPM Energy’s market operations and analytics. Build reliable data solutions using dbt, Snowflake, Databricks, Python, and SQL. Bring data engineering experience, dbt skills, and knowledge of cloud platforms and modern development practices. Join UPM Energy’s Digital Solutions team in Helsinki or Tampere, Finland. Tämä tiivistelmä on luotu tekoäly
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -4925,7 +5109,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Bridge business stakeholders, IT teams, and delivery partners to implement automation and AI initiatives. Guide solution architecture, governance, security, testing, deployment, and technical documentation. Identify AI and automation opportunities, define success metrics, and measure business value. Bring experience with automation and AI platforms such as UiPath, Microsoft tools, Azure, and Python; work regula
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -5122,6 +5306,26 @@ Miksi / huomioitavaa:
 - ? ilmoituksessa mainitaan Azure, AWS, Docker, Kubernetes; osaamista ei ole vahvistettu profiilissa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/technical-system-manager-espoo-2825467>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 80/100 — STRONG — Sales Trainee
+
+Lokki Henkilöstöpalvelut Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2027-01-01
+Yhteenveto: Etsimme myyntitaitoista Sales Traineeta Helsingin tiimiimme vahvistukseksi! Haluatko yhdistää myynnin, rekrytoinnin ja asiakastyön merkitykselliseksi uraksi? Nyt sinulla on erinomainen mahdollisuus liittyä Lokki Henkilöstöpalveluiden tiimiin. Työ pitää sisällään seuraavia avustavia tehtäviä: * Asiakassuhteiden luomista, kehittämistä ja ylläpitämistä aktiivisesti. * Henkilöstöpalveluiden myyntiä ja asiakkuuksien kehittämistä. * Rekrytointiprosessi
+Hakuaika päättyy: 2027-02-01
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +5 junior-/aloitustaso
+- +10 Uusimaa
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-trainee-2826148>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -9121,7 +9325,7 @@ Muistiinpanot:
 
 Airwave Oy
 Vantaa, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Airwave etsii myynti-insinööriä Midean kaupallisten lämmitys- ja jäähdytysratkaisujen projektimyyntiin Suomessa. Vastaat uusasiakashankinnasta, asiakassuhteista ja myyntiprosessista alusta kaupan päättämiseen. Tehtävässä tarvitaan B2B- tai teknisen myynnin kokemusta, LVI-ymmärrystä sekä sujuvaa suomen ja englannin taitoa. Työ on vakituinen ja kokoaikainen, sisältää joustavan hybridityömallin ja tarjoaa kilpailu
 Hakuaika päättyy: 2027-01-26
 Lähteet: Jobly
@@ -10223,7 +10427,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Haluaisitko hyödyntää sosiaalista luonnettasi tapaamalla päivittäin uusia ihmisiä? Oletko sinnikäs ja motivoitunut kehittämään itseäsi jatkuvasti? Sytytkö siitä, että voit itse vaikuttaa palkkatasoosi ja innostut erilaisista kilpailuista? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! Merkityksellistä myyntityötä tarjolla Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen työsuhteeseen osaksi kannu
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -10768,6 +10972,25 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyntiedustaja-rakennusala-ja-kiinnitystekniikka-helsingin-talousalue-3-paikkaa-2826459>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 75/100 — STRONG — Sales Support & Inside Sales, Coatings & Construction – IMCD
+
+ Operaria Headhunting & Recruiting
+Espoo, FI, Helsinki, Uusimaa, Vantaa
+Julkaistu: 2027-01-01
+Yhteenveto: Sales Support & Inside Sales – Coatings & Construction Haluatko työskennellä kansainvälisessä organisaatiossa, jossa asiakassuhteet, kaupallinen ajattelu ja hyvä palvelu kulkevat käsi kädessä? Viihdytkö monipuolisessa tehtävässä, jossa yhdistyvät tilaushallinta, asiakaspalvelu ja myynnin tuki? Tehtävästä Etsimme motivoitunutta ja kaupallisesti suuntautunutta ammattilaista vastaamaan asiakaspalvelusta ja tilaushallinnasta Suomen Coatings & Constru
+Hakuaika päättyy: 2027-03-02
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-support-inside-sales-coatings-construction-imcd-2825683>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -12194,7 +12417,7 @@ Muistiinpanot:
 
 Academic Work
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Support Bluefors’ core business applications, especially the Windchill PLM system, and help meet service-level agreements. Manage user access and licenses, resolve support tickets, perform routine maintenance, and assist with integration testing. Applicants should have relevant IT studies, basic service or access management knowledge, and strong English communication skills. This flexible hybrid part-time role 
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -12848,7 +13071,7 @@ Muistiinpanot:
 
 UPM
 Tampere, FI, Helsinki, Uusimaa
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead UPM’s global IAM services, including workforce IAM, PAM, CIAM, and access management. Own service lifecycle, costs, business value, stakeholder demand, and development priorities. Advance secure, user-focused access management, leveraging SailPoint, automation, and AI. Bring senior IAM service-management experience and apply by January 10, 2027, for the Tampere or Helsinki office. Tämä tiivistelmä on luotu
 Hakuaika päättyy: 2027-02-09
 Lähteet: Jobly
@@ -17504,7 +17727,7 @@ Muistiinpanot:
 
 Barona Logistiikka Oy
 Vantaa, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Työssä käsitellään, keräillään ja kirjataan asiakirjoja varaston arkistotoiminnoissa. Tehtävä sopii huolelliselle ja oma-aloitteiselle tiimipelaajalle, eikä aiempaa kokemusta vaadita. Työ on määräaikainen 30.6.2027 asti, ja sitä tehdään Vaaralassa arkisin klo 8–16. Palkka on 14,29 euroa tunnilta, ja tehtävä edellyttää täysi-ikäisyyttä sekä sujuvaa suomen kielen taitoa. Tämä tiivistelmä on luotu tekoälyn avulla.
 Hakuaika päättyy: 2027-02-16
 Lähteet: Jobly
@@ -17556,6 +17779,26 @@ Miksi / huomioitavaa:
 - -30 senioriteetti ylittää nykyisen taustan
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/contract-sales-manager-team-lead-2826531>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 45/100 — REVIEW — Contract Sales Manager & Team Lead
+
+Bondata Helsinki
+Helsinki, Uusimaa, FI
+Julkaistu: 2026-12-30
+Yhteenveto: Familon Professional / Wendre Finland Oy, Helsinki Haemme Helsinkiin Contract Sales Manager & Team Leadia vastaamaan Familonin projektimyynnistä, sen kehittämisestä ja kasvusta. Familon on yksi Suomen johtavista majoitusalan sänky- ja vuodevaatetoimittajista. Tässä tehtävässä yhdistyvät aktiivinen myyntityö, avainasiakkuuksien kehittäminen, uusasiakashankinta sekä nelihenkisen projektimyyntitiimin johtaminen. Myynnin pääpaino on Suomessa. Tehtävä
+Hakuaika päättyy: 2027-01-17
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -30 senioriteetti ylittää nykyisen taustan
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/contract-sales-manager-team-lead-2824531>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -19701,7 +19944,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Haluaisitko työskennellä yrityksessä, jossa parhaimmat myyjät lennätetään kaksi kertaa vuodessa ulkomaanmatkalle? Sytytkö ihmisten kohtaamisesta ja itsesi haastamisesta? Haluatko vaikuttaa suoraan omaan palkkaasi? Mahtavaa, tervetuloa myyjäksi meidän jengiin! Tarjolla osa-aikaista myyntityötä Etsimme nyt myyjiä vakituiseen työsuhteeseen. Työ on liikkuvaa myyntityötä, ja pääset samalla nautiskelemaan raittiista ulkoilmasta. Työ sopii mainiosti myö
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -20842,7 +21085,7 @@ Muistiinpanot:
 
 Sector Alarm
 Helsinki, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Haluaisitko saada työkokemusta, josta on aidosti hyötyä tulevaisuuden urallasi? Entä kuulostaako työ, jossa kohtaat uusia ihmisiä, kehität taitojasi ja pääset vaikuttamaan omiin ansioihisi juuri siltä mitä etsit? Nyökyttelitkö? Loistavaa – saatat olla uusi #sectoralarmstaffilainen ! 😎 Merkityksellistä myyntityötä tarjolla ⭐ Etsimme energisiä, tavoitteellisia ja kehittymishaluisia myyjiä vakituiseen kokoaikaiseen työsuhteeseen osaksi kannustavaa t
 Hakuaika päättyy: 2027-01-18
 Lähteet: Jobly
@@ -21112,6 +21355,26 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-kesatyo-10h-vko-jysk-jarvenpaa-2826520>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — Osa-aikainen palveluassistentti ja myyjä – Curon Helpperi
+
+Curon
+Espoo, FI, Helsinki, Uusimaa, Vantaa, Kauniainen, Sipoo, Kirkkonummi
+Julkaistu: 2026-12-30
+Yhteenveto: Osa-aikainen palveluassistentti ja myyjä Yksi asiakas kaipaa apua viikkosiivoukseen, toinen toivoo kotiin tullessaan valmista päivällistä. Sinun tehtäväsi on selvittää, mistä asiakkaalle olisi eniten apua, ja sopia hänen kanssaan ensimmäisestä helpperikäynnistä. Etsimme Curon Helpperille osa-aikaista palveluassistenttia ja myyjää asiakkuusvastaavamme työpariksi. Työskentelet aluksi 15 tuntia viikossa. Helpperimme auttavat kiireisiä työssäkäyviä, 
+Hakuaika päättyy: 2027-01-23
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 etätyö Suomesta
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/osa-aikainen-palveluassistentti-ja-myyja-curon-helpperi-2826140>)
 Tila: UUSI
 Muistiinpanot: 
 
