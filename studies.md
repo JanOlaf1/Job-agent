@@ -6434,7 +6434,7 @@ Hämeenlinna
 Yhteenveto: Tradenomille bisnesmaailma on täynnä mahdollisuuksia. Liiketalouden koulutus avaa ovia tulevaan! Liike-elämä tarvitsee dynaamisia tekijöitä, me koulutamme heitä. Meillä opiskelet käytännönläheisesti yhteistyössä oikeiden yritysten ja organisaatioiden kanssa. Opit liiketalouden keskeisiä asioita, kuten esimerkiksi markkinointia, taloushallintoa ja liiketoiminnan suunnittelua. Erilaisissa projekteissa pääset hiomaan yhteistyötaitojasi ja samalla si
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027 ; Syksy 2026
+Ajankohta: Syksy 2027 ; Syksy 2026 ; Kevät 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Harkinnanvaraisuus tai erivapaus
@@ -6487,7 +6487,7 @@ Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -6533,7 +6533,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot
 Haku: OPEN
 Hakuaika päättyy: 2027-05-31T23:59
 Lähteet: Opintopolku
@@ -6559,7 +6559,7 @@ Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
 Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ei pohjakoulutusvaatimusta
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -8829,7 +8829,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: Maksuton
 Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Harkinnanvaraisuus tai erivapaus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Harkinnanvaraisuus tai erivapaus, Avoimen ammattikorkeakoulun opinnot
 Haku: UPCOMING
 Hakuaika päättyy: 2027-03-23T15:00
 Lähteet: Opintopolku
@@ -11424,12 +11424,12 @@ Kajaani
 Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
+Ajankohta: Kevät 2027 ; Syksy 2027
 Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -11439,6 +11439,29 @@ Miksi / huomioitavaa:
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
+
+### 70/100 — STRONG — Tradenomi AMK, liiketalous, päivätoteutus
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Liiketalouden opinnoissa tehdään paljon erilaisia projekteja ja case-harjoituksia. Projektit tehdään usein pienemmissä ryhmissä, jossa jokainen ryhmän jäsen saa toimia omien vahvuuksiensa mukaan vaikkapa markkinointi- tai projektipäällikkönä. Ryhmätöissä pääsee hyödyntämään tunneilla opetettuja asioita ja teoriatkin tulevat tutummiksi. Opiskelijoiden mielestä parhaimpia ryhmätöitä ovat työelämälle tehtävät aidot projektit, joissa pääsee ratkomaan
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002608>)
 
 ### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
 
@@ -11452,7 +11475,7 @@ Hinta: Maksuton
 Toteutus: ON_SITE
 Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
 Haku: OPEN
-Hakuaika päättyy: 2026-12-31T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
@@ -18215,28 +18238,6 @@ Miksi / huomioitavaa:
 
 [Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000041823>)
 
-### 60/100 — REVIEW — Tradenomi AMK, liiketalous, päivätoteutus
-
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Liiketalouden opinnoissa tehdään paljon erilaisia projekteja ja case-harjoituksia. Projektit tehdään usein pienemmissä ryhmissä, jossa jokainen ryhmän jäsen saa toimia omien vahvuuksiensa mukaan vaikkapa markkinointi- tai projektipäällikkönä. Ryhmätöissä pääsee hyödyntämään tunneilla opetettuja asioita ja teoriatkin tulevat tutummiksi. Opiskelijoiden mielestä parhaimpia ryhmätöitä ovat työelämälle tehtävät aidot projektit, joissa pääsee ratkomaan
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
-Haku: UPCOMING
-Hakuaika päättyy: 2027-03-15T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002608>)
-
 ### 60/100 — REVIEW — Tradenomi (AMK), liiketalous, lähiopinnot, Lahti
 
 LAB-ammattikorkeakoulu
@@ -20038,7 +20039,7 @@ Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027
 Hinta: Maksuton
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
 Haku: CLOSED
 Hakuaika päättyy: 2026-10-31T15:00
 Lähteet: Opintopolku

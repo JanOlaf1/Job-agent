@@ -1,26 +1,26 @@
 # JOB AGENT
 
-Haku: 2027-01-01T16:24+02:00
+Haku: 2027-01-02T00:02+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 3 uutta sopivaa työpaikkaa.
+Sinulle on 1 uutta sopivaa työpaikkaa.
 
-Uusia sopivia työpaikkoja: 3
+Uusia sopivia työpaikkoja: 1
 Tällä ajolla luettuja hakutuloksia: 210 | Lähetysrajan täyttäviä työpaikkoja: 81
-Vahvat: 3 | Harkitse: 0
+Vahvat: 1 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Marketing Specialist, digital sales & events
+### 90/100 — STRONG — Sales Manager
 
-Terveystalo
-Helsinki, Uusimaa, FI
+Lemonsoft Oyj
+Helsinki, Uusimaa, FI, Vaasa, Seinäjoki, Oulu, Turku, Tampere, Jyväskylä, Joensuu, Kouvola
 Julkaistu: 2026-12-30
-Yhteenveto: Kiinnostaako työnantajabrändäys ja rekrytointimarkkinointi suurimmassa yksityisessä terveyspalvelualan yrityksessä? Innostutko mainonnanhallinnasta, sisältöjen tuottamisesta ja tapahtumien suunnittelusta ja toteuttamisesta? Jos vastasit kyllä, tämä tehtävä on sinua varten! Etsimme nyt ammattilaismarkkinoinnin tiimiimme innokasta ja kehitysorientoitunutta markkinoinnin asiantuntijaa perhevapaan sijaisuuteen 30.9.2027 saakka. Mitä tehtävä pitää sis
-Hakuaika päättyy: 2027-02-20
+Yhteenveto: Haemme kasvavaan myyntitiimiimme tuloshakuista Sales Manageria , joka vie uusasiakastapaamiset kaupoiksi asti. Etsimme energistä ja itseohjautuvaa ratkaisumyynnin ammattilaista, joka haluaa olla rakentamassa Suomen johtavaa ERP-ohjelmistotaloa. Lemonsoft Oyj on kasvava suomalainen SaaS-ohjelmistoyhtiö, joka suunnittelee, kehittää ja myy toiminnanohjausjärjestelmiä (ERP) pääasiassa pienille ja keskisuurille yrityksille. Olemme mukana yli 50 000 kä
+Hakuaika päättyy: 2027-01-03
 Lähteet: Jobly
 
 Miksi / huomioitavaa:
@@ -29,189 +29,128 @@ Miksi / huomioitavaa:
 - +5 teknologia: IT-palvelujen ymmärrys
 - +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 teknologian ja asiakastyön yhdistelmä
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/marketing-specialist-digital-sales-events-2822786>)
-
-### 80/100 — STRONG — Sales Trainee
-
-Lokki Henkilöstöpalvelut Oy
-Helsinki, Uusimaa, FI
-Julkaistu: 2027-01-01
-Yhteenveto: Etsimme myyntitaitoista Sales Traineeta Helsingin tiimiimme vahvistukseksi! Haluatko yhdistää myynnin, rekrytoinnin ja asiakastyön merkitykselliseksi uraksi? Nyt sinulla on erinomainen mahdollisuus liittyä Lokki Henkilöstöpalveluiden tiimiin. Työ pitää sisällään seuraavia avustavia tehtäviä: * Asiakassuhteiden luomista, kehittämistä ja ylläpitämistä aktiivisesti. * Henkilöstöpalveluiden myyntiä ja asiakkuuksien kehittämistä. * Rekrytointiprosessi
-Hakuaika päättyy: 2027-02-01
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +5 junior-/aloitustaso
-- +10 Uusimaa
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-trainee-2826148>)
-
-### 75/100 — STRONG — Sales Support & Inside Sales, Coatings & Construction – IMCD
-
- Operaria Headhunting & Recruiting
-Espoo, FI, Helsinki, Uusimaa, Vantaa
-Julkaistu: 2027-01-01
-Yhteenveto: Sales Support & Inside Sales – Coatings & Construction Haluatko työskennellä kansainvälisessä organisaatiossa, jossa asiakassuhteet, kaupallinen ajattelu ja hyvä palvelu kulkevat käsi kädessä? Viihdytkö monipuolisessa tehtävässä, jossa yhdistyvät tilaushallinta, asiakaspalvelu ja myynnin tuki? Tehtävästä Etsimme motivoitunutta ja kaupallisesti suuntautunutta ammattilaista vastaamaan asiakaspalvelusta ja tilaushallinnasta Suomen Coatings & Constru
-Hakuaika päättyy: 2027-03-02
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +15 kaupallinen työ: myynti ja asiakkuudet
 - +10 etätyö Suomesta
 
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-support-inside-sales-coatings-construction-imcd-2825683>)
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-manager-2814555>)
 
-## KOULUTUKSET — 6 UUTTA / MUUTTUNUTTA
+## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
 
-### 100/100 — STRONG — Tradenomi (ylempi AMK), Insinööri (ylempi AMK), Artenomi (ylempi AMK), Luonnonvara-ala (ylempi AMK), Sosiaali- ja terveysala (ylempi AMK), Yrittäjyyden ja yritystoiminnan kehittäminen, verkko-opinnot
+### 85/100 — STRONG — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
 
-Hämeen ammattikorkeakoulu
-Hämeenlinna
-Yhteenveto: Kehitä ja kasvata yritystoimintaa – kaupallista ideasi ja osaamisesi HAMKin Yrittäjyyden ja yritystoiminnan kehittämisen YAMK-koulutus on suunnattu sinulle, joka haluat kehittää omaa tai organisaatiosi liiketoimintaa ja kasvaa strategiseksi, vastuulliseksi johtajaksi. Opinnoissa yhdistyvät yrittäjämäinen ajattelu, palvelumuotoilu, kaupallistaminen ja liiketoiminnan johtaminen. Opit tunnistamaan uusia liiketoimintamahdollisuuksia, rakentamaan kann
-Koulutustyyppi: MASTER / YAMK
-Laajuus: 90.0 opintopistettä
-Ajankohta: Syksy 2026 ; Kevät 2027 ; Syksy 2027
-Hinta: Maksuton
-Toteutus: ONLINE
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Avoimen yliopiston opinnot, Ammattikorkeakoulututkinto, Ulkomainen korkeakoulututkinto (Bachelor), Ulkomainen korkeakoulututkinto (Master), Ylempi korkeakoulututkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-02-28T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +15 jatkotutkinto; soveltuva tutkinto ja mahdollinen työkokemusvaatimus tarkistettava
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000035681>)
-
-### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, päivätoteutus
-
-Savonia-ammattikorkeakoulu
-Kuopio
-Yhteenveto: Tämän voi tehdä paremmin ja joustavammin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokanna
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haluatko opinnot, jotka antavat sinulle vapauden rakentaa omaa tulevaisuuttasi ja urapolkuasi joustavasti? Liiketalouden monimuoto-opinnoissa voit opiskella etänä tai työn ohessa – ja silti hankkia vahvan osaamispohjan talouden, markkinoinnin ja johtamisen aloilta. Liiketalous on ala, joka kulkee mukana kaikkialla. Se on jokaisen toimialan olemassaolon ja kehityksen mahdollistava peruskivi, jonka merkityksellisyys korostuu entisestään alati muutt
 Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
 Hinta: Maksuton
-Toteutus: HYBRID
-Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-02-28T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005381>)
-
-### 85/100 — STRONG — Insinööri (AMK), tietotekniikka, verkkototeutus
-
-Savonia-ammattikorkeakoulu
-Kuopio
-Yhteenveto: Tämän voi tehdä paremmin! Tietotekniikan insinöörinä olet tietotekniikan suunnittelun, käytön, kehittämisen ja soveltamisen asiantuntija. Savonia-ammattikorkeakoulun tietotekniikan koulutuksessa opit ammatilliset tiedot ja taidot, joita tarvitset kansainvälisellä ICT-alalla. Opinnoissa syvennyt tietoteknisten järjestelmien suunnitteluun ja toteutukseen. Tutuiksi tulevat myös tekoäly, tietoverkot, tietoturva, palvelimet, tietokannat, pilvipalvelut
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027
-Hinta: Maksuton
-Toteutus: ONLINE / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-02-28T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000023848>)
-
-### 85/100 — STRONG — Merkonomi, liiketoiminnan perustutkinto, jatkuva haku
-
-Turun ammatti-instituutti
-Turku
-Yhteenveto: Liiketoiminnan perustutkinto antaa monipuoliset valmiudet toimia yrityksen asiakaspalvelu-, myynti-, taloushallinto- tai toimistotehtävissä. Saat myös valmiuksia yrittäjyyteen.
-Koulutustyyppi: VOCATIONAL
-Laajuus: 180 osaamispistettä
-Ajankohta: Kevät 2027 ; Syksy 2026 ; Henkilökohtaisen suunnitelman mukaan
-Hinta: lukuvuosimaksu: 9900.0 (lähteen summa; tarkista ehdot) ; Opetus on maksutonta, mutta kuluja voi tulla esim. oppimateriaalin hankinnoista. Lukuvuosimaksut EU/ETA-​maiden ulkopuolelta tuleville 1.8.2026 alkaen Jos aloitat opiskelun 1.8.2026 tai sen jälkeen ja olet EU- tai ETA-alueen sekä Sveitsin ulkopuolisen maan eli kolmannen maan kansalainen , sinulta vo
 Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta
+Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
 Haku: OPEN
-Hakuaika päättyy: 2027-01-24T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
+- +40 kiinnostava aihe: IT, BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +15 joustava toteutus; tarkista pakolliset lähipäivät
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000036965>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
 
-### 70/100 — STRONG — Bachelor of Business Administration, International Business, päivätoteutus
+### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Datasta tekoälyyn, verkko-opinnot, Helsinki
 
-Savonia-ammattikorkeakoulu
-Kuopio
-Yhteenveto: Opiskele englanniksi ja suuntaa kohti kansainvälistä liiketaloutta! Bachelor of Business Administration, International Business (BBA) -tutkinto-ohjelmasta valmistuu monitaitoisia liiketalouden osaajia, joiden osaaminen painottuu kansainväliseen kauppaan ja myyntiin. BBA-ohjelmasta valmistuneet ovat tärkeä voimavara erikokoisten yritysten kansainvälistymisessä. Tutkinto-ohjelmasta valmistuneet työskentelevät tuonnin ja viennin, markkinoinnin, kans
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haluatko sinä olla mukana kehittämässä tulevaisuuden teknologiaa, tuotteita, palveluita tai liiketoimintaa tekoälyn ympärille? Kenties sinua kiinnostaa, miten parannamme ihmisten elämää parempien palvelujen kautta? Tekoälyllä tarkoitetaan ohjelmistoja ja järjestelmiä, jotka kykenevät oppimaan, toimimaan ja tekemään päätöksiä ihmisälyä mukaillen. Tekoälyn avulla laitteet, ohjelmat ja järjestelmät voivat toimia tilanteen mukaisesti järkevällä taval
+Koulutustyyppi: UAS DEGREE
+Laajuus: 240.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: HYBRID / PART_TIME_OR_EVENING
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ei pohjakoulutusvaatimusta
+Haku: OPEN
+Hakuaika päättyy: 2027-07-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: IT
+- +20 rakentaa IT/liiketalous-taustalle
+- +15 joustava toteutus; tarkista pakolliset lähipäivät
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005689>)
+
+### 70/100 — STRONG — Tradenomi AMK, liiketalous, päivätoteutus
+
+Vaasan ammattikorkeakoulu
+Vaasa
+Yhteenveto: Liiketalouden opinnoissa tehdään paljon erilaisia projekteja ja case-harjoituksia. Projektit tehdään usein pienemmissä ryhmissä, jossa jokainen ryhmän jäsen saa toimia omien vahvuuksiensa mukaan vaikkapa markkinointi- tai projektipäällikkönä. Ryhmätöissä pääsee hyödyntämään tunneilla opetettuja asioita ja teoriatkin tulevat tutummiksi. Opiskelijoiden mielestä parhaimpia ryhmätöitä ovat työelämälle tehtävät aidot projektit, joissa pääsee ratkomaan
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-05-31T15:00
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002608>)
+
+### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: Haaveiletko merkityksellisestä ja monipuolisesta urasta Suomessa tai kansainvälisillä työmarkkinoilla? Tarvitsetko tulevassa työssäsi tiimien ja työryhmien johtamistaitoja? Haluatko oppia luovimaan jatkuvasti muuttuvissa talouden virtauksissa tai saada aikaan liiketoiminnan kasvua vaikuttavalla markkinoinnilla ja viestinnällä? Liiketalous ei ole vain yksi ala. Se on jokaisen alan olemassaolon ja kehityksen mahdollistavan talouden päätyökalu, jonk
+Koulutustyyppi: UAS DEGREE
+Laajuus: 210.0 opintopistettä
+Ajankohta: Syksy 2027 ; Kevät 2027
+Hinta: Maksuton
+Toteutus: ON_SITE
+Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
+Haku: OPEN
+Hakuaika päättyy: 2027-07-31T23:59
+Lähteet: Opintopolku
+
+Miksi / huomioitavaa:
+- +40 kiinnostava aihe: BUSINESS
+- +20 rakentaa IT/liiketalous-taustalle
+- +10 haku avoinna
+- ? hakukelpoisuutta ei vahvistettu automaattisesti
+
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
+
+### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
+
+Kajaanin ammattikorkeakoulu
+Kajaani
+Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
 Koulutustyyppi: UAS DEGREE
 Laajuus: 210.0 opintopistettä
 Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
+Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
 Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
+Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
 Haku: OPEN
-Hakuaika päättyy: 2027-02-28T23:59
+Hakuaika päättyy: 2027-07-31T23:59
 Lähteet: Opintopolku
 
 Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
+- +40 kiinnostava aihe: IT, BUSINESS
 - +20 rakentaa IT/liiketalous-taustalle
 - +10 haku avoinna
 - ? hakukelpoisuutta ei vahvistettu automaattisesti
 
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001404>)
-
-### 70/100 — STRONG — Bachelor of Engineering, Information Technology (Internet of Things), päivätoteutus
-
-Savonia-ammattikorkeakoulu
-Kuopio
-Yhteenveto: Opiskele englanniksi ja kouluttaudu kansainväliseksi Internet of Things -osaajaksi! Bachelor of Engineering, Information Technology (Internet of Things) -tutkinto-ohjelmasta valmistuu esineiden internetiin erikoistuneita IT-osaajia. Tutkinto-ohjelmasta valmistunut insinööri hallitsee esineiden internetin, Big Datan ja tekoälyn parissa työskentelyn – erityisesti digitaalisten terveyspalveluiden ja teollisen internetin alueella. Opiskelija oppii my
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 9700.0 (lähteen summa; tarkista ehdot) ; Katso tarkemmat tiedot lukuvuosimaksusta näiltä Savonian nettisivuilta sen mukaan, missä haussa haet: Yhteishaku, suora haku tai erillishaku Siirtohaku
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Harkinnanvaraisuus tai erivapaus, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-02-28T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000001467>)
+[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
 
 
 Lähteiden ongelmat:
@@ -4126,6 +4065,27 @@ Miksi / huomioitavaa:
 - +10 Uusimaa
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/marketing-specialist-digital-sales-events-2822786>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 90/100 — STRONG — Sales Manager
+
+Lemonsoft Oyj
+Helsinki, Uusimaa, FI, Vaasa, Seinäjoki, Oulu, Turku, Tampere, Jyväskylä, Joensuu, Kouvola
+Julkaistu: 2026-12-30
+Yhteenveto: Haemme kasvavaan myyntitiimiimme tuloshakuista Sales Manageria , joka vie uusasiakastapaamiset kaupoiksi asti. Etsimme energistä ja itseohjautuvaa ratkaisumyynnin ammattilaista, joka haluaa olla rakentamassa Suomen johtavaa ERP-ohjelmistotaloa. Lemonsoft Oyj on kasvava suomalainen SaaS-ohjelmistoyhtiö, joka suunnittelee, kehittää ja myy toiminnanohjausjärjestelmiä (ERP) pääasiassa pienille ja keskisuurille yrityksille. Olemme mukana yli 50 000 kä
+Hakuaika päättyy: 2027-01-03
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: IT + MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +5 teknologia: IT-palvelujen ymmärrys
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 teknologian ja asiakastyön yhdistelmä
+- +10 etätyö Suomesta
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-manager-2814555>)
 Tila: UUSI
 Muistiinpanot: 
 
@@ -11643,7 +11603,7 @@ Muistiinpanot:
 
 Verisure Oy
 Helsinki, Uusimaa, FI
-Julkaistu: 2026-12-25
+Julkaistu: 2027-01-01
 Yhteenveto: Tiivistelmä työpaikkailmoituksesta: Lead marketing measurement and performance decision support across Sweden, Norway, Denmark and Finland. Apply KPI frameworks, MMM, attribution, forecasting and funnel analysis to guide investment decisions. Connect marketing and sales data, improve automation, and develop practical AI decision tools. Bring 6–8 years of relevant analytics experience; work from a Nordic hub with 20–30% travel. Tämä tiivistelmä on
 Hakuaika päättyy: 2027-02-02
 Lähteet: Jobly
