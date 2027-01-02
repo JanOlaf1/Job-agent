@@ -1,169 +1,32 @@
 # JOB AGENT
 
-Haku: 2027-01-02T00:02+02:00
+Haku: 2027-01-02T14:59+02:00
 Ajotila: Haku jäi osittaiseksi (DEGRADED)
 
-Sinulle on 1 uutta sopivaa työpaikkaa.
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
-Uusia sopivia työpaikkoja: 1
-Tällä ajolla luettuja hakutuloksia: 210 | Lähetysrajan täyttäviä työpaikkoja: 81
-Vahvat: 1 | Harkitse: 0
+Uusia sopivia työpaikkoja: 0
+Tällä ajolla luettuja hakutuloksia: 210 | Lähetysrajan täyttäviä työpaikkoja: 79
+Vahvat: 0 | Harkitse: 0
 Lähteet: 1/6 toiminnassa
 
 Uusi = sopiva ilmoitus, jota ei ole vielä merkitty lähetetyksi. Mukana voi olla aiemmalla ajolla löytyneitä ilmoituksia. Työpaikkojen lähetysraja: 60/100. Pisteet kuvaavat profiilisi ja ilmoituksen vastaavuutta, eivät työllistymisen todennäköisyyttä.
 
 ## UUDET TYÖPAIKAT
 
-### 90/100 — STRONG — Sales Manager
-
-Lemonsoft Oyj
-Helsinki, Uusimaa, FI, Vaasa, Seinäjoki, Oulu, Turku, Tampere, Jyväskylä, Joensuu, Kouvola
-Julkaistu: 2026-12-30
-Yhteenveto: Haemme kasvavaan myyntitiimiimme tuloshakuista Sales Manageria , joka vie uusasiakastapaamiset kaupoiksi asti. Etsimme energistä ja itseohjautuvaa ratkaisumyynnin ammattilaista, joka haluaa olla rakentamassa Suomen johtavaa ERP-ohjelmistotaloa. Lemonsoft Oyj on kasvava suomalainen SaaS-ohjelmistoyhtiö, joka suunnittelee, kehittää ja myy toiminnanohjausjärjestelmiä (ERP) pääasiassa pienille ja keskisuurille yrityksille. Olemme mukana yli 50 000 kä
-Hakuaika päättyy: 2027-01-03
-Lähteet: Jobly
-
-Miksi / huomioitavaa:
-- +30 roolisopivuus: IT + MYYNTI
-- +20 kokemus: asiakas-/IT-palvelutausta
-- +5 teknologia: IT-palvelujen ymmärrys
-- +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 teknologian ja asiakastyön yhdistelmä
-- +10 etätyö Suomesta
-
-[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-manager-2814555>)
-
-## KOULUTUKSET — 5 UUTTA / MUUTTUNUTTA
-
-### 85/100 — STRONG — Tradenomi (AMK), Liiketalous, monimuoto-opinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko opinnot, jotka antavat sinulle vapauden rakentaa omaa tulevaisuuttasi ja urapolkuasi joustavasti? Liiketalouden monimuoto-opinnoissa voit opiskella etänä tai työn ohessa – ja silti hankkia vahvan osaamispohjan talouden, markkinoinnin ja johtamisen aloilta. Liiketalous on ala, joka kulkee mukana kaikkialla. Se on jokaisen toimialan olemassaolon ja kehityksen mahdollistava peruskivi, jonka merkityksellisyys korostuu entisestään alati muutt
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto, Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus
-Haku: OPEN
-Hakuaika päättyy: 2027-07-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003027>)
-
-### 85/100 — STRONG — Insinööri (AMK), Tieto- ja viestintätekniikka, Datasta tekoälyyn, verkko-opinnot, Helsinki
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haluatko sinä olla mukana kehittämässä tulevaisuuden teknologiaa, tuotteita, palveluita tai liiketoimintaa tekoälyn ympärille? Kenties sinua kiinnostaa, miten parannamme ihmisten elämää parempien palvelujen kautta? Tekoälyllä tarkoitetaan ohjelmistoja ja järjestelmiä, jotka kykenevät oppimaan, toimimaan ja tekemään päätöksiä ihmisälyä mukaillen. Tekoälyn avulla laitteet, ohjelmat ja järjestelmät voivat toimia tilanteen mukaisesti järkevällä taval
-Koulutustyyppi: UAS DEGREE
-Laajuus: 240.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: HYBRID / PART_TIME_OR_EVENING
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot, Lukio ja/tai ylioppilastutkinto, Ammatillinen perustutkinto, Ei pohjakoulutusvaatimusta
-Haku: OPEN
-Hakuaika päättyy: 2027-07-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT
-- +20 rakentaa IT/liiketalous-taustalle
-- +15 joustava toteutus; tarkista pakolliset lähipäivät
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000005689>)
-
-### 70/100 — STRONG — Tradenomi AMK, liiketalous, päivätoteutus
-
-Vaasan ammattikorkeakoulu
-Vaasa
-Yhteenveto: Liiketalouden opinnoissa tehdään paljon erilaisia projekteja ja case-harjoituksia. Projektit tehdään usein pienemmissä ryhmissä, jossa jokainen ryhmän jäsen saa toimia omien vahvuuksiensa mukaan vaikkapa markkinointi- tai projektipäällikkönä. Ryhmätöissä pääsee hyödyntämään tunneilla opetettuja asioita ja teoriatkin tulevat tutummiksi. Opiskelijoiden mielestä parhaimpia ryhmätöitä ovat työelämälle tehtävät aidot projektit, joissa pääsee ratkomaan
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Suomalaisen lukion oppimäärä tai ylioppilastutkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-05-31T15:00
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000002608>)
-
-### 70/100 — STRONG — Tradenomi (AMK), Liiketalous, päiväopinnot
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: Haaveiletko merkityksellisestä ja monipuolisesta urasta Suomessa tai kansainvälisillä työmarkkinoilla? Tarvitsetko tulevassa työssäsi tiimien ja työryhmien johtamistaitoja? Haluatko oppia luovimaan jatkuvasti muuttuvissa talouden virtauksissa tai saada aikaan liiketoiminnan kasvua vaikuttavalla markkinoinnilla ja viestinnällä? Liiketalous ei ole vain yksi ala. Se on jokaisen alan olemassaolon ja kehityksen mahdollistavan talouden päätyökalu, jonk
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Syksy 2027 ; Kevät 2027
-Hinta: Maksuton
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Yleinen ammattikorkeakoulukelpoisuus, Ei pohjakoulutusvaatimusta, Avoimen ammattikorkeakoulun opinnot, Ammatillinen perustutkinto, Lukio ja/tai ylioppilastutkinto
-Haku: OPEN
-Hakuaika päättyy: 2027-07-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000003221>)
-
-### 70/100 — STRONG — Bachelor of Business Administration, Business Information Technology, Game Development, KAMK
-
-Kajaanin ammattikorkeakoulu
-Kajaani
-Yhteenveto: The Bachelor’s Degree in Business Information Technology at Kajaani University of Applied Sciences offers you an extensive education in the field of game development. During the studies, you can choose to specialize in game programming, game art/graphics or producing games. Large part of the studies is implemented through various projects, which will give you a profound and practical understanding of the game industry. During the studies, you wil
-Koulutustyyppi: UAS DEGREE
-Laajuus: 210.0 opintopistettä
-Ajankohta: Kevät 2027 ; Syksy 2027
-Hinta: lukuvuosimaksu: 10000.0 (lähteen summa; tarkista ehdot) ; Read more about the tuition fees for non-EU/EEA students.
-Toteutus: ON_SITE
-Hakukelpoisuus: TARKISTA: Ei pohjakoulutusvaatimusta, Yleinen ammattikorkeakoulukelpoisuus, Avoimen ammattikorkeakoulun opinnot
-Haku: OPEN
-Hakuaika päättyy: 2027-07-31T23:59
-Lähteet: Opintopolku
-
-Miksi / huomioitavaa:
-- +40 kiinnostava aihe: IT, BUSINESS
-- +20 rakentaa IT/liiketalous-taustalle
-- +10 haku avoinna
-- ? hakukelpoisuutta ei vahvistettu automaattisesti
-
-[Avaa ilmoitus](<https://opintopolku.fi/konfo/fi/toteutus/1.2.246.562.17.00000000000000017328>)
-
+Ei uusia sopivia työpaikkoja luetuista tuloksista. Osa lähteistä jäi tarkistamatta.
 
 Lähteiden ongelmat:
 - Duunitori: BLOCKED — robots.txt HTTP 403
 - LinkedIn: BLOCKED — robots.txt disallows automated access
-- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread
+- Jobly: PARTIAL — Jobly: page limit reached (5); some results remain unread | 404 Client Error: Not Found for url: https://www.jobly.fi/tyopaikka/sales-support-inside-sales-coatings-construction-imcd-2825683
 - Laura: FAILED — 500 Server Error: Internal Server Error for url: https://laura.fi/wp-content/themes/jobify-child/ajax.php?wpml_lang=fi
 - Opintopolku: PARTIAL — Detail limit reached; some eligibility/deadlines remain unknown
 
 Työmarkkinan havainnot:
-- Azure mainittiin 10 tämän haun relevantissa ilmoituksessa.
+- Azure mainittiin 8 tämän haun relevantissa ilmoituksessa.
+- Power BI mainittiin 7 tämän haun relevantissa ilmoituksessa.
 - Python mainittiin 7 tämän haun relevantissa ilmoituksessa.
-- Power BI mainittiin 6 tämän haun relevantissa ilmoituksessa.
 
 ## TYÖPAIKKAHISTORIA
 
@@ -10940,7 +10803,7 @@ Muistiinpanot:
  Operaria Headhunting & Recruiting
 Espoo, FI, Helsinki, Uusimaa, Vantaa
 Julkaistu: 2027-01-01
-Yhteenveto: Sales Support & Inside Sales – Coatings & Construction Haluatko työskennellä kansainvälisessä organisaatiossa, jossa asiakassuhteet, kaupallinen ajattelu ja hyvä palvelu kulkevat käsi kädessä? Viihdytkö monipuolisessa tehtävässä, jossa yhdistyvät tilaushallinta, asiakaspalvelu ja myynnin tuki? Tehtävästä Etsimme motivoitunutta ja kaupallisesti suuntautunutta ammattilaista vastaamaan asiakaspalvelusta ja tilaushallinnasta Suomen Coatings & Constru
+Yhteenveto: Tallenna työpaikka Tallenna työpaikka Sales Support & Inside Sales, Coatings & Construction – IMCD 02.01.2027, Operaria Headhunting & Recruiting Espoo, Helsinki, Vantaa, Uusimaa Tallenna työpaikka Tallenna työpaikka
 Hakuaika päättyy: 2027-03-02
 Lähteet: Jobly
 
@@ -10948,7 +10811,8 @@ Miksi / huomioitavaa:
 - +30 roolisopivuus: MYYNTI
 - +20 kokemus: asiakas-/IT-palvelutausta
 - +15 kaupallinen työ: myynti ja asiakkuudet
-- +10 etätyö Suomesta
+- +10 Uusimaa
+- ? koko ilmoitusta ei saatu luettua; tarkista vaatimukset linkistä
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/sales-support-inside-sales-coatings-construction-imcd-2825683>)
 Tila: UUSI
@@ -21335,6 +21199,26 @@ Miksi / huomioitavaa:
 - -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
 
 [Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/osa-aikainen-palveluassistentti-ja-myyja-curon-helpperi-2826140>)
+Tila: UUSI
+Muistiinpanot: 
+
+### 30/100 — LOW — myyjä
+
+Trumpbell International Oy
+Helsinki, Uusimaa, FI
+Julkaistu: 2027-01-01
+Yhteenveto: matkamuistomyymälässä myyjätyötä. myyntityö, hyllyjen järjestäminen ja myymälän siivominen Yhteystiedot: 0505748197, mansku111@icloud.com Ilmoitus jätetty: 1.1.2027 Hakuaika päättyy: 5.1.2027 Työmarkkinatorin ilmoitusnumero: 9a8ef027-c579-46a3-b7f2-daf92f10f653 Lähde: Työmarkkinatorin asiakastietojärjestelmä.
+Hakuaika päättyy: 2027-01-05
+Lähteet: Jobly
+
+Miksi / huomioitavaa:
+- +30 roolisopivuus: MYYNTI
+- +20 kokemus: asiakas-/IT-palvelutausta
+- +15 kaupallinen työ: myynti ja asiakkuudet
+- +10 Uusimaa
+- -45 yleinen myymälämyynti; tavoiteltu B2B-/teknologiayhteys puuttuu
+
+[Avaa ilmoitus](<https://www.jobly.fi/tyopaikka/myyja-2826842>)
 Tila: UUSI
 Muistiinpanot: 
 
